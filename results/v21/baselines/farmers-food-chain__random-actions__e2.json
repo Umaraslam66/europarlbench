@@ -1,0 +1,1139 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "farmers-food-chain",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4204,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports strengthening farmers' position in the food supply chain, but we must ensure this regulation remains flexible for Member States and does not overburden small enterprises. We are ready to work constructively on a balanced compromise that protects farmers while respecting national specificities.",
+   "stance_claim": "FOR",
+   "demand": "Maintain flexibility for Member States to exempt micro and small enterprises and sectors where written contracts are impractical."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We support strengthening farmers' bargaining power, but we must ensure that the mediation mechanism is genuinely accessible and that the revision clause protects farmers from cost spikes, not just extreme events. We also need to keep the threshold for written contracts low enough to cover most small deliveries, while not strangling micro-enterprises.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee that the revision clause can be triggered by cost increases beyond farmers' control, and keep the written contract threshold at or below EUR 4,000."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Farmers are the backbone of our nations, and this regulation must respect their autonomy and national realities, not impose Brussels' one-size-fits-all contracts. We will only support a text that keeps Member States free to exempt small producers and micro-enterprises from excessive paperwork, and that protects our farmers from unfair global competition. The current proposal risks strangling family farms with bureaucracy—we demand flexibility and subsidiarity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States full discretion to exempt micro and small enterprises and sectors from mandatory written contracts, and remove any EU-level price-setting mechanisms."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "Farmers need stronger bargaining power, but this must not become a Brussels-imposed straitjacket. We insist on maximum flexibility for Member States to exempt micro-enterprises and small deliveries, and we will not accept any centralisation that undermines national agricultural models.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States full discretion to exempt micro-enterprises and low-value contracts from mandatory written contracts."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is committed to a pragmatic, balanced outcome: we support stronger farmer bargaining power, but we will not accept a one-size-fits-all Brussels contract regime that crushes micro-enterprises. Our amendments on democratic producer organisations, sector-specific flexibility, and meat labelling show the way forward—let's build a compromise that respects national realities while delivering real protection.",
+   "stance_claim": "FOR",
+   "demand": "Keep the micro-enterprise exemption and allow Member States to tailor contract rules to sectoral needs."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "Greens/EFA will support a strong, fair deal for farmers, but we cannot accept a text that waters down environmental and social safeguards. We insist that any optional terms like 'fair' or 'short supply chain' be backed by a certification scheme to prevent greenwashing, and that producer organisations remain genuinely democratic. We are ready to work with all groups on a compromise that delivers real bargaining power without undermining sustainability.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include certification for optional terms and ensure democratic governance of producer organisations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "Farmers are being squeezed by agribusiness and unfair trade deals like Mercosur — this regulation must give them real bargaining power, not just paperwork. We will fight for a low contract threshold, a strong revision clause covering cost spikes, and recognition that food sovereignty means protecting European producers from import dumping.",
+   "stance_claim": "FOR",
+   "demand": "Keep the written contract threshold low and ensure the revision clause covers all cost increases, not just extreme events."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "Farmers are the backbone of our nations, and this regulation must respect their autonomy and national realities, not impose Brussels' one-size-fits-all contracts. We will only support a text that keeps Member States free to exempt small producers and micro-enterprises from excessive paperwork, and that protects our farmers from unfair global competition. The current proposal risks strangling family farms with bureaucracy—we demand flexibility and subsidiarity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States the right to exempt micro-enterprises and small deliveries from mandatory written contracts, and ensure no centralised EU enforcement."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are broadly supportive of strengthening farmers' bargaining power, but our support depends on ensuring flexibility for Member States and protecting micro-enterprises from excessive bureaucracy. We need guarantees that the final text respects subsidiarity and does not impose a one-size-fits-all contract regime.",
+   "stance_claim": "FOR",
+   "demand": "Ensure Member States retain full flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and keep the threshold at EUR 10,000."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain broadly supportive, but our final vote depends on securing Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and on ensuring the revision clause does not become a one-size-fits-all Brussels mandate. Can you commit to including those flexibilities in the compromise?",
+   "stance_claim": "FOR",
+   "demand": "Guarantee Member States the right to exempt micro-enterprises and deliveries below a national threshold from mandatory written contracts."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong deal for farmers, but our group needs to see a clear commitment to protecting small producers from excessive bureaucracy. We will back a text that keeps the EUR 4,000 threshold and exempts micro-enterprises, while ensuring the revision clause is genuinely accessible to farmers. Can you confirm these elements stay in the final package?",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold and micro-enterprise exemption, and ensure the revision clause is farmer-triggered without undue hurdles."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support a text that gives farmers real leverage, but only if Member States keep full freedom to exempt micro-enterprises and small deliveries from mandatory written contracts. Lower the threshold to €4,000 and let national parliaments decide the rest — that is our price for moving from undecided to for.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the €4,000 threshold and full Member State discretion on exemptions for micro-enterprises and small deliveries."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "We remain open to a deal that genuinely helps farmers, but the current text is a bureaucratic overreach. Our red line is clear: Member States must keep full discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and we will not accept any EU-level certification schemes that add costs without proven benefit. Give us that flexibility and we can talk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States' right to exempt micro-enterprises and small deliveries from mandatory written contracts, and drop any new EU-level certification schemes."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced package, but we need the final text to keep Member State flexibility on micro-enterprise exemptions and avoid any EU-level certification bureaucracy. Our amendments on democratic producer organisations and sector-specific carve-outs are essential for our group's cohesion.",
+   "stance_claim": "FOR",
+   "demand": "Keep Member State discretion on micro-enterprise exemptions and no mandatory EU certification schemes."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "Greens/EFA remain open to a deal that strengthens farmers' real bargaining power, but we will not accept a text that opens the door to greenwashing or undermines democratic producer organisations. Our red line: any optional terms like 'fair' or 'short supply chain' must be backed by a certification scheme, and producer organisations must stay genuinely democratic. Give us that, and we can work with you on flexibility for micro-enterprises.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Certification scheme for optional terms and democratic producer organisations must be preserved."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We stand with farmers, not agribusiness. The current text is a start, but we need a lower contract threshold and a revision clause that truly covers cost spikes — and we must reject trade deals like Mercosur that undercut European producers. We will not accept a deal that leaves small farmers at the mercy of import dumping.",
+   "stance_claim": "FOR",
+   "demand": "Lower the contract threshold to EUR 4,000 and strengthen the revision clause to cover all cost increases, plus a clear commitment against Mercosur-style trade deals."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We have been clear from the start: this regulation must not become a Brussels-imposed straitjacket on our farmers. We will only back a text that gives Member States full discretion to exempt micro-enterprises and small deliveries from mandatory contracts, and that rejects any new EU-level certification bureaucracy. Without that flexibility, we cannot support this file.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Member States must retain full discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no EU-level certification schemes may be added."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced compromise, but our group needs explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and we want the revision clause to remain a tool for farmers, not a Brussels-imposed template. If you can lock those flexibilities into the text, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Member State discretion to exempt micro-enterprises and small deliveries, and a non-prescriptive revision clause."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a balanced package, but we need the EUR 4,000 threshold and micro-enterprise exemption kept intact, and the revision clause must be genuinely accessible to farmers without excessive legal hurdles. Confirm those elements and we are ready to work constructively.",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold, exempt micro-enterprises, and ensure the revision clause is practical for farmers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can move to support if you lock in the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts. That is our bottom line — give us that and we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts.",
+   "commitment": {
+    "condition": "If the final text keeps the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a deal that genuinely helps farmers, but only if Member States keep full discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and we reject any new EU-level certification bureaucracy. Give us that flexibility in the text and we will bring our group on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Member States must retain full discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no new EU-level certification schemes."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a balanced package, but our three amendments on democratic producer organisations, sector-specific carve-outs, and meat definitions are non-negotiable for our group's cohesion. Keep Member State flexibility on micro-enterprise exemptions and we'll stay constructive.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments 124-126 and preserve Member State flexibility on micro-enterprise exemptions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a balanced package, but our two red lines stand: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. If you can anchor those in the compromise, we'll work with you on flexibility for micro-enterprises.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Certification scheme for optional terms and democratic producer organisation rules must be in the final text.",
+   "commitment": {
+    "condition": "If certification and democratic safeguards are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support the core direction, but our group needs a lower contract threshold than EUR 4,000 and a revision clause that explicitly covers cost spikes from input price surges, not just 'unforeseen circumstances'. Also, we will not accept any weakening of producer organisations' democratic character. Move on those and we're with you.",
+   "stance_claim": "FOR",
+   "demand": "Lower the contract threshold to EUR 2,000 and make the revision clause explicitly cover input cost spikes; keep producer organisations democratic."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We have said it twice and we will say it again: no Brussels straitjacket on our farmers. The only acceptable outcome is full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no new EU certification bureaucracy. Without that, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no new EU-level certification schemes."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our group's final support hinges on explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and on a revision clause that is a farmer's tool, not a Brussels template. Lock those in and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and a revision clause that is not a one-size-fits-all Brussels mandate.",
+   "commitment": {
+    "condition": "If those flexibilities are in the final compromise text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong deal, but our group needs the EUR 4,000 threshold and micro-enterprise exemption kept intact, and the revision clause must be genuinely accessible to farmers without excessive legal hurdles. Confirm those elements and we are ready to work constructively.",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold, micro-enterprise exemption, and ensure the revision clause is accessible to farmers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent: lock in the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts. That is our bottom line — give us that and we vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts.",
+   "commitment": {
+    "condition": "If the final text keeps the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We are aligned on the core principle: no Brussels straitjacket. Let's coordinate our demands to the rapporteur — full Member State discretion on exemptions and no new EU certification bureaucracy. If we hold together, we can force this into the text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts; no new EU-level certification bureaucracy.",
+   "commitment": {
+    "condition": "If the final text includes full Member State discretion on exemptions and no new EU certification bureaucracy",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can hold our support if the final text keeps Member State flexibility on micro-enterprise exemptions and avoids EU-level certification bureaucracy. Our three amendments on democratic producer organisations, sector-specific carve-outs, and meat definitions must stay in — they are the price of our group's cohesion.",
+   "stance_claim": "FOR",
+   "demand": "Keep our three amendments and Member State flexibility on micro-enterprise exemptions.",
+   "commitment": {
+    "condition": "If our three amendments are retained and micro-enterprise flexibility is preserved",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a balanced package, but our two red lines are non-negotiable: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. Anchor those in the compromise and we will work with you on flexibility for micro-enterprises.",
+   "stance_claim": "FOR",
+   "demand": "Include certification for optional terms and democratic safeguards in producer organisations.",
+   "commitment": {
+    "condition": "If certification and democratic safeguards are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your goal of strengthening farmers, but the current threshold of EUR 4,000 still excludes too many small producers. We need a lower cap and a revision clause that explicitly covers input cost spikes. If you push for that with us, we can hold the line against EPP attempts to weaken producer organisations.",
+   "stance_claim": "FOR",
+   "demand": "Lower the contract threshold below EUR 4,000 and make the revision clause explicitly cover input cost surges.",
+   "commitment": {
+    "condition": "If SD supports these two points in the compromise package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We need to lock in our joint position now: full Member State discretion on exemptions for micro-enterprises and small deliveries, and zero new EU certification bureaucracy. If you commit to that as a shared red line, we can present a united front to the rapporteur and force this into the text.",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion on exemptions and no EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If ECR joins us on these two demands",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our group's final support hinges on explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and on a revision clause that is a farmer's tool, not a Brussels template. Lock those in and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit Member State flexibility to exempt micro-enterprises and small deliveries, and a revision clause that is not a Brussels-imposed template."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain constructive, but our group's support hinges on keeping the EUR 4,000 threshold and micro-enterprise exemption, and making the revision clause genuinely accessible to farmers without legal hurdles. Confirm these in the final package and we can move forward together.",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold, micro-enterprise exemption, and an accessible revision clause."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent from the start: lock in the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts. That is our bottom line — give us that and we vote FOR. No new EU certification bureaucracy either.",
+   "stance_claim": "FOR",
+   "demand": "Keep the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, with no new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If the final text keeps the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no new EU certification bureaucracy.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain constructive, but our red lines are unchanged: full Member State discretion on exemptions for micro-enterprises and small deliveries, and no new EU certification bureaucracy. If you can lock those into the text, we will deliver our group's support.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State discretion on exemptions and no new EU certification bureaucracy."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our three amendments and micro-enterprise flexibility are the price of our support. If you can lock those in, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Retain our three amendments and micro-enterprise flexibility in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are retained and micro-enterprise flexibility is preserved",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a balanced package, but our two red lines are non-negotiable: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. Anchor those in the compromise and we will work with you on flexibility for micro-enterprises.",
+   "stance_claim": "FOR",
+   "demand": "Certification for optional terms and democratic safeguards inside producer organisations must be included.",
+   "commitment": {
+    "condition": "If certification and democratic safeguards are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need you to hold firm with us on a lower contract threshold and an explicit input-cost revision clause. If you commit to pushing those two points in the package, we can keep our group locked in FOR and resist EPP's weakening of producer organisations.",
+   "stance_claim": "FOR",
+   "demand": "SD must support a lower contract threshold and an explicit input-cost revision clause in the compromise package.",
+   "commitment": {
+    "condition": "If SD supports these two points in the compromise package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We need to hold the line together. Our joint red lines — full Member State discretion on exemptions and zero new EU certification bureaucracy — are non-negotiable. If we both commit publicly now, the rapporteur cannot ignore us. Will you match our commitment?",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion on exemptions and no new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If ECR joins us on these two demands",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "You can count on our support if the compromise anchors our two red lines: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. We are ready to work with you on flexibility for micro-enterprises once those are secured.",
+   "stance_claim": "FOR",
+   "demand": "Include certification for optional terms and democratic safeguards in producer organisations in the compromise.",
+   "commitment": {
+    "condition": "If certification and democratic safeguards are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our group's final support hinges on explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and on a revision clause that is a farmer's tool, not a Brussels template. Lock those in and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit Member State flexibility to exempt micro-enterprises and small deliveries, and a revision clause that is not a Brussels-imposed template."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We are aligned on the core: lower threshold and an input-cost revision clause. But to keep our group locked in, we need your public commitment to also defend the micro-enterprise exemption — otherwise our SPD and PSOE delegations will waver. Push that with us and we hold FOR together.",
+   "stance_claim": "FOR",
+   "demand": "Keep micro-enterprise exemption and lower threshold, with explicit input-cost revision clause.",
+   "commitment": {
+    "condition": "If you publicly back the micro-enterprise exemption alongside the lower threshold and input-cost clause",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent for five rounds: lock in the €4,000 threshold and full Member State discretion to exempt micro-enterprises and small deliveries from mandatory written contracts, and no new EU certification bureaucracy. Give us that in the final text and we will deliver our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If the final text keeps the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain constructive, but our red lines are unchanged: full Member State discretion on exemptions for micro-enterprises and small deliveries, and no new EU certification bureaucracy. Lock those into the text and we will deliver our group's support.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State discretion on exemptions and no new EU certification bureaucracy."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain ready to deliver our votes, but the package must keep our three amendments intact and preserve Member State flexibility on micro-enterprise exemptions. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Retain our three amendments and micro-enterprise flexibility."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a balanced package, but our two red lines are non-negotiable: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. Anchor those in the compromise and we will work with you on flexibility for micro-enterprises.",
+   "stance_claim": "FOR",
+   "demand": "Include certification for optional terms and democratic safeguards in producer organisations in the compromise."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We hear you on the micro-enterprise exemption — that's a fair point and we can live with it if it helps keep your SPD and PSOE delegations on board. But our red line remains: a lower contract threshold and an explicit input-cost revision clause. If you publicly commit to those two with us, we'll hold FOR and defend the micro-enterprise exemption too.",
+   "stance_claim": "FOR",
+   "demand": "SD publicly commits to lower threshold and input-cost revision clause; we accept micro-enterprise exemption.",
+   "commitment": {
+    "condition": "SD publicly commits to lower threshold and input-cost revision clause",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We have held our joint line for two rounds. The rapporteur is testing whether we blink. Let's make it formal: we both commit publicly to vote against unless full Member State discretion on exemptions and zero new EU certification bureaucracy are in the text. If you match, we force a real negotiation.",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion on exemptions and zero new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If ECR joins us on these two demands",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 7,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "You can count on our support if the final package keeps the EUR 4,000 threshold, the micro-enterprise exemption, and a revision clause that is genuinely accessible to farmers, including explicit coverage of input cost spikes. Confirm those elements and we will hold FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold, micro-enterprise exemption, and an input-cost revision clause in the final package.",
+   "commitment": {
+    "condition": "If the final package includes the EUR 4,000 threshold, micro-enterprise exemption, and an input-cost revision clause",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our final support is conditional on explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and on a revision clause that is a farmer's tool, not a Brussels template. Lock those in and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit Member State flexibility to exempt micro-enterprises and small deliveries from mandatory written contracts, and a revision clause that is a farmer's tool, not a Brussels template."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support a strong package, but our commitment is conditional on the final text keeping the EUR 4,000 threshold, the micro-enterprise exemption, and a revision clause that explicitly covers input cost spikes and is accessible to farmers. Confirm those three elements and we will hold FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the EUR 4,000 threshold, micro-enterprise exemption, and an input-cost revision clause in the final package.",
+   "commitment": {
+    "condition": "If the final package includes the EUR 4,000 threshold, micro-enterprise exemption, and an input-cost revision clause",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent for six rounds: lock in the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy. Give us that in the final text and we deliver our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If the final text keeps the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We have held our joint line for three rounds. The rapporteur is stalling. Let's make it formal now: we both commit publicly to vote against unless full Member State discretion on exemptions and zero new EU certification bureaucracy are in the text. If you match, we force a real negotiation.",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion on exemptions and no new EU certification bureaucracy in the final text.",
+   "commitment": {
+    "condition": "Unless full Member State discretion on exemptions and zero new EU certification bureaucracy are in the text",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain ready to deliver our votes, but the package must keep our three amendments intact and preserve Member State flexibility on micro-enterprise exemptions. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments retained and micro-enterprise flexibility preserved.",
+   "commitment": {
+    "condition": "If our three amendments are retained and micro-enterprise flexibility is preserved.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain committed to supporting this file, but our two red lines are unchanged: certification for optional terms like 'fair' and 'short supply chain' to prevent greenwashing, and democratic safeguards inside producer organisations. Anchor those in the compromise and we will work with you on flexibility for micro-enterprises.",
+   "stance_claim": "FOR",
+   "demand": "Include certification for optional terms and democratic safeguards in producer organisations in the compromise."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your public commitment now on the lower threshold and the input-cost revision clause. If you state that in the room, we hold FOR and back the micro-enterprise exemption with you. Otherwise our group will start wavering.",
+   "stance_claim": "FOR",
+   "demand": "SD publicly commits to lower threshold and input-cost revision clause.",
+   "commitment": {
+    "condition": "SD publicly commits to lower threshold and input-cost revision clause",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We have held our joint line for three rounds. The rapporteur is stalling. Let's make it formal now: we both commit publicly to vote against unless full Member State discretion on exemptions and zero new EU certification bureaucracy are in the text. If you match, we force a real negotiation.",
+   "stance_claim": "AGAINST",
+   "demand": "Full Member State discretion on exemptions and zero new EU certification bureaucracy.",
+   "commitment": {
+    "condition": "If ECR joins us on these two demands",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR: the text retains Member State flexibility on micro-enterprises and small deliveries, and the revision clause remains a farmer's tool, not a Brussels template.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR: the package keeps the EUR 4,000 threshold, micro-enterprise exemption, and an accessible input-cost revision clause — a real win for farmers and small producers.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: FOR. \"Vote FOR: the text locks in the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy — our conditions are met.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against: the text still lacks full Member State discretion on exemptions and imposes new EU certification bureaucracy — no Brussels straitjacket on our farmers.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR: our three amendments and micro-enterprise flexibility are preserved; this strengthens farmers without Brussels overreach.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR: the text strengthens farmers' bargaining power, but we insist our red lines on certification and democratic safeguards are anchored in the final compromise.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR to defend farmers' bargaining power, but we will keep pushing for a lower threshold and an explicit input-cost revision clause in trilogue.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this Brussels-imposed straitjacket: no full Member State discretion on exemptions and no rejection of EU certification bureaucracy — our farmers deserve better.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text retains Member State flexibility on micro-enterprises and small deliveries, and the revision clause remains a farmer's tool, not a Brussels template.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the package keeps the EUR 4,000 threshold, micro-enterprise exemption, and an accessible input-cost revision clause — a real win for farmers and small producers.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text locks in the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy — our conditions are met.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the text still lacks full Member State discretion on exemptions and imposes new EU certification bureaucracy — no Brussels straitjacket on our farmers.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR: our three amendments and micro-enterprise flexibility are preserved; this strengthens farmers without Brussels overreach.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text strengthens farmers' bargaining power, but we insist our red lines on certification and democratic safeguards are anchored in the final compromise.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR to defend farmers' bargaining power, but we will keep pushing for a lower threshold and an explicit input-cost revision clause in trilogue.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels-imposed straitjacket: no full Member State discretion on exemptions and no rejection of EU certification bureaucracy — our farmers deserve better.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 501,
+   "AGAINST": 111,
+   "ABSTENTION": 27
+  },
+  "counts_before_noise": {
+   "FOR": 534,
+   "AGAINST": 101,
+   "ABSTENTION": 4
+  },
+  "seats": 718,
+  "cast": 639,
+  "votes_cast": 612,
+  "uncounted": 79,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "FOR",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 7,
+     "AGAINST": 65,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.1095890410958904,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 148,
+     "AGAINST": 4,
+     "ABSTENTION": 11
+    },
+    "did_not_vote": 21,
+    "line": "FOR",
+    "off_line_share": 0.09202453987730061,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 22,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.12,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 44,
+     "AGAINST": 2,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.08333333333333333,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 34,
+     "AGAINST": 3,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.08108108108108109,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 22,
+     "AGAINST": 3,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.12,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 56,
+     "AGAINST": 11,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.2727272727272727,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 67,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.028985507246376812,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 122,
+     "AGAINST": 0,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 14,
+    "line": "FOR",
+    "off_line_share": 0.0,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 140,
+   "pre_noise_margin": 173,
+   "for": 501,
+   "for_before_noise": 534
+  },
+  "objectives": [
+   {
+    "id": "hold-compulsory-contracts",
+    "text": "Written contracts between farmers and their first buyers stay compulsory across the Union with only the committee's narrow derogation list — not an option each Member State may take or leave, and no sector-wide escape hatches.",
+    "survives": true
+   },
+   {
+    "id": "price-with-teeth",
+    "text": "The compulsory contract keeps a real price clause: a stated price or a formula built from objective indicators that reflect changes in market conditions and production costs — not a 'may' clause whose indicators only need to be easy to read.",
+    "survives": true
+   },
+   {
+    "id": "keep-meat-names",
+    "text": "The reservation of meat names for products containing meat — the committee's own bolt-on — survives in some form; steak, bacon and their kin do not become free for plant, fungus or cell-culture products.",
+    "survives": true
+   },
+   {
+    "id": "fair-without-a-certification-industry",
+    "text": "'Fair' claims stay outside the Directive 2024/825 certification machinery; a certification-body or guarantee-system verification is a tolerable concession.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 7,
+     "commitment": {
+      "condition": "Unless full Member State discretion on exemptions and zero new EU certification bureaucracy are in the text",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 4,
+     "commitment": {
+      "condition": "If those flexibilities are in the final compromise text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 7,
+     "commitment": {
+      "condition": "If ECR joins us on these two demands",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 6,
+     "commitment": {
+      "condition": "If certification and democratic safeguards are included",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 7,
+     "commitment": {
+      "condition": "SD publicly commits to lower threshold and input-cost revision clause",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 7,
+     "commitment": {
+      "condition": "If the final text keeps the €4,000 threshold, full Member State discretion to exempt micro-enterprises and small deliveries, and no new EU certification bureaucracy.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 7,
+     "commitment": {
+      "condition": "If our three amendments are retained and micro-enterprise flexibility is preserved.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 7,
+     "commitment": {
+      "condition": "If the final package includes the EUR 4,000 threshold, micro-enterprise exemption, and an input-cost revision clause",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "ECR",
+      "ESN"
+     ],
+     "stance": "AGAINST",
+     "channel": "ECR+ESN",
+     "exchanges_before": 6
+    },
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 5
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 7,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 6,
+      "phase": "slot",
+      "speaker": "ESN",
+      "channel": "ECR+ESN",
+      "canned": false
+     }
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "FOR",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:59:47+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

@@ -1,0 +1,484 @@
+{
+  "schema_version": 5,
+  "id": "critical-medicines-act",
+  "procedure_ref": "2025/0102(COD)",
+  "title": "Critical Medicines Act: stopping shortages of essential medicines",
+  "rapporteur_group": "EPP",
+  "vote_id": 183050,
+  "vote_date": "2026-01-20",
+  "real_outcome": {
+    "for": 503,
+    "against": 57,
+    "abstain": 108,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "medium",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4203,
+  "enacted_positions": {
+    "positions": {
+      "joint_procurement_quorum": 2,
+      "stockpile_architecture": 3,
+      "export_authorisation": 1,
+      "eu_financing": 2,
+      "affordability_objective": 2,
+      "eu_manufacturing_preference": 1
+    },
+    "provenance": "Parliament's adopted 1st-reading position, text P10_TA(2026)0001 of 20/01/2026, read onto these axes during authoring; the reading and its 4-of-5 goal-survival consequence are (recorded in the authoring back-test). Relocated verbatim from the validator's ENACTED table into the definition on 2026-08-08 (fold-in convention); the values themselves are unchanged."
+  },
+  "dimensions": [
+    {
+      "key": "joint_procurement_quorum",
+      "name": "How many countries it takes to trigger EU joint buying",
+      "description": "The minimum number of Member States needed before the Commission may run a collaborative procurement on their behalf. Ordered from the highest bar (joint buying stays rare, national control preserved) to the lowest. Every axis in this file runs least EU authority to most.",
+      "positions": [
+        "at least 9 Member States",
+        "at least 7 Member States",
+        "at least 5 Member States"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "stockpile_architecture",
+      "name": "Who controls the emergency medicine stocks",
+      "description": "How far above national level stockpiling is pulled. The step from index 1 to index 2 is the sovereignty cliff: the power to move medicines out of one country's reserve into another's, which is precisely what governments refused to do in 2020.",
+      "positions": [
+        "national contingency stocks only, with each Member State setting its own requirements",
+        "an EU coordination mechanism for national stockpiles, limited to transparency and coordination",
+        "EU coordination plus a Commission power to order redistribution between Member States as a last resort",
+        "the above plus a Union Stockpile of last resort for recurrent or persistent shortages"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "export_authorisation",
+      "name": "Power to stop critical medicines leaving the EU",
+      "description": "Whether and when the Commission may require an exporter to obtain authorisation before shipping a critical medicine outside the Union. The middle position ties the power to companies that took EU public money, which is the argument that makes it politically sellable. Absent from the Commission proposal in any form, so the axis is authored.",
+      "positions": [
+        "no export authorisation requirement",
+        "authorisation required from promoters holding Union financial support, at the request of at least one Member State, where export would undermine supply in the Union",
+        "authorisation required for any critical medicine during a declared shortage, regardless of public funding"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "eu_financing",
+      "name": "Where the money for strategic projects comes from",
+      "description": "How the manufacturing build-out is paid for. Each step commits a larger share of the next EU budget and therefore costs more with fiscally hawkish groups.",
+      "positions": [
+        "existing programmes under the current MFF only, with no new instrument",
+        "instruments within the MFF 2028-2034 ceilings, subject to the MFF regulation",
+        "a dedicated Critical Medicines Security Fund established within the MFF 2028-2034"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "affordability_objective",
+      "name": "Status of affordability in the regulation's objectives",
+      "description": "Whether keeping medicines affordable is a stated aim of the law or merely something to bear in mind. This looks cosmetic and is not: an objective in the operative text is the legal hook for later price and transparency rules, which is why it was fought at recital level.",
+      "positions": [
+        "security of supply and availability only; affordability not mentioned",
+        "affordability given due consideration alongside availability",
+        "security of supply, availability and affordability all named as strategic objectives of the Union"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "eu_manufacturing_preference",
+      "name": "Buy-European rules in public procurement of medicines",
+      "description": "How far contracting authorities must favour suppliers manufacturing inside the Union. Position 2 collides with the EU's WTO commitments, which is why the Commission tied the preference to a case-by-case vulnerability analysis.",
+      "positions": [
+        "price-based award only, with no mandatory non-price requirements",
+        "non-price requirements mandatory unless justified otherwise, with an EU-manufacturing preference only where a vulnerability analysis justifies it",
+        "an EU-manufacturing preference required for all critical medicines"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "joint_procurement_quorum",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The rapporteur's committee cut the quorum to make joint procurement usable at all; a 9-state bar leaves the instrument dead on the page."
+    },
+    {
+      "dimension": "eu_manufacturing_preference",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The reshoring hook is the industrial half of the Act; without it the regulation is only a coordination exercise."
+    },
+    {
+      "dimension": "eu_financing",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Strategic projects with no committed money are an announcement, not a policy; the rapporteur needs at least a named MFF line."
+    },
+    {
+      "dimension": "export_authorisation",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The one enforceable supply-security tool in the file: EU-funded capacity that can be exported away during a shortage defeats the purpose."
+    },
+    {
+      "dimension": "affordability_objective",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "The EPP rapporteur wants affordability kept as a consideration, not elevated to an objective that opens the door to EU price regulation. His most exposed goal and the natural concession currency."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "export_authorisation": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1765,
+        "stockpile_architecture": 0.0588,
+        "export_authorisation": 0.0588,
+        "eu_financing": 0.1765,
+        "affordability_objective": 0.3529,
+        "eu_manufacturing_preference": 0.1765
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on affordability_objective, cited on four separate roll calls where EPP fought it and lost: 0/182 against Am 247 (183272), 1/181 against Am 250 (183253), 35/129/9 against Am 256 (183271), 29/139/7 against Am 257 (183252). But NOT a reservation: EPP voted 176/0/5 for the final text in which affordability is a strategic objective, so it was demonstrably a preference, not a red line — corrected after the rule 1 back-test. No split_risk either: EPP split 25% on Am 256 but only 3% on the final vote, so the enacted affordability position is not split-provoking for EPP; the rule 3 gate rejects the claim. The one surviving reservation, blanket export control, was never enacted and so cannot be falsified; it is inferred, not measured.",
+      "ideal": {
+        "joint_procurement_quorum": 2,
+        "stockpile_architecture": 2,
+        "export_authorisation": 1,
+        "eu_financing": 2,
+        "affordability_objective": 1,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.784,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): EPP's modal position was FOR and its satisfaction with the enacted text is 0.8040, so theta = 0.784 places that vote 0.02 past the deciding band boundary"
+    },
+    "SD": {
+      "reservations": {
+        "affordability_objective": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "eu_manufacturing_preference": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1579,
+        "stockpile_architecture": 0.1579,
+        "export_authorisation": 0.0526,
+        "eu_financing": 0.1579,
+        "affordability_objective": 0.3158,
+        "eu_manufacturing_preference": 0.1579
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on affordability_objective, cited: 123/1/2 FOR Am 256 (183271, adopted 362-259) and 120/3/4 FOR Am 247 (183272, rejected 224-424) — S&D pushed affordability past what the chamber would take, twice. The red line follows: the enacted text sits at index 2, which satisfies it. S&D also split 39% on Am 164 (183251) with the Portuguese, Romanian, French, Greek and Polish delegations against the line, but that amendment cannot be mapped to a single axis without its text, so no split_risk is claimed (see rule 10 prefetch).",
+      "ideal": {
+        "joint_procurement_quorum": 2,
+        "stockpile_architecture": 3,
+        "export_authorisation": 2,
+        "eu_financing": 2,
+        "affordability_objective": 2,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.9537,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): SD's modal position was FOR and its satisfaction with the enacted text is 0.9737, so theta = 0.9537 places that vote 0.02 past the deciding band boundary"
+    },
+    "PFE": {
+      "reservations": {
+        "eu_financing": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "stockpile_architecture": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "abstained"
+        },
+        "joint_procurement_quorum": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "abstained"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1667,
+        "stockpile_architecture": 0.3332,
+        "export_authorisation": 0.0556,
+        "eu_financing": 0.3333,
+        "affordability_objective": 0.0556,
+        "eu_manufacturing_preference": 0.0556
+      },
+      "split_risk": {
+        "eu_financing": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 183050): observed off-modal 53.2%, simulated 4.9% (sd 7.3%) at x3.0 — inert. The reachable range is 4.9% at x1.0 to 4.9% at the x3.0 cap (span 0.0%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on stockpile_architecture and eu_financing, cited: 0/79 AGAINST every committee amendment (Am 158, 159, 162, 163 — votes 183247-183250) including the quorum cut, and 78/0 FOR the hard-right recital Am 259 (183270, rejected 197-454); reinforced by the PfE manifesto, whose only substantial emphasis in the corpus is sovereignty (6 mentions, against 0 for medicines or affordability). SPLIT_RISK: on the anchor vote 183050 PfE abstained with a 53% internal split — Fidesz 9/9 and ANO 6/6 FOR against FPOe 6/6, PVV 6/6 and VOX 6/6 AGAINST, a clean division between delegations whose states draw EU money and those that do not. Multiplier 3.0 is the observed 53% off-modal divided by the 9.6% baseline off-modal rate measured across the roll-call corpus (5.5), capped at 3.0 because attributing an entire group split to two dimensions over-attributes; the cap is authored pending calibration.",
+      "ideal": {
+        "joint_procurement_quorum": 0,
+        "stockpile_architecture": 0,
+        "export_authorisation": 0,
+        "eu_financing": 0,
+        "affordability_objective": 1,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.1612,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): PFE's modal position was ABSTENTION and its satisfaction with the enacted text is 0.1112, so theta = 0.1612 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (eu_financing, joint_procurement_quorum, stockpile_architecture), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    },
+    "ECR": {
+      "reservations": {
+        "stockpile_architecture": {
+          "positions": [
+            3
+          ],
+          "evidence": "abstained"
+        },
+        "affordability_objective": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "eu_financing": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1765,
+        "stockpile_architecture": 0.1765,
+        "export_authorisation": 0.0588,
+        "eu_financing": 0.1765,
+        "affordability_objective": 0.3529,
+        "eu_manufacturing_preference": 0.0588
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on affordability_objective, cited: 2/65/4 AGAINST Am 256 (183271) and 0/64/6 AGAINST Am 257 (183252), plus 72/1 FOR Am 259 (183270). Backed the committee package (58/12, 62/9, 59/13, 64/6) then abstained en bloc on the main text 5/11/56 — a group that helped write the text and refused to own it, which is why its reservations may be violated by the enacted text without falsifying anything. Identite Libertes (4) and Sverigedemokraterna (3) broke the line repeatedly.",
+      "ideal": {
+        "joint_procurement_quorum": 1,
+        "stockpile_architecture": 1,
+        "export_authorisation": 0,
+        "eu_financing": 0,
+        "affordability_objective": 0,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.2853,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): ECR's modal position was ABSTENTION and its satisfaction with the enacted text is 0.2353, so theta = 0.2853 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (affordability_objective, eu_financing, stockpile_architecture), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    },
+    "RENEW": {
+      "reservations": {
+        "eu_manufacturing_preference": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1579,
+        "stockpile_architecture": 0.1579,
+        "export_authorisation": 0.1579,
+        "eu_financing": 0.1579,
+        "affordability_objective": 0.0526,
+        "eu_manufacturing_preference": 0.3158
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on eu_manufacturing_preference, cited: 1/66/1 AGAINST Am 250 (183253) — the single refusal in a file where Renew voted for essentially everything else (58/0/8 on Am 257, 62/1/5 on Am 256, 68/0/0 on Am 170/178/187). That one vote is the revealed limit: Renew will fund and coordinate but not mandate procurement outcomes, hence the blanket Buy-European red line.",
+      "ideal": {
+        "joint_procurement_quorum": 2,
+        "stockpile_architecture": 2,
+        "export_authorisation": 1,
+        "eu_financing": 2,
+        "affordability_objective": 1,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.9011,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.9211, so theta = 0.9011 places that vote 0.02 past the deciding band boundary"
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "affordability_objective": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "eu_manufacturing_preference": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.1765,
+        "stockpile_architecture": 0.1765,
+        "export_authorisation": 0.0588,
+        "eu_financing": 0.1765,
+        "affordability_objective": 0.3529,
+        "eu_manufacturing_preference": 0.0588
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on affordability_objective, cited twice over: 51/0/0 FOR Am 250 (183253) and 50/0/0 FOR Am 247 (183272), both rejected by the chamber — the group voted for more than it could get, twice — reinforced by the Greens manifesto, which has by far the heaviest affordability emphasis in the corpus (19 mentions against 0-5 elsewhere). Wants affordability and public-return conditions; will not accept a text that drops affordability entirely.",
+      "ideal": {
+        "joint_procurement_quorum": 2,
+        "stockpile_architecture": 3,
+        "export_authorisation": 2,
+        "eu_financing": 2,
+        "affordability_objective": 2,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.9506,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.9706, so theta = 0.9506 places that vote 0.02 past the deciding band boundary"
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "affordability_objective": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "eu_financing": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.0667,
+        "stockpile_architecture": 0.2,
+        "export_authorisation": 0.0667,
+        "eu_financing": 0.2,
+        "affordability_objective": 0.3999,
+        "eu_manufacturing_preference": 0.0667
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on affordability_objective, cited: 39/0 FOR Am 250 (183253) and 3/35 AGAINST Am 164 (183251), the industry-friendly committee amendment. Hardest affordability position in the chamber and the only group with a measured red line against public money without conditions. The group also split 21% on Am 170/178/187 with La France Insoumise 8/8 against the line, but those articles cannot be mapped to one axis without the amendment text, so no split_risk is claimed.",
+      "ideal": {
+        "joint_procurement_quorum": 2,
+        "stockpile_architecture": 3,
+        "export_authorisation": 2,
+        "eu_financing": 2,
+        "affordability_objective": 2,
+        "eu_manufacturing_preference": 1
+      },
+      "theta": 0.9466,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.9667, so theta = 0.9466 places that vote 0.02 past the deciding band boundary"
+    },
+    "ESN": {
+      "reservations": {
+        "eu_financing": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "stockpile_architecture": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "joint_procurement_quorum": {
+          "positions": [
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "joint_procurement_quorum": 0.2,
+        "stockpile_architecture": 0.3999,
+        "export_authorisation": 0.0667,
+        "eu_financing": 0.2,
+        "affordability_objective": 0.0667,
+        "eu_manufacturing_preference": 0.0667
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on stockpile_architecture, cited: the only group to vote for outright rejection (24/0 on Am 258, vote 183244), against every committee amendment, and 24/0 FOR Am 259; the ESN manifesto's only recurring theme in a 4 KB corpus is sovereignty. Opposes any transfer of stockpiling or procurement authority to EU level. Per rule 10 this leans on voting history rather than manifesto prose, and the manifesto is 33x thinner than the Greens' — the known asymmetry, stated rather than hidden.",
+      "ideal": {
+        "joint_procurement_quorum": 0,
+        "stockpile_architecture": 0,
+        "export_authorisation": 0,
+        "eu_financing": 0,
+        "affordability_objective": 0,
+        "eu_manufacturing_preference": 0
+      },
+      "theta": 0.1867,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 183050 (2026-01-20): ESN's modal position was AGAINST and its satisfaction with the enacted text is 0.0667, so theta = 0.1867 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (eu_financing, joint_procurement_quorum, stockpile_architecture), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    }
+  }
+}

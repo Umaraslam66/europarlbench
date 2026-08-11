@@ -1,0 +1,13 @@
+{
+  "_source": "https://api-docs.deepseek.com/api/get-user-balance/ , read 2026-08-09",
+  "_why": "The balance response verbatim from the provider's own docs, kept as a file so the parser is tested against what the endpoint actually returns rather than against a hand-typed approximation. Note that every amount is a STRING and that the currency may not be USD - both are the traps this fixture exists for.",
+  "is_available": true,
+  "balance_infos": [
+    {
+      "currency": "CNY",
+      "total_balance": "110.00",
+      "granted_balance": "10.00",
+      "topped_up_balance": "100.00"
+    }
+  ]
+}

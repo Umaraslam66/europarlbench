@@ -1,0 +1,340 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "deforestation-delay",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4209,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the compromise: it delivers the delayed timelines and reduced burdens our farmers and SMEs need while keeping the EU's deforestation goals intact.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the compromise: it preserves the EU's deforestation objectives while giving operators, especially SMEs, the clarity and lead time they need — a balanced, progressive outcome.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"This regulation still burdens our farmers and SMEs with EU red tape; we vote against this centralist overreach.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"The ECR abstains on this file: we support the delay for SMEs and the simplification of due diligence, but we cannot endorse a regulation that still imposes excessive Brussels-driven reporting burdens on our farmers and foresters.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Support the compromise to simplify due diligence and extend timelines, balancing environmental goals with practical implementation for SMEs and operators.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this weakening of the EU deforestation law: it guts traceability, lets big operators off the hook, and delays action we cannot afford.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: ABSTAIN. \"The delay and weakening of traceability obligations undermine the EU's deforestation fight; we abstain to signal our opposition without blocking the regulation's core objectives.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this bureaucratic extension that burdens European farmers and small producers while failing to protect sovereignty or simplify real obligations.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers the delayed timelines and reduced burdens our farmers and SMEs need while keeping the EU's deforestation goals intact.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it preserves the EU's deforestation objectives while giving operators, especially SMEs, the clarity and lead time they need — a balanced, progressive outcome.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "This regulation still burdens our farmers and SMEs with EU red tape; we vote against this centralist overreach.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "The ECR abstains on this file: we support the delay for SMEs and the simplification of due diligence, but we cannot endorse a regulation that still imposes excessive Brussels-driven reporting burdens on our farmers and foresters.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Support the compromise to simplify due diligence and extend timelines, balancing environmental goals with practical implementation for SMEs and operators.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this weakening of the EU deforestation law: it guts traceability, lets big operators off the hook, and delays action we cannot afford.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "ABSTAIN",
+   "whip": "The delay and weakening of traceability obligations undermine the EU's deforestation fight; we abstain to signal our opposition without blocking the regulation's core objectives.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this bureaucratic extension that burdens European farmers and small producers while failing to protect sovereignty or simplify real obligations.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 395,
+   "AGAINST": 94,
+   "ABSTENTION": 136
+  },
+  "counts_before_noise": {
+   "FOR": 366,
+   "AGAINST": 153,
+   "ABSTENTION": 106
+  },
+  "seats": 719,
+  "cast": 625,
+  "votes_cast": 489,
+  "uncounted": 94,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "ABSTENTION",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 3,
+     "ABSTENTION": 60
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.16666666666666666,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 158,
+     "AGAINST": 0,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 24,
+    "line": "FOR",
+    "off_line_share": 0.036585365853658534,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 23,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 4,
+     "AGAINST": 39,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.20408163265306123,
+    "big_split": true
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 1,
+     "ABSTENTION": 36
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.07692307692307693,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 20,
+     "AGAINST": 2,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.2,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 32,
+     "AGAINST": 24,
+     "ABSTENTION": 19
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.5733333333333334,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 64,
+     "AGAINST": 0,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.04477611940298507,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 106,
+     "AGAINST": 2,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 25,
+    "line": "FOR",
+    "off_line_share": 0.04504504504504504,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 34,
+   "pre_noise_margin": 5,
+   "for": 395,
+   "for_before_noise": 366
+  },
+  "objectives": [
+   {
+    "id": "start-date-holds",
+    "text": "The law starts biting on 30 December 2025 as scheduled; a six-month enforcement grace is the most that can be given, not a full year's postponement.",
+    "survives": true
+   },
+   {
+    "id": "traceability-stays-live",
+    "text": "Small operators may file a lighter declaration, but it stays tied to the plot and kept up to date — geolocation, not a postal address, and updates whenever the facts change.",
+    "survives": true
+   },
+   {
+    "id": "chain-of-custody-survives",
+    "text": "The reference-number chain keeps flowing: cutting it back to the first downstream operator is survivable, cutting the duty out entirely is not.",
+    "survives": true
+   },
+   {
+    "id": "no-standing-invitation-to-reopen",
+    "text": "One simplification round does not become a standing promise to cut again: no review clause carrying a mandate to deregulate further.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "ABSTAIN",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:03:01+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

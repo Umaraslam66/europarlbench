@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "chemicals-cosmetics",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2025-0531-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the health bloc's main tabled demands",
+      "direction": "toward the Left/Verts-ALE and cross-group Friis demands, against the EPP rapporteur's simplification line",
+      "amendments": [
+        "The use in cosmetic products of substances classified as CMR substances of category 1A or 1B, or as endocrine disruptors for human health of category 1 or 2, under Part 3 of Annex VI to Regulation (EC) No 1272/2008, shall be prohibited.",
+        "The intentional use of per- and polyfluoroalkyl substances (PFAS) shall be prohibited in cosmetic products; 'PFAS' means any substance that contains at least one fully fluorinated methyl (CF3-) or methylene (-CF2-) carbon atom.",
+        "In Article 14(1) of Regulation (EC) No 1272/2008, the label shall in addition state intentionally added per- and polyfluoroalkyl substances (PFAS).",
+        "Cosmetic products containing a substance prohibited from use in cosmetic products, or such substance not compliant with a restriction, may continue to be made available on the market for 6 months after the entry into force of the relevant amendments to the relevant Annexes.",
+        "Products containing such a substance placed or made available during the transition period shall bear a clear notice on the front of the packaging indicating the presence of the substance and its classification, including the relevant signal word and hazard pictogram."
+      ],
+      "derived_from": [
+        "Cross-group Friis Am 117 / Left Am 95 / Verts-ALE Am 104 (endocrine-disruptor ban, near verbatim)",
+        "Left Am 101 and recital Am 100 (PFAS use ban, condensed)",
+        "Cross-group Friis Am 116/116rev (PFAS declaration duty under CLP Article 14, near verbatim)",
+        "Left Am 96 (six-month sell-through, condensed; same direction as Left Am 93)",
+        "Left Am 97 (front-of-pack warning during the transition, condensed)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's simplification line, against the health bloc",
+      "amendments": [
+        "The Commission may grant a derogation from the cosmetics prohibition only where all conditions are fulfilled and after consulting relevant stakeholders; an alternative counts as suitable only if it is safe, provides equivalent function, and is technically and economically feasible, with costs and supply conditions allowing sustained production.",
+        "The transition periods for products containing a newly banned substance remain tiered: shortest where the substance was found unsafe, short where no derogation request was even submitted, and longest where the substance was found safe but the derogation was refused because a suitable alternative exists.",
+        "This Regulation simplifies procedures and removes unnecessary regulatory burdens under the CLP, Cosmetics and Fertilising Products Regulations while maintaining the same level of protection of human health and of the environment; it adds no new hazard class to the automatic cosmetics ban.",
+        "The cosmetics prohibition does not apply where the sole basis of classification is an oral or inhalation route of exposure not relevant to cosmetic use; where a potential risk arises from incidental ingestion or inhalation, the Commission requests an SCCS opinion on the substance in those product types without undue delay."
+      ],
+      "derived_from": [
+        "Committee Am 49, 53 and 55, with recital Am 18 ('may grant', stakeholder consultation, feasibility test — the committee's own gate, condensed)",
+        "Committee Am 21/61 (tiered transition periods, condensed without the figures)",
+        "The committee report's simplification framing (recital 2 direction; ESN Am 106 restates the same recital). Authored as a scope statement from the committee direction in the file notes.",
+        "Existing Article 15(5) carve-out retained in the committee text (also the opening half of PfE Am 99, without its added framing)"
+      ]
+    }
+  ]
+}

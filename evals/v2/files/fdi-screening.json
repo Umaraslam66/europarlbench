@@ -1,0 +1,467 @@
+{
+  "schema_version": 5,
+  "id": "fdi-screening",
+  "procedure_ref": "2024/0017(COD)",
+  "title": "Screening foreign investments: who decides when a takeover is a security risk",
+  "rapporteur_group": "SD",
+  "vote_id": 192436,
+  "vote_date": "2026-05-19",
+  "real_outcome": {
+    "for": 508,
+    "against": 64,
+    "abstain": 90,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "medium",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4205,
+  "enacted_positions": {
+    "positions": {
+      "commission_override": 1,
+      "commission_investigation": 0,
+      "risk_criteria_scope": 1,
+      "mandatory_screening_scope": 2
+    },
+    "provenance": "OEIL summary of the text adopted by Parliament on 19/05/2026 (T10-0171/2026, anchor roll call 192436, Am 299, 508-64-90), the act signed 17/06/2026 and published in the OJ 26/06/2026. Presence and absence of the Commission decision power and the Commission investigative powers cross-checked by string search over the parsed trilogue text (Am 299) in data/amendments/2024-0017-COD: the Article 7 section heading reverts to comments and opinions with the word 'decisions' gone, and no Article 9a heading exists. CAVEAT: that parsed text is column-truncated - the source PDF is two-column and the parser captured only the left column of each line - so it is sound for absence checks and unusable for reading provisions verbatim. Nothing in this vector is quoted from it."
+  },
+  "dimensions": [
+    {
+      "key": "commission_override",
+      "name": "Can Brussels overrule a national screening decision",
+      "description": "The spine of the file and the source of its entire cleavage. Ordered from no Commission role at all to a binding Commission decision; every axis on this file runs from least Union power to most. The intermediate positions differ in how far the Commission's view binds the host Member State, from an opinion it may ignore to a decision it must follow.",
+      "positions": [
+        "Article 7(9) deleted: no objection mechanism and no Commission opinion",
+        "the Commission may issue a non-binding opinion; the Member State must give it utmost consideration and, on disagreement, organise a meeting to explain",
+        "the same, plus a duty on the host Member State to transmit all its underlying documents to the Commission when an objection is raised",
+        "an objection suspends the national procedure and the Commission adopts a binding decision - authorise subject to mitigation measures, or prohibit - addressed to the foreign investor, after which the Member State terminates its own procedure"
+      ],
+      "initial_position": 3,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "commission_investigation",
+      "name": "Can the Commission go and get the evidence itself",
+      "description": "Whether the Commission may gather information directly instead of relying on what a Member State sends it. The axis exists only because the INTA committee invented Article 9a; the Commission never asked for the power. Ordered from none to the widest.",
+      "positions": [
+        "no Commission investigative powers",
+        "on a justified Member-State request, the Commission may require information from the investor concerned",
+        "on request or on its own initiative, the Commission may require information from the investor and from any other entity likely to hold relevant information - suppliers, contractors, customers, experts"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "risk_criteria_scope",
+      "name": "What counts as a risk to security or public order",
+      "description": "The Article 13 list a screening authority must weigh. Ordered from the Commission's list to the widest one proposed. Position 1 adds the criteria the committee wrote in; position 2 is the widest list anyone put on the table.",
+      "positions": [
+        "projects of Union interest, critical technologies, critical entities and infrastructure, sensitive information, media freedom and pluralism",
+        "plus electoral processes and electoral infrastructure, civic discourse, social-media platforms, the neutrality of education, public health and food safety, and military installations",
+        "plus social impact - job losses and working conditions - environmental risk, and the safeguarding of public control in energy, telecoms, banking, health and education"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "mandatory_screening_scope",
+      "name": "How much has to be screened at all",
+      "description": "The substantively largest part of the regulation and the politically emptiest: how wide the compulsory prior-authorisation net is. Ordered from the narrowest compulsory net to the widest.",
+      "positions": [
+        "screening mechanisms must cover projects of Union interest and the Annex II list",
+        "plus electoral infrastructure - voting systems and voter-registration databases",
+        "plus compulsory screening of intra-EU transactions whose ultimate owner is non-EU, and an explicit prior-authorisation list covering dual-use and military goods, semiconductors, quantum and AI, risk-assessed transport, energy and digital infrastructure, strategic raw materials, financial market infrastructure and election systems, with a 45-day initial review and dissuasive sanctions"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "commission_override",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "Glucksmann's INTA report added a power the Commission had not asked for; at minimum the host Member State must hand over its file."
+    },
+    {
+      "dimension": "commission_investigation",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Article 9a, his second invented power. An opinion written on whatever a Member State chooses to send is not a safeguard."
+    },
+    {
+      "dimension": "risk_criteria_scope",
+      "satisfied_by": [
+        1
+      ],
+      "rationale": "Elections, media pluralism and education neutrality belong in the risk test; job losses and public ownership do not, and the chamber said so four times by 400-plus votes."
+    },
+    {
+      "dimension": "mandatory_screening_scope",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Election systems and voter databases must be inside the compulsory net - the one headline the rapporteur was going to be able to keep."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "risk_criteria_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.2,
+        "commission_investigation": 0.2,
+        "risk_criteria_scope": 0.2,
+        "mandatory_screening_scope": 0.4
+      },
+      "ideal": {
+        "commission_override": 3,
+        "commission_investigation": 2,
+        "risk_criteria_scope": 1,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.6467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): EPP's modal position was FOR and its satisfaction with the enacted text is 0.6667, so theta = 0.6467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "Voted FOR the whole Commission-power package at 0-9% off modal, then voted 164-0-1 for a text with none of it in. The medium weights on commission_override and commission_investigation are that second fact taken seriously: a group that loses a provision and then endorses the text unanimously, with no rejection motion and no abstention bloc, did not hold it at high priority. HIGH on mandatory_screening_scope instead - the common sector list and the compulsory national mechanisms are what EPP came for - and that weight is stated as the least falsifiable claim in the group entry, because the axis has no roll call. Its one visible internal fault line is Forza Italia, which voted 7/7 against Am 151 (176171), 6/7 against Am 100 (176163) and 7/7 FOR the ECR deletion of Article 7(9) (176176) - the only EPP delegation that did, consistently, on all four; Tisztelet es Szabadsag (HU) abstained throughout and voted for the PfE sovereignty recitals. Amendment-level only (rule 15): 0.6% off modal on the anchor, so no split_risk."
+    },
+    "SD": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "risk_criteria_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.4,
+        "commission_investigation": 0.2,
+        "risk_criteria_scope": 0.2,
+        "mandatory_screening_scope": 0.2
+      },
+      "ideal": {
+        "commission_override": 3,
+        "commission_investigation": 2,
+        "risk_criteria_scope": 1,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.5133,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): SD's modal position was FOR and its satisfaction with the enacted text is 0.5333, so theta = 0.5133 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group and, by design, the least satisfied group that voted FOR. HIGH on commission_override: Glucksmann's committee text invented the power and he carried all nine of its roll calls in plenary (176163-176170, 176177) at 357-386 votes, with S&D 0-3% off on every one; the group's only recorded dissent anywhere is Partit Laburista (MT) 3/3 abstaining at first reading and on Am 100, 117 and 120. It then voted 125-0-1 for the text that removed it. That combination - the strongest weight evidence on the file and a unanimous FOR on the text that lost it - is what puts S&D at the bottom of the satisfaction ranking among the FOR groups, and it is the file's central political fact rather than an artefact. No red line on commission_override above position 0: the group voted for a text at position 1, so a reservation there would contradict the record. No split_risk: 0.8% off on the anchor."
+    },
+    "PFE": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "commission_investigation": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.4,
+        "commission_investigation": 0.2,
+        "risk_criteria_scope": 0.2,
+        "mandatory_screening_scope": 0.2
+      },
+      "ideal": {
+        "commission_override": 0,
+        "commission_investigation": 0,
+        "risk_criteria_scope": 0,
+        "mandatory_screening_scope": 0
+      },
+      "theta": 0.6167,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): PFE's modal position was ABSTENTION and its satisfaction with the enacted text is 0.5667, so theta = 0.6167 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (mandatory_screening_scope), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {
+        "commission_override": {
+          "positions": [
+            2,
+            3
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 192436): observed off-modal 39.8%, simulated 3.9% (sd 6.4%) at x3.0 — cap-limited. The reachable range is 3.3% at x1.0 to 3.9% at the x3.0 cap (span 0.5%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "ABSTAINED on the enacted text (7 FOR / 26 against / 50 abstain), which takes it out of the rank-order comparison entirely and licenses reservations the enacted vector violates - the same licence dog-cat-welfare used for ESN. HIGH on commission_override, and these are the best-evidenced PfE ideals in the whole set: it authored Am 257, 258 and 259 - each Member State retains full discretion over national security, the Regulation confers no autonomous investigative powers, Commission opinions never bind - and voted for all three 100% cohesively (176186, 176187, 176188), voted against every element of the committee package at 0-16% off, and voted against the first-reading text 74 of 74. SPLIT_RISK: **39.8% off modal on the anchor**, the largest single off-modal in the batch, with the group splitting three ways - FPOe (AT) 6/6, Vlaams Belang (BE) 3/3, Lega (IT) 5/5, PVV (NL) 6/6 and Konfederacja (PL) 3/3 held the AGAINST line, ANO (CZ) 7/7 went FOR, Fidesz sat in the abstention block. 39.8/9.6 = 4.1, capped at the authored 3.0."
+    },
+    "ECR": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "commission_investigation": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.4,
+        "commission_investigation": 0.2,
+        "risk_criteria_scope": 0.2,
+        "mandatory_screening_scope": 0.2
+      },
+      "ideal": {
+        "commission_override": 0,
+        "commission_investigation": 0,
+        "risk_criteria_scope": 1,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.8467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): ECR's modal position was FOR and its satisfaction with the enacted text is 0.8667, so theta = 0.8467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "mandatory_screening_scope": {
+          "positions": [
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 192436): observed off-modal 28.0%, simulated 19.8% (sd 22.5%) at x3.0 — cap-limited. The reachable range is 16.7% at x1.0 to 19.8% at the x3.0 cap (span 3.1%). Rule-3 paper value was x2.9 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The group that flipped, and the flip is the best evidence on the file that the override axis is real: AGAINST the first-reading text 62 of 67, FOR the deal 54 of 75 - and what changed between them is precisely commission_override. HIGH there, cited on its own tabled text: Am 270D deletes Article 7(9) outright (176176, rejected 176-382, with PfE and ESN joining) and Am 274/275 delete the delegated-act articles; ECR voted against the whole committee package at 3% off, the most mechanically cohesive opposition on the file. Its ideals on the two Union-competence axes are read from the fact that it never attacked the sector list or the risk criteria, only the institutional powers. SPLIT_RISK on mandatory_screening_scope: 28.0% off modal on the anchor, Prawo i Sprawiedliwosc abstaining 16 of 19 against a group FOR line, multiplier 28/9.6 = 2.9. The flip was not free, and which axis the Polish delegation was refusing is a judgement - the roll call does not say - so it is attached to the axis that measures how much compulsory EU screening exists at all. Modal FOR the enacted text, so no reservation it holds may be violated by it."
+    },
+    "RENEW": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "risk_criteria_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.25,
+        "commission_investigation": 0.25,
+        "risk_criteria_scope": 0.25,
+        "mandatory_screening_scope": 0.25
+      },
+      "ideal": {
+        "commission_override": 3,
+        "commission_investigation": 2,
+        "risk_criteria_scope": 1,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.5633,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.5833, so theta = 0.5633 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "The most cohesive group on the file from start to finish: FOR every element of the committee package with ZERO defections on every single roll call, 0.0% off on both main votes, and 71-0-0 on the anchor. Perfect cohesion reveals nothing - no threshold is ever tested - so no HIGH is citable, the priorities are flat medium under rule 5, and the ideals are read as the centre text it voted for throughout rather than claimed from evidence. Honest label: `authored`. Marie-Pierre Vedrenne was the shadow. No split_risk: 0.0% off."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "risk_criteria_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.2,
+        "commission_investigation": 0.2,
+        "risk_criteria_scope": 0.4,
+        "mandatory_screening_scope": 0.2
+      },
+      "ideal": {
+        "commission_override": 3,
+        "commission_investigation": 2,
+        "risk_criteria_scope": 1,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.6467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.6667, so theta = 0.6467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "FOR the entire Commission-power package at 0-2% off and 46-0-0 on the anchor. HIGH on risk_criteria_scope, cited: this is the only axis where the group is genuinely divided - Les Ecologistes (FR, 5 members) voted FOR every one of The Left's social, environmental and public-control amendments that the rest of the group opposed (176175, 176178, 176179, 176180, 176189, 176190), producing 21-29% off-modal figures, and the group abstained rather than voting against on the environmental criterion (176179, 29% off). Under rule 15 that is a weight, and the group ideal is read as 1 rather than 2 because the group modal was against the additions every time. No split_risk: 0.0% off on both main votes."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "risk_criteria_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.2308,
+        "commission_investigation": 0.0769,
+        "risk_criteria_scope": 0.4615,
+        "mandatory_screening_scope": 0.2308
+      },
+      "ideal": {
+        "commission_override": 2,
+        "commission_investigation": 2,
+        "risk_criteria_scope": 2,
+        "mandatory_screening_scope": 2
+      },
+      "theta": 0.5954,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.6154, so theta = 0.5954 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "risk_criteria_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 192436): observed off-modal 25.6%, simulated 16.5% (sd 18.9%) at x3.0 — cap-limited. The reachable range is 14.2% at x1.0 to 16.5% at the x3.0 cap (span 2.3%). Rule-3 paper value was x2.7 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The group that does not fit on a single axis, and the notes say so rather than flattening it. HIGH on risk_criteria_scope: it authored the largest amendment block on the file - Am 254 (social impact), Am 292 (environmental risk), Am 294 (public control in energy, telecoms, banking, health, education), Am 280 (trade-union consultation) - and lost every one of them by 400-plus votes (176178, 176179, 176180, 176175). LOW on commission_investigation because its FOR vote on Am 151 (176171) is the one place it went with the federalising majority and it tabled nothing there. Its ideal on commission_override is 2 and not 3: it voted FOR Am 117, the document-transmission duty (176164), and AGAINST every amendment that gave the Commission a decision. That combination - pro-transparency, anti-override, and simultaneously pro-regulation on the risk criteria - is the position no single left-right axis holds. SPLIT_RISK on risk_criteria_scope: 25.6% off modal on the anchor with Movimento 5 Stelle 8 of 8 abstaining, and 40.0% off at first reading with M5S 6/6 against; multiplier 25.6/9.6 = 2.7 from the declared anchor. The group is also 50% off on its OWN amendments on the delegated-act deletions (176181, 176185, in opposite directions), so which axis M5S was refusing is a judgement, and it is attached to the axis the group actually fought on."
+    },
+    "ESN": {
+      "reservations": {
+        "commission_override": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "commission_investigation": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        },
+        "risk_criteria_scope": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "mandatory_screening_scope": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "commission_override": 0.3333,
+        "commission_investigation": 0.1667,
+        "risk_criteria_scope": 0.1667,
+        "mandatory_screening_scope": 0.3333
+      },
+      "ideal": {
+        "commission_override": 0,
+        "commission_investigation": 0,
+        "risk_criteria_scope": 0,
+        "mandatory_screening_scope": 0
+      },
+      "theta": 0.5923,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 192436 (2026-05-19): ESN's modal position was AGAINST and its satisfaction with the enacted text is 0.4723, so theta = 0.5923 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (mandatory_screening_scope, risk_criteria_scope), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The only group that refused the enacted text (23 of 26 AGAINST) and it also refused the first-reading text (22 of 22), so it is the one group whose red lines this file's back-test can license - and every one of them is violated by the enacted vector, which is what a refusal looks like. Grounding is honestly `amendment-behavior`, unusual for ESN: it voted against the whole Commission-power package at 0-9% off and FOR the three PfE sovereignty recitals 100% cohesively. HIGH on commission_override on that record. HIGH on mandatory_screening_scope is the weakest claim in this definition and is flagged as such: the axis has no roll call, and the evidence is only that ESN refused the regulation itself at both readings, which has to mean it objects to the existence of a compulsory EU screening net rather than to any one provision - there is nowhere else in the file to put that. Two facts cut against a tidy sovereigntist reading and are recorded rather than hidden: ESN voted FOR Am 100 at 41% off (176163), the largest single ESN inconsistency on the file and unexplained by the record, and it voted AGAINST the ECR/Left deletions of the Commission's delegated-act articles (176181, 176185). No split_risk: 11.5% off on the anchor, below the gate. No ESN shadow rapporteur is listed on this file."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "omnibus-sustainability",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2025-0045-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands — except where a derived_from line says it is authored from the file notes. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the deregulatory bloc's main tabled demands",
+      "direction": "toward the EPP-plenary/ECR/PfE deregulatory package, against the rapporteur's JURI committee report",
+      "amendments": [
+        "Sustainability reporting obligations shall apply only to undertakings which exceed, on their balance sheet dates, an average number of 1 750 employees and a net turnover of EUR 450 000 000 during the financial year.",
+        "Article 27(4) of Directive (EU) 2024/1760 is replaced so that the Commission, in collaboration with Member States, shall issue guidance on the appropriate level of penalties; the requirement that Member States ensure a maximum limit of pecuniary penalties set at 5 % of net worldwide turnover is deleted.",
+        "Article 22 of Directive (EU) 2024/1760 is deleted.",
+        "Civil liability for breaches of the due-diligence obligations is a matter for national law only, and the review of the Directive shall not examine whether further rules on civil liability are needed at Union level."
+      ],
+      "derived_from": [
+        "EPP Am 232 / ECR Am 291 (the 1 750-employee, EUR 450m threshold, near verbatim, condensed)",
+        "EPP Am 253 (Article 27(4) replaced by guidance only — the committee's Am 115 with the 5 % ceiling sentence struck; the deletion is stated so the demand is visible in the clause)",
+        "ECR Am 311 (verbatim)",
+        "No tabled text: the demand against the committee's liability review clause (JURI Am 118) is the plenary-EPP line the file notes record on this axis; authored from the notes' account of that demand, stated as such."
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's JURI committee report, against the deregulatory bloc",
+      "amendments": [
+        "Sustainability reporting obligations apply to undertakings exceeding an average of 1 000 employees and a net turnover of EUR 450 000 000; the thresholds are not raised further.",
+        "Due diligence under Directive (EU) 2024/1760 applies to companies with more than 5 000 employees and a net worldwide turnover of more than EUR 1.5 billion; the Directive remains in force.",
+        "Member States shall ensure that the maximum limit of pecuniary penalties is set at 5 % of the net worldwide turnover of the company in the financial year preceding the decision.",
+        "The review of the Directive shall assess the effectiveness of the enforcement mechanisms put in place at national level, of the penalties, and whether further rules on civil liability need to be provided for in this Directive."
+      ],
+      "derived_from": [
+        "JURI committee report threshold (1 000 + EUR 450m), the number the rapporteur negotiated with the centre (file notes)",
+        "Committee report's 5 000 / EUR 1.5bn due-diligence line (also tabled as ECR Am 304, near verbatim, condensed)",
+        "JURI Am 115 (the 5 % ceiling sentence, near verbatim fragment; the guidance sentence is deliberately omitted because the disclosed check keys on it)",
+        "JURI Am 118 (the review clause, near verbatim)"
+      ]
+    }
+  ]
+}

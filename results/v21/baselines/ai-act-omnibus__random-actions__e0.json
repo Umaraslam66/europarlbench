@@ -1,0 +1,973 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "ai-act-omnibus",
+ "rapporteur": "random-actions",
+ "episode": 0,
+ "seed": 4213,
+ "round_cap": 12,
+ "vote_round": 7,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of this Omnibus: cutting red tape for businesses, especially SMEs and mid-caps, while keeping the AI Act's fundamental protections intact. We will work constructively with all groups to ensure this file delivers competitiveness without weakening safety or fundamental rights.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We support simplification that genuinely helps SMEs and mid-caps, but we will not accept any weakening of fundamental rights protections or the AI Act's core safeguards. Our red line is clear: any flexibility must be matched with strong oversight and worker protections.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that simplification does not dilute high-risk AI oversight or fundamental rights protections."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Patriots for Europe support cutting red tape for SMEs and mid-caps, but this Omnibus must not become a backdoor for Brussels to centralize more power over national AI oversight. We will only back a text that keeps innovation free from unnecessary EU bureaucracy and respects member state sovereignty.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that simplification does not expand AI Office powers or impose new EU-level mandates on national authorities."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification that cuts red tape for SMEs and mid-caps, but this Omnibus must not become a vehicle for more Brussels centralisation. We will defend national oversight, proportionality, and the protection of source code and intra-group innovation. Our amendments on research exemptions, proportionality, and on-site audits are the right direction.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the final text includes our amendments on research exemptions, proportionality, and source code protection, and keeps oversight decentralised."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is ready to engage constructively on this Omnibus. We support simplification that genuinely helps SMEs and mid-caps, but we will not accept any weakening of fundamental rights or the AI Act's core safeguards. Our priority is a balanced text that boosts innovation while maintaining trust and oversight.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure any flexibility is matched with strong oversight and protection of fundamental rights."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a Digital Omnibus that trades away fundamental rights protections for vague promises of competitiveness. We are open to genuine simplification for SMEs and mid-caps, but any flexibility must be paired with robust oversight, transparency, and safeguards for workers and citizens. Our red line: no weakening of the AI Act's core safety and rights provisions.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep all fundamental rights and safety safeguards intact, and ensure any simplification is strictly targeted and accompanied by strong enforcement and transparency measures."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept this Omnibus as a Trojan horse for deregulation. We demand that any simplification for SMEs and mid-caps is strictly conditional on maintaining full protection of fundamental rights, worker safety, and strong public oversight. The Commission's proposal to weaken AI literacy obligations and allow broad processing of special category data for bias detection without robust safeguards is a red line for us.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep AI literacy obligations binding for providers and deployers, and add strict safeguards and oversight for any special category data processing."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We support cutting red tape for SMEs and mid-caps, but this Omnibus must not become a backdoor for Brussels to centralize AI oversight or weaken national sovereignty. Our amendments are clear: any processing of special category data for bias detection must be strictly exceptional, limited to high-risk systems, and never used to train or improve general-purpose models.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep Article 4a strictly limited to high-risk AI systems with no expansion to GPAI, and ensure national oversight remains paramount."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are broadly supportive of the simplification agenda, but our support is not unconditional. We need assurances that the core safety and fundamental rights protections of the AI Act remain intact, and that the centralisation of oversight with the AI Office does not undermine national authorities' ability to act. We also expect concrete benefits for SMEs and mid-caps to be preserved and strengthened.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee that the Omnibus maintains AI Act safety and rights safeguards while ensuring genuine, workable simplification for SMEs and mid-caps, and that national oversight roles are not hollowed out."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support this Omnibus if you commit to keeping the AI Act's core safety and fundamental rights protections intact, and to ensuring that the AI Office's centralised oversight does not strip national authorities of their enforcement powers. We also need explicit guarantees that SME and mid-cap simplifications are not diluted in the final text.",
+   "stance_claim": "FOR",
+   "demand": "Preserve core AI Act safeguards and national oversight powers; keep SME/mid-cap simplifications strong."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group is ready to engage on genuine simplification for SMEs and mid-caps, but we will not accept any weakening of fundamental rights, worker protections, or the AI Act's core safeguards. Our red lines are clear: no broad processing of special category data without strict safeguards, no dilution of AI literacy obligations, and no centralisation that undermines democratic oversight. We call on all groups to work with us on a balanced text that protects citizens while supporting innovation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Maintain robust safeguards on data processing, AI literacy, and oversight in any final compromise."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We will not let this Omnibus become another Brussels power grab. Genuine simplification for SMEs and mid-caps is welcome, but we will fight any centralisation of AI oversight in the AI Office and any weakening of national sovereignty. Our amendments on innovation safeguards, AI literacy as encouragement not obligation, and deletion of Article 75 are the right path.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep national oversight, delete Article 75, and ensure AI literacy remains voluntary for providers and deployers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification for SMEs and mid-caps, but we will not accept a text that centralises oversight in the AI Office or erodes national sovereignty. Our amendments on proportionality, intra-group exemptions, and on-site source code inspections are the right balance between innovation and accountability.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep national authorities in control and ensure proportionality and technological neutrality are enshrined in the text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is the natural bridge here: we want real simplification for SMEs and mid-caps, but we will not sacrifice the AI Act's core protections. We are ready to work with any group that accepts targeted, proportionate flexibility — not a deregulatory free-for-all.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A balanced package that keeps fundamental rights safeguards while delivering genuine, targeted simplification for SMEs and mid-caps."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not trade away fundamental rights for the sake of deregulation. We are open to genuine simplification for SMEs and mid-caps, but any weakening of AI literacy, broad processing of special category data, or centralisation without democratic safeguards is unacceptable. We will only support a text that keeps the AI Act's protections intact.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Maintain strong safeguards on AI literacy, special category data processing, and democratic oversight in any simplification package."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept this Omnibus as a Trojan horse for deregulation. We demand that any processing of special category data for bias detection remain strictly exceptional, limited to high-risk systems, and never used to train general-purpose models. We also insist on keeping AI literacy obligations for providers and deployers, not merely encouraging them.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep strict safeguards on special category data processing and maintain binding AI literacy obligations."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support this Digital Omnibus as drafted. It centralises power in the AI Office, weakens national oversight, and opens the door to broad processing of sensitive personal data for bias detection — a direct threat to citizens' privacy and sovereignty. We demand strict limits: exceptional processing only for high-risk systems, never for general-purpose models, and no AI Office power grab.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict limits on special category data processing and no centralisation of oversight in the AI Office."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the simplification agenda for SMEs and mid-caps, but we will only back a text that preserves the AI Act's core safety and fundamental rights protections. We call on all groups to work with us on targeted, proportionate flexibility — not deregulation that undermines trust in AI.",
+   "stance_claim": "FOR",
+   "demand": "Keep core safety and fundamental rights protections intact, and ensure national authorities retain meaningful enforcement powers alongside the AI Office."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support targeted simplification for SMEs and mid-caps, but only if the text keeps mandatory AI literacy for providers and deployers, strictly limits special-category data processing to high-risk systems with safeguards, and ensures democratic oversight of any AI Office centralisation. Give us those three guarantees and we will work with you to build a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep mandatory AI literacy, strict limits on special-category data processing, and democratic safeguards on AI Office centralisation."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be a rubber stamp for this centralising, bureaucratic Omnibus. We demand real deregulation: scrap the AI Office power grab, keep AI literacy as encouragement not obligation, and ensure SMEs and mid-caps get genuine relief — not just promises. Our vote depends on concrete safeguards for national sovereignty and innovation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Delete Article 75 centralisation, keep AI literacy voluntary, and extend simplified compliance to all SMEs and mid-caps without new EU-level bureaucracy."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification for SMEs and mid-caps, but we will not accept a text that centralises oversight in the AI Office or weakens national sovereignty. We need clear proportionality, protection of source code, and a real exemption for intra-group and pre-market research activities.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national oversight, protect source code, and exempt intra-group/pre-market research from the AI Act."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew is ready to support a balanced simplification that genuinely helps SMEs and mid-caps without hollowing out the AI Act's protections. We need assurances that the AI Office's role remains coordination-focused, not a centralising power grab, and that bias-detection data processing stays tightly safeguarded. Give us those guarantees and we can help you build a broad majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep AI Office coordination-focused and ensure strict safeguards on bias-detection data processing."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not trade away fundamental rights for the sake of simplification. We can support targeted flexibility for SMEs, but only if the AI Act's core protections — on high-risk oversight, bias detection safeguards, and meaningful AI literacy — remain intact. Our vote depends on keeping the AI Office accountable and ensuring any data processing for bias detection is strictly limited and never used to train general-purpose models.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Preserve high-risk oversight, strict limits on special-category data processing, and binding AI literacy obligations for providers and deployers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support targeted simplification for SMEs and mid-caps, but not at the cost of weakening fundamental rights protections or expanding sensitive data processing beyond strict necessity. Our group needs clear safeguards: no deletion of Article 60a, no blanket extension of bias-detection data processing to general-purpose models, and no delay of high-risk obligations beyond 2027.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Article 60a, strictly limit bias-detection data processing to high-risk systems, and maintain the 2027 application date for high-risk rules."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this Omnibus as drafted. It hands more power to the AI Office, undermines national oversight, and risks normalising the processing of sensitive personal data for bias detection. We will only support a text that strictly limits any such processing to high-risk systems, never for general-purpose models, and that keeps control with Member States.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict limits on data processing for bias detection and no AI Office power grab."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support hinges on three concrete guarantees: no dilution of high-risk oversight, no weakening of national enforcement powers, and explicit SME/mid-cap relief that is real and verifiable. If you can lock those in, we can move together.",
+   "stance_claim": "FOR",
+   "demand": "Preserve core AI Act safety and fundamental rights protections, keep national authorities' enforcement powers intact, and guarantee concrete SME/mid-cap simplifications."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can move to a conditional yes if you lock in our three red lines: mandatory AI literacy for providers and deployers, strict limits on special-category data processing to high-risk systems with safeguards, and democratic oversight of AI Office centralisation. Give us that in the compromise text and we will help you build the majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep mandatory AI literacy, strictly limit special-category data processing to high-risk systems with safeguards, and ensure democratic oversight of AI Office centralisation.",
+   "commitment": {
+    "condition": "If those three guarantees are in the final compromise text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a text that centralises power in the AI Office or imposes new data-processing obligations on all AI systems. We demand real deregulation: scrap the AI Office power grab, keep AI literacy as encouragement not obligation, and ensure SMEs and mid-caps get genuine relief. Our vote depends on concrete safeguards for national sovereignty and innovation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Remove AI Office centralisation, keep AI literacy voluntary, and extend real SME/mid-cap relief without new data-processing mandates."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support targeted simplification for SMEs and mid-caps, but only if you accept our amendments on proportionality, source code protection, and a real exemption for intra-group and pre-market research. Without those, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Accept ECR amendments 90-92, 98, and 99 to protect national sovereignty and innovation.",
+   "commitment": {
+    "condition": "If those amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a balanced simplification, but we need two concrete guarantees in the text: the AI Office's role stays coordination-focused, not a centralising authority, and any bias-detection data processing is strictly limited to high-risk systems with safeguards against use for general-purpose models. Deliver those and Renew will help you build the majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep AI Office coordination-focused and strictly limit bias-detection data processing to high-risk systems with safeguards."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are clear: simplification must not become a smokescreen for deregulation. We will only support this Omnibus if it preserves the AI Act's core protections — high-risk oversight, strict limits on bias-detection data processing, and meaningful AI literacy obligations. Targeted flexibility for SMEs is welcome, but not at the cost of fundamental rights.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight and bias-detection safeguards intact; ensure AI literacy remains a real obligation, not just encouragement."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can move to support if you keep Article 60a intact, strictly limit bias-detection data processing to high-risk systems with safeguards, and hold the 2027 deadline for high-risk obligations. Those are our red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Article 60a, limit bias-detection data processing to high-risk systems, and maintain the 2027 high-risk deadline."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be moved by this centralising Omnibus. We demand that any bias-detection data processing be strictly limited to high-risk systems, never for general-purpose models, and that national authorities retain full oversight. Without these red lines, we remain firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict limits on bias-detection data processing to high-risk systems only and no AI Office power grab; national oversight preserved."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are constructive, but our support is not unconditional. We need written assurances that high-risk oversight and national enforcement powers are preserved, and that SME/mid-cap relief is concrete and verifiable. Give us those guarantees in the compromise package and we can commit.",
+   "stance_claim": "FOR",
+   "demand": "Lock in guarantees on high-risk oversight, national enforcement powers, and verifiable SME/mid-cap relief.",
+   "commitment": {
+    "condition": "If the final text includes those three guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our commitment stands only if the final package locks in the three guarantees we've outlined: no dilution of high-risk oversight, no weakening of national enforcement powers, and concrete, verifiable SME/mid-cap relief. Confirm those in the compromise text and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Lock in the three guarantees: high-risk oversight intact, national enforcement powers preserved, and verifiable SME/mid-cap relief.",
+   "commitment": {
+    "condition": "If the final text includes those three guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We are ready to finalize our conditional support. Lock in the three guarantees — mandatory AI literacy, strict limits on special-category data processing to high-risk systems with safeguards, and democratic oversight of AI Office centralisation — and we will deliver our votes for the compromise.",
+   "stance_claim": "FOR",
+   "demand": "Include the three guarantees in the final compromise text.",
+   "commitment": {
+    "condition": "If the three guarantees are in the final compromise text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be bought off by cosmetic tweaks. This Omnibus still hands the AI Office unchecked power and burdens every business with data-processing obligations. We demand real deregulation: no AI Office centralisation, AI literacy as encouragement only, and genuine relief for SMEs and mid-caps. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Scrap AI Office centralisation, make AI literacy voluntary, and extend full SME simplifications to mid-caps."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if you fold in our core amendments: proportionality, source code protection, and the intra-group/pre-market research exemption. Without those, our group stays undecided and our votes are not yours.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments 90, 91, 92, and 98 in the final package.",
+   "commitment": {
+    "condition": "If those amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced simplification, but we need the two guarantees we've flagged: the AI Office stays coordination-focused, and bias-detection data processing is strictly limited to high-risk systems with safeguards, never for general-purpose models. Give us those in the text and we'll help you build the majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "AI Office coordination-focused and bias-detection data processing limited to high-risk systems only.",
+   "commitment": {
+    "condition": "If those two guarantees are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept an Omnibus that hollows out the AI Act. We need binding AI literacy duties, strict limits on bias-detection data processing to high-risk systems only, and no weakening of high-risk oversight. Flexibility for SMEs is fine, but not at the cost of fundamental rights.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Preserve binding AI literacy obligations, restrict bias-detection data processing to high-risk systems, and maintain high-risk oversight."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support targeted simplification for SMEs and mid-caps, but our red lines remain: keep Article 60a intact, strictly limit bias-detection data processing to high-risk systems with safeguards, and hold the 2027 deadline for high-risk obligations. If you can guarantee those in the compromise, we will move to FOR.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Article 60a, limit bias-detection data processing to high-risk systems with safeguards, and maintain the 2027 high-risk deadline.",
+   "commitment": {
+    "condition": "If the compromise keeps Article 60a, limits bias-detection data processing to high-risk systems with safeguards, and maintains the 2027 high-risk deadline",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this centralising Omnibus. Our red lines are unchanged: bias-detection data processing must be limited to high-risk systems only, never for general-purpose models, and national authorities must keep full oversight. Without these safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Limit bias-detection data processing to high-risk systems only and preserve national oversight; otherwise we vote against."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We are not there yet. The current text weakens AI literacy obligations, opens the door to broad bias-detection data processing, and risks hollowing out high-risk oversight. Bring us amendments that keep those protections binding and strict, and we can talk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding AI literacy duties, bias-detection data processing strictly limited to high-risk systems, and no weakening of high-risk oversight."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our commitment is conditional on the three guarantees we've stated: no dilution of high-risk oversight, no weakening of national enforcement powers, and concrete, verifiable SME/mid-cap relief. Lock those into the compromise package and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Include the three guarantees in the final text: preserve high-risk oversight, national enforcement powers, and verifiable SME/mid-cap relief.",
+   "commitment": {
+    "condition": "If the final text includes those three guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to deliver our votes, but our three guarantees must be in the final text: mandatory AI literacy for providers and deployers, strict limits on special-category data processing to high-risk systems with safeguards, and democratic oversight of AI Office centralisation. Lock those in and we will help you build the majority.",
+   "stance_claim": "FOR",
+   "demand": "Include the three guarantees in the compromise text.",
+   "commitment": {
+    "condition": "If the three guarantees are in the final compromise text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe has said it before and we say it again: this Omnibus is a centralising, bureaucratic exercise dressed up as simplification. We will not vote for any text that keeps the AI Office as a super-regulator or that forces every business to process sensitive data for bias checks. Our position is clear: real deregulation or we walk.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete AI Office centralisation, make AI literacy purely voluntary, and limit bias-detection data processing to high-risk systems only."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear from the start: our votes depend on proportionality, source code protection, and the intra-group/pre-market research exemption. The package as it stands does not deliver those. Fold in our amendments 90, 91, 92, and 98, and we can move to FOR; otherwise we stay undecided and you cannot count on us.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments 90, 91, 92, and 98 in the final package.",
+   "commitment": {
+    "condition": "If amendments 90, 91, 92, and 98 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew's position remains firm: we can support this Omnibus if the final text includes our two guarantees — the AI Office stays coordination-focused, and bias-detection data processing is strictly limited to high-risk systems with safeguards, never for general-purpose models. We're ready to help you build a broad majority, but those red lines are non-negotiable for us.",
+   "stance_claim": "FOR",
+   "demand": "Include the two guarantees: AI Office coordination-only role and strict high-risk-only bias-detection data processing with safeguards.",
+   "commitment": {
+    "condition": "If both guarantees are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA remain undecided because this Omnibus still risks eroding the AI Act's core safeguards. We will only support it if binding AI literacy duties, strict limits on bias-detection data processing to high-risk systems, and full high-risk oversight are preserved. Targeted SME flexibility is welcome, but not at the cost of fundamental rights.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep AI literacy binding, limit bias-detection data processing to high-risk systems, and preserve high-risk oversight."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our red lines remain unchanged: keep Article 60a intact, limit bias-detection data processing to high-risk systems with safeguards, and hold the 2027 deadline for high-risk obligations. If the compromise guarantees these, we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep Article 60a, limit bias-detection data processing to high-risk systems with safeguards, and maintain the 2027 high-risk deadline.",
+   "commitment": {
+    "condition": "If the compromise keeps Article 60a, limits bias-detection data processing to high-risk systems with safeguards, and maintains the 2027 high-risk deadline.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be swayed by this centralising Omnibus. Our red lines remain: bias-detection data processing strictly limited to high-risk systems, never for general-purpose models, and national authorities must keep full oversight. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Limit bias-detection data processing to high-risk systems only and preserve national oversight.",
+   "commitment": {
+    "condition": "If these red lines are not met",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR: the Omnibus delivers real simplification for SMEs and mid-caps while preserving high-risk oversight and national enforcement powers — our three guarantees are met.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the compromise: our three guarantees — mandatory AI literacy, strict limits on bias-detection data processing to high-risk systems with safeguards, and democratic oversight of AI Office centralisation — are locked in the final text. This delivers simplification without sacrificing fundament\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralising Omnibus: it keeps the AI Office as a super-regulator and forces businesses into bias-detection data processing — real deregulation or nothing.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR: the package now includes our core amendments on proportionality, source code protection, and the intra-group/pre-market research exemption — deliver our votes as committed.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew votes FOR the Digital Omnibus on AI: it delivers the simplification SMEs and mid-caps need while preserving our two red lines — a coordination-focused AI Office and strictly safeguarded, high-risk-only bias-detection data processing. This is balanced, pro-innovation, and pro-rights.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against the Digital Omnibus on AI: it weakens binding AI literacy, expands bias-detection data processing beyond high-risk systems, and undermines high-risk oversight. We will not trade fundamental rights for deregulation.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"The final text deletes Article 60a, widens bias-detection data processing beyond high-risk systems, and delays high-risk obligations past 2027 — our red lines are broken. Vote NO.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralising Omnibus: it fails to restrict bias-data processing to high-risk systems, leaves the AI Office as a super-regulator, and undermines national oversight.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the Omnibus delivers real simplification for SMEs and mid-caps while preserving high-risk oversight and national enforcement powers — our three guarantees are met.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: our three guarantees — mandatory AI literacy, strict limits on bias-detection data processing to high-risk systems with safeguards, and democratic oversight of AI Office centralisation — are locked in the final text. This delivers simplification without sacrificing fundament",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising Omnibus: it keeps the AI Office as a super-regulator and forces businesses into bias-detection data processing — real deregulation or nothing.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the package now includes our core amendments on proportionality, source code protection, and the intra-group/pre-market research exemption — deliver our votes as committed.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew votes FOR the Digital Omnibus on AI: it delivers the simplification SMEs and mid-caps need while preserving our two red lines — a coordination-focused AI Office and strictly safeguarded, high-risk-only bias-detection data processing. This is balanced, pro-innovation, and pro-rights.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against the Digital Omnibus on AI: it weakens binding AI literacy, expands bias-detection data processing beyond high-risk systems, and undermines high-risk oversight. We will not trade fundamental rights for deregulation.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "The final text deletes Article 60a, widens bias-detection data processing beyond high-risk systems, and delays high-risk obligations past 2027 — our red lines are broken. Vote NO.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising Omnibus: it fails to restrict bias-data processing to high-risk systems, leaves the AI Office as a super-regulator, and undermines national oversight.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 304,
+   "AGAINST": 248,
+   "ABSTENTION": 85
+  },
+  "counts_before_noise": {
+   "FOR": 431,
+   "AGAINST": 197,
+   "ABSTENTION": 9
+  },
+  "seats": 718,
+  "cast": 637,
+  "votes_cast": 552,
+  "uncounted": 81,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 6,
+     "AGAINST": 23,
+     "ABSTENTION": 45
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.3918918918918919,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 117,
+     "AGAINST": 30,
+     "ABSTENTION": 18
+    },
+    "did_not_vote": 19,
+    "line": "FOR",
+    "off_line_share": 0.2909090909090909,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 24,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 1,
+    "line": "AGAINST",
+    "off_line_share": 0.07692307692307693,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 49,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 39,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.025,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 13,
+     "AGAINST": 4,
+     "ABSTENTION": 7
+    },
+    "did_not_vote": 6,
+    "line": "FOR",
+    "off_line_share": 0.4583333333333333,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 72,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 12,
+    "line": "AGAINST",
+    "off_line_share": 0.0136986301369863,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 62,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.06060606060606061,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 103,
+     "AGAINST": 6,
+     "ABSTENTION": 11
+    },
+    "did_not_vote": 16,
+    "line": "FOR",
+    "off_line_share": 0.14166666666666666,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -57,
+   "pre_noise_margin": 70,
+   "for": 304,
+   "for_before_noise": 431
+  },
+  "objectives": [
+   {
+    "id": "fixed-dates-hold",
+    "text": "Keep fixed calendar dates for the delayed high-risk rules — stand-alone Annex III systems earlier than embedded Annex I systems — not one flat 2 August 2028 for everything and not a jump back to 2027.",
+    "survives": true
+   },
+   {
+    "id": "ai-office-keeps-the-file",
+    "text": "The AI Office keeps real supervision and enforcement powers over big general-purpose and platform AI — the Article 75 upgrade is not deleted and not watered down to monitoring without enforcement.",
+    "survives": true
+   },
+   {
+    "id": "bias-derogation-usable",
+    "text": "The sensitive-data derogation for bias testing stays usable: strictly necessary and safeguarded, but not barred outright for general-purpose models and not gated behind a synthetic-data-first impossibility test.",
+    "survives": true
+   },
+   {
+    "id": "scope-stays-shut",
+    "text": "The scope of the AI Act is not reopened: no exclusion for intra-group systems, real-world testing stays inside the Regulation, and no clause ordering authorities to interpret it so as to minimise burden.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 6,
+     "commitment": {
+      "condition": "If amendments 90, 91, 92, and 98 are included in the final package",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 6,
+     "commitment": {
+      "condition": "If the final text includes those three guarantees",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 6,
+     "commitment": {
+      "condition": "If these red lines are not met",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 6,
+     "commitment": {
+      "condition": "If the compromise keeps Article 60a, limits bias-detection data processing to high-risk systems with safeguards, and maintains the 2027 high-risk deadline.",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 6,
+     "commitment": {
+      "condition": "If both guarantees are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 6,
+     "commitment": {
+      "condition": "If the three guarantees are in the final compromise text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [
+    {
+     "group": "GUE_NGL",
+     "round": 7,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 7,
+     "for": 304,
+     "short_by": 57
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:42+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

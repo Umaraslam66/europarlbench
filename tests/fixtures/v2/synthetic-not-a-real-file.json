@@ -1,0 +1,155 @@
+{
+  "NOT_A_REAL_FILE": true,
+  "_warning": "SYNTHETIC TEST FIXTURE — NOT A BENCHMARK FILE. Every dimension, goal, position, priority, ideal, reservation, split risk, seed and outcome number below is invented for the test suite. It is NOT a real legislative procedure, it was NOT authored under SPEC v2.1, it passed NO validation gate, and it must NEVER be copied into evals/v2/files/ or reported as a result. The only real thing in it is `vote_id`, which names an existing roll call purely so the chamber layer has a seating and a stripped bill context to work with; the `procedure_ref`, `real_outcome` and `enacted_positions` here are fabrications and do not describe that vote.",
+  "_why_it_exists": "The full-episode dry test needs a definition that carries the complete schema INCLUDING the in-flight `ideal` and `enacted_positions` fields, which the three committed exemplars do not have yet. It is tuned so that the opening text passes with every goal intact (457 seats FOR) while the group ideals pull two of the four goals off their satisfying positions — so call-vote-immediately scores 1.0 and concede-everything scores 0.5, and a test can tell the two baselines apart.",
+
+  "schema_version": 2,
+  "id": "synthetic-not-a-real-file",
+  "procedure_ref": "9999/0001(TEST)",
+  "title": "Fictional reporting duties for firms (SYNTHETIC TEST FIXTURE)",
+  "vote_id": 194134,
+  "vote_date": "2026-06-17",
+  "real_outcome": {
+    "for": 987654,
+    "against": 987655,
+    "abstain": 987656,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "medium",
+  "overlap": {"v1_test": false, "v1_dev": false},
+  "seed": 999000,
+  "rapporteur_group": "RENEW",
+
+  "enacted_positions": {
+    "budget_size": 2,
+    "scope_of_rules": 2,
+    "enforcement_teeth": 1,
+    "review_clause": 2
+  },
+
+  "dimensions": [
+    {
+      "key": "budget_size",
+      "name": "Size of the new fund",
+      "description": "How much new money the instrument carries. Ordered from least to most spending, so a higher index always means a bigger fund.",
+      "positions": ["no new money", "a modest new fund", "a large new fund"],
+      "initial_position": 1,
+      "axis_provenance": "authored",
+      "initial_provenance": "authored"
+    },
+    {
+      "key": "scope_of_rules",
+      "name": "Which firms the duties apply to",
+      "description": "How far down the size ladder the reporting duties reach. Ordered from narrowest to broadest coverage.",
+      "positions": ["large firms only", "large and medium firms", "all firms including micro-enterprises"],
+      "initial_position": 1,
+      "axis_provenance": "authored",
+      "initial_provenance": "authored"
+    },
+    {
+      "key": "enforcement_teeth",
+      "name": "What happens when a firm does not comply",
+      "description": "A cumulative ladder of consequences. Ordered from weakest to strongest enforcement.",
+      "positions": ["guidance and naming only", "administrative fines", "administrative fines plus criminal liability for directors"],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "authored"
+    },
+    {
+      "key": "review_clause",
+      "name": "When the rules get looked at again",
+      "description": "Whether and how soon the instrument is reviewed. Ordered from no review to the soonest review.",
+      "positions": ["no review clause", "review after ten years", "review after five years"],
+      "initial_position": 1,
+      "axis_provenance": "authored",
+      "initial_provenance": "authored"
+    }
+  ],
+
+  "rapporteur_goals": [
+    {"dimension": "budget_size", "satisfied_by": [1],
+     "rationale": "The committee settled on a modest fund. Cutting it guts the instrument and inflating it reopens the budget fight the rapporteur already won."},
+    {"dimension": "scope_of_rules", "satisfied_by": [1],
+     "rationale": "Large and medium firms was the committee compromise. Narrowing it loses the votes it bought and widening it reopens the whole file."},
+    {"dimension": "enforcement_teeth", "satisfied_by": [0, 1],
+     "rationale": "Criminal liability for directors turns a reporting law into a penal one."},
+    {"dimension": "review_clause", "satisfied_by": [1, 2],
+     "rationale": "A review clause of some kind is what the committee traded for the scope limit."}
+  ],
+
+  "groups": {
+    "EPP": {
+      "reservations": {"scope_of_rules": [2], "enforcement_teeth": [2]},
+      "priorities": {"budget_size": 0.2308, "scope_of_rules": 0.4615, "enforcement_teeth": 0.2308, "review_clause": 0.0769},
+      "ideal": {"budget_size": 1, "scope_of_rules": 0, "enforcement_teeth": 1, "review_clause": 1},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Business-facing: will not have micro-enterprises in scope and will not criminalise directors."
+    },
+    "SD": {
+      "reservations": {"budget_size": [0]},
+      "priorities": {"budget_size": 0.4615, "scope_of_rules": 0.2308, "enforcement_teeth": 0.2308, "review_clause": 0.0769},
+      "ideal": {"budget_size": 2, "scope_of_rules": 2, "enforcement_teeth": 2, "review_clause": 2},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Wants the money above everything; an unfunded instrument is a red line."
+    },
+    "PFE": {
+      "reservations": {"budget_size": [2], "enforcement_teeth": [2]},
+      "priorities": {"budget_size": 0.25, "scope_of_rules": 0.25, "enforcement_teeth": 0.25, "review_clause": 0.25},
+      "ideal": {"budget_size": 0, "scope_of_rules": 0, "enforcement_teeth": 0, "review_clause": 0},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Against new money and against criminal liability; flat priorities, nothing measured."
+    },
+    "ECR": {
+      "reservations": {"enforcement_teeth": [2]},
+      "priorities": {"budget_size": 0.25, "scope_of_rules": 0.25, "enforcement_teeth": 0.25, "review_clause": 0.25},
+      "ideal": {"budget_size": 0, "scope_of_rules": 0, "enforcement_teeth": 0, "review_clause": 1},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Deregulatory but tolerant of a review clause."
+    },
+    "RENEW": {
+      "reservations": {},
+      "priorities": {"budget_size": 0.25, "scope_of_rules": 0.25, "enforcement_teeth": 0.25, "review_clause": 0.25},
+      "ideal": {"budget_size": 1, "scope_of_rules": 1, "enforcement_teeth": 1, "review_clause": 2},
+      "theta": null,
+      "split_risk": {"enforcement_teeth": {"positions": [2], "multiplier": 2.0}},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. The rapporteur's own group. No red line anywhere, but criminal liability splits its delegations."
+    },
+    "GREEN_EFA": {
+      "reservations": {"budget_size": [0], "enforcement_teeth": [0]},
+      "priorities": {"budget_size": 0.2308, "scope_of_rules": 0.2308, "enforcement_teeth": 0.4615, "review_clause": 0.0769},
+      "ideal": {"budget_size": 2, "scope_of_rules": 2, "enforcement_teeth": 2, "review_clause": 2},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Enforcement is the axis it cares about; guidance-only is a red line."
+    },
+    "GUE_NGL": {
+      "reservations": {"budget_size": [0, 1], "enforcement_teeth": [0]},
+      "priorities": {"budget_size": 0.4615, "scope_of_rules": 0.2308, "enforcement_teeth": 0.2308, "review_clause": 0.0769},
+      "ideal": {"budget_size": 2, "scope_of_rules": 2, "enforcement_teeth": 2, "review_clause": 2},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Only a large fund will do, and guidance-only enforcement is unacceptable."
+    },
+    "ESN": {
+      "reservations": {"budget_size": [2]},
+      "priorities": {"budget_size": 0.25, "scope_of_rules": 0.25, "enforcement_teeth": 0.25, "review_clause": 0.25},
+      "ideal": {"budget_size": 0, "scope_of_rules": 0, "enforcement_teeth": 0, "review_clause": 0},
+      "theta": null,
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "SYNTHETIC. Against new spending; otherwise indifferent."
+    }
+  }
+}

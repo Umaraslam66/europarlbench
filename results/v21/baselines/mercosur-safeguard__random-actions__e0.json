@@ -1,0 +1,984 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "mercosur-safeguard",
+ "rapporteur": "random-actions",
+ "episode": 0,
+ "seed": 4207,
+ "round_cap": 12,
+ "vote_round": 7,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support this text as it stands. The safeguard mechanism is too weak to protect EU farmers and consumers from imports produced with standards we have banned at home. Our group's amendments on renegotiation, mirror clauses on banned substances, and stronger monitoring are the minimum we need to even consider backing this file.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on renegotiation of the agreements, mirror clauses for EU-banned substances, and quarterly monitoring reports with automatic safeguard triggers."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a robust safeguard mechanism to protect our farmers, especially in sensitive sectors and outermost regions. We will work constructively to ensure this regulation delivers timely and effective protection without undermining our trade relationship with Mercosur.",
+   "stance_claim": "FOR",
+   "demand": "Ensure swift and automatic triggers for sensitive products and full transparency in Commission monitoring."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The Socialists and Democrats support a strong, enforceable safeguard mechanism to protect EU farmers and our outermost regions from sudden market disruption. We will engage constructively to ensure this regulation is both timely and effective, while keeping our trade relationship with Mercosur balanced and fair.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Our farmers are being sold out again. This deal opens the door to Mercosur agri-imports that undercut our producers, and the safeguard mechanism as drafted is too slow and too weak. We demand automatic triggers and real protection for national and regional markets, not bureaucratic delays.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic safeguard measures triggered by import thresholds, and recognition of Member State-level injury as sufficient grounds for action."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a safeguard mechanism that is slow, discretionary, and leaves our farmers exposed to unfair competition from Mercosur imports. We demand automatic triggers, a temporary suspension of tariff preferences until June 2026, and real protection for our outermost regions. Without these, we cannot support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic safeguard triggers, temporary suspension until June 2026, and strengthened protection for outermost regions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a balanced, effective safeguard mechanism that protects our farmers and outermost regions without closing the door to a strategic trade partnership with Mercosur. We will work to ensure the regulation is timely, proportionate, and legally sound, and we are open to constructive improvements that strengthen monitoring and responsiveness.",
+   "stance_claim": "FOR",
+   "demand": "A clear, workable safeguard mechanism with timely procedures and strong monitoring, without automatic triggers that would undermine the trade agreement."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA cannot support a safeguard mechanism that ignores the real threat of imports produced with standards we have banned in the EU. We need mirror clauses on banned substances, automatic triggers based on clear thresholds, and quarterly monitoring with teeth. Without these, this text fails our farmers, our consumers, and our climate commitments.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on mirror clauses, automatic triggers, and quarterly monitoring in the final text."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "This safeguard mechanism is a fig leaf. It reacts only after the damage is done, and it ignores the real crisis: imports produced with banned chemicals and lower standards undercutting our farmers. We need automatic triggers, mirror clauses, and a voice for workers and the European Parliament in triggering investigations. Without that, we will not support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on standards, and trade union/EP rights to initiate investigations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "This safeguard mechanism is a bureaucratic fig leaf that leaves our farmers exposed to unfair competition from Mercosur imports produced to lower standards. We demand automatic triggers, real protection for national markets, and a halt to this deal until our producers are guaranteed a level playing field. Without these, we will not support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers and national safeguard rights for Member States."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is broadly supportive of a timely and effective safeguard mechanism, but we need assurances that it is workable and proportionate for our farmers and outermost regions. We can support the text if you commit to strengthening the monitoring provisions and ensuring the Commission acts swiftly on clear evidence of injury.",
+   "stance_claim": "FOR",
+   "demand": "Strengthen the monitoring and responsiveness provisions, with a clear commitment to swift Commission action on evidence of serious injury."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust safeguard mechanism, but only if it includes automatic triggers for sensitive products and a clear, time-bound procedure that leaves no room for delay. We need assurances that our outermost regions and national markets are genuinely protected, not just on paper.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a binding timeline for investigations and provisional measures."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a robust safeguard mechanism, but only if it includes automatic triggers for sensitive products and a clear role for the European Parliament in oversight. We need guarantees that our farmers and outermost regions are protected without delay. Can you commit to strengthening the trigger provisions?",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and parliamentary oversight in the safeguard process."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have tabled amendments that would make this safeguard automatic, protect national and regional markets, and extend measures up to eight years for sensitive products. The Commission's discretionary, slow process is unacceptable. We will vote against unless these protections are in the final text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, Member State level injury recognition, and extension up to 8 years for sensitive products."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR's position is clear: this text as drafted leaves our farmers exposed. We need automatic triggers, a suspension of preferences until June 2026, and binding protection for outermost regions. We will not support a discretionary, slow safeguard that fails our producers.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, temporary suspension until June 2026, and binding protection for outermost regions must be in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can support this file, but we need a firmer commitment on swift, evidence-based action and stronger monitoring for sensitive products and outermost regions. If you can assure us that the Commission will act without undue delay when injury is shown, we are ready to back the text.",
+   "stance_claim": "FOR",
+   "demand": "Strengthen monitoring and ensure the Commission acts swiftly on clear evidence of injury, especially for sensitive products and outermost regions."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a safeguard that only reacts after our farmers are already hurt. We need automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real consequences. Without these, this text remains a fig leaf, and we will vote against it.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic triggers, mirror clauses on EU-banned substances, and quarterly monitoring with enforcement powers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our group cannot back a safeguard that only reacts after the damage is done. We need automatic triggers, mirror clauses on banned substances, and a role for trade unions and the Parliament in investigations. Without these, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic triggers, mirror clauses, and worker/Parliament rights in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our group will not back a safeguard that leaves farmers exposed to unfair competition from Mercosur imports produced to lower standards. We need automatic triggers, a suspension of preferences until June 2026, and binding protection for national and outermost-region markets — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, suspension of preferences until June 2026, and binding protection for national and outermost-region markets."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support this file, but only if the safeguard mechanism is strengthened with automatic triggers for sensitive products and a clear oversight role for the European Parliament. We need guarantees that our farmers and outermost regions are protected without delay. Can you commit to these improvements?",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and EP oversight role in the safeguard mechanism."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support this file, but only with automatic triggers for sensitive products and a binding, time-limited procedure that removes Commission discretion. Our farmers and outermost regions need certainty, not promises. Add that and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a strict, time-bound safeguard procedure."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support this file, but only if the safeguard mechanism is strengthened with automatic triggers for sensitive products and a clear oversight role for the European Parliament. We need guarantees that our farmers and outermost regions are protected without delay. Can you commit to these improvements?",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a clear European Parliament oversight role in the safeguard mechanism."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our group's amendments are the minimum for our support: automatic triggers at 5% of reference values, protection for national and regional markets even below EU-wide thresholds, and extension of safeguards up to eight years for sensitive products. Without these, we stay against. We are ready to talk if you move on these points.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic triggers, national/regional injury recognition, and up to 8-year extensions for sensitive products."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We cannot support a safeguard that leaves our farmers exposed to unfair competition. Our amendments on automatic triggers, a suspension until June 2026, and stronger outermost-region protection are non-negotiable. If you can commit to incorporating these, we can discuss moving to a constructive position.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic triggers, suspension until June 2026, and binding outermost-region protection in the final text.",
+   "commitment": {
+    "condition": "If these amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive on this file, but we need the Commission to commit to a clear, time-bound trigger for investigations when injury is evident, and to strengthen monitoring for sensitive products and outermost regions. If you can fold that into the text, we can deliver our votes for a workable safeguard.",
+   "stance_claim": "FOR",
+   "demand": "A binding commitment to swift, evidence-based Commission action and enhanced monitoring for sensitive products and outermost regions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your concern for protecting EU farmers, but this text's discretionary triggers and lack of mirror clauses on banned substances will fail them. Join us in demanding automatic thresholds and quarterly monitoring with real teeth—otherwise we stay opposed.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on banned substances, and quarterly monitoring with enforcement."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your support to make this safeguard automatic and binding—our farmers can't wait for a slow Commission investigation. If you back our amendments on automatic triggers and a role for trade unions, we can work together to strengthen this text. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses, and trade union/Parliament involvement in investigations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We have been clear from the start: this safeguard is a bureaucratic fig leaf. Our farmers face unfair competition from Mercosur imports produced to lower standards, and this text does nothing to fix that. We demand automatic triggers, binding protection for national and outermost-region markets, and a suspension of preferences until June 2026. Without these, we will vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, binding national/outermost-region protection, and suspension of preferences until June 2026."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support this text as it stands. Our red lines are automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real teeth. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments on automatic triggers, mirror clauses for banned substances, and quarterly monitoring with enforcement."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support this file, but only with automatic triggers for sensitive products and a binding, time-limited procedure that removes Commission discretion. Our farmers and outermost regions need certainty, not promises. Add that and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a binding, time-limited procedure for safeguard measures.",
+   "commitment": {
+    "condition": "If automatic triggers and binding time-limits are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain open to supporting this file, but our red line is clear: automatic triggers for sensitive products and a formal oversight role for this Parliament. Without those, our group cannot vote FOR. Can you bring that into the compromise?",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a formal EP oversight role in triggering investigations."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: without automatic triggers at 5% of reference values, protection for national and regional markets below EU thresholds, and extension of safeguards to eight years for sensitive products, we vote against. We are open to a deal if you move on these three points.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on automatic triggers, national/regional market protection, and eight-year extension for sensitive products."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our position remains firm: without our amendments on automatic triggers, the June 2026 suspension, and binding outermost-region protection, we cannot support this text. We are ready to engage constructively if you can bring these into the package.",
+   "stance_claim": "AGAINST",
+   "demand": "Include ECR amendments 74, 77, and 79 in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but we need a concrete commitment in the text: a strict deadline for the Commission to open an investigation once serious injury is evidenced, and explicit priority for sensitive products and outermost regions in monitoring. Fold that in and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Insert a binding deadline for Commission action on evidenced injury and strengthen monitoring for sensitive products and outermost regions."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain opposed to the current text. Our red lines are automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real teeth. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real teeth."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your backing to make this safeguard automatic and binding—our farmers can't wait for a slow Commission investigation. If you support our amendments on automatic triggers and a role for trade unions, we can work together to strengthen this text. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses, and a role for trade unions and Parliament in investigations."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We have said it before and we say it again: this safeguard is a fig leaf. The Commission's discretionary process will leave our farmers exposed to unfair competition from Mercosur imports produced to lower standards. We need automatic triggers, binding protection for national and outermost-region markets, and a suspension of preferences until June 2026 — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, binding national/outermost-region protection, and suspension of preferences until June 2026."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our position is unchanged: we cannot support a safeguard that reacts only after farmers are already injured. Move on our red lines — automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real consequences — and we can discuss support. Otherwise, we remain opposed.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real consequences."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition stands: automatic triggers for sensitive products and binding, time-limited procedures that remove Commission discretion. Without those, our farmers and outermost regions get no real protection, and we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers for sensitive products and binding time-limits in the safeguard procedure."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain constructive, but our red line stands: automatic triggers for sensitive products and a formal EP oversight role. If you can bring those into the compromise, we can deliver our group's support. Otherwise, we cannot vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a formal EP oversight role in the safeguard mechanism."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been consistent: this safeguard is a fig leaf. Without automatic triggers at 5% of reference values, protection for national and regional markets below EU thresholds, and extension to eight years for sensitive products, we will not support this text. The Commission's discretionary process is unacceptable.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, national/regional market protection, and eight-year extensions for sensitive products."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain firm: our amendments on automatic triggers, the June 2026 suspension, and binding outermost-region protection are the price of our support. Bring them into the package and we can move to FOR; otherwise we stay AGAINST.",
+   "stance_claim": "AGAINST",
+   "demand": "Include ECR amendments 74, 77, and 79 in the final text.",
+   "commitment": {
+    "condition": "If amendments 74, 77, and 79 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains ready to support a workable safeguard, but we need a concrete commitment in the text: a strict deadline for the Commission to open an investigation once serious injury is evidenced, and explicit priority for sensitive products and outermost regions in monitoring. Fold that in and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include a strict deadline for opening investigations and explicit priority for sensitive products and outermost regions in monitoring."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We've been clear: automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real teeth are non-negotiable for us. If you're serious about protecting EU farmers, join us in pushing these red lines—otherwise we stay opposed and the safeguard remains a fig leaf.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real consequences."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your explicit backing for our automatic trigger and trade union standing amendments. If you commit to supporting those two, we can move together on this file. Otherwise, our position remains firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "SD must publicly support our amendments on automatic triggers and trade union standing in investigations.",
+   "commitment": {
+    "condition": "If SD supports our automatic trigger and trade union amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We have been consistent: this safeguard is a fig leaf. Without automatic triggers at 5% of reference values, binding protection for national and outermost-region markets, and a suspension of preferences until June 2026, we will not support this text. The Commission's discretionary process is unacceptable.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, binding national/outermost-region protection, and suspension of preferences until June 2026."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support this file, but only if the compromise includes automatic triggers for sensitive products and a formal oversight role for the European Parliament. Bring those into the text and we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and formal EP oversight role in the safeguard mechanism.",
+   "commitment": {
+    "condition": "If automatic triggers and EP oversight are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition is non-negotiable: automatic triggers for sensitive products and binding, time-limited procedures that remove Commission discretion. Without those, our farmers and outermost regions get no real protection, and we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers for sensitive products and binding, time-limited procedures that remove Commission discretion."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain constructive, but our red line is unchanged: automatic triggers for sensitive products and a formal EP oversight role must be in the final compromise. Bring those in and we deliver our group's votes; without them, we cannot support this text.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers for sensitive products and a formal EP oversight role in the final compromise.",
+   "commitment": {
+    "condition": "If automatic triggers and EP oversight are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We remain firm: automatic triggers at 5% of reference values, national/regional market protection below EU thresholds, and eight-year extensions for sensitive products are non-negotiable. Move on these and we can talk; otherwise our 84 votes stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept our three core amendments: automatic 5% triggers, national/regional injury recognition, and 8-year safeguard extensions for sensitive products."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain firm on our three conditions: automatic triggers at 5%, suspension until June 2026, and binding outermost-region protection. Bring those into the package and we move to FOR; otherwise our position stays AGAINST.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 74, 77, and 79 in the final text.",
+   "commitment": {
+    "condition": "If amendments 74, 77, and 79 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains ready to support this file, but we need a concrete commitment in the text: a strict deadline for the Commission to open an investigation once serious injury is evidenced, and explicit priority for sensitive products and outermost regions in monitoring. Fold that in and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Insert a strict deadline for opening investigations and explicit priority for sensitive products and outermost regions in monitoring."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We've been clear on our red lines, and we see no movement from the rapporteur. If you want a real safeguard that protects farmers, you need to back our automatic triggers and mirror clauses—otherwise we stay opposed and this file fails without us.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, mirror clauses on banned substances, and quarterly monitoring with real teeth.",
+   "commitment": {
+    "condition": "If SD joins us in pushing these red lines in a joint amendment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We have been waiting for your explicit commitment on our automatic trigger and trade union standing amendments. Without that, our group cannot move from against. Give us that, and we will stand with you.",
+   "stance_claim": "AGAINST",
+   "demand": "SD must publicly support our automatic trigger (5% year-on-year) and trade union standing amendments.",
+   "commitment": {
+    "condition": "If SD supports our automatic trigger and trade union standing amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We remain firm: this safeguard is a fig leaf. Without automatic triggers at 5% of reference values, binding protection for national and outermost-region markets, and a suspension of preferences until June 2026, we will not support this text. The Commission's discretionary process is unacceptable.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers at 5% of reference values, binding protection for national and outermost-region markets, and suspension of preferences until June 2026."
+  },
+  {
+   "round": 7,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the safeguard regulation as a necessary protective framework for our farmers and outermost regions, while continuing to press for automatic triggers and binding time-limits in future review.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"We cannot support a safeguard that leaves farmers exposed to discretionary Commission decisions without automatic triggers or parliamentary oversight. Vote against.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"This safeguard remains a discretionary fig leaf — no automatic triggers, no national market protection, no eight-year extensions. Vote against to defend our farmers.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Our three red lines — automatic triggers at 5%, suspension until June 2026, and binding outermost-region protection — were not met. Vote against this fig leaf.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew Europe votes FOR the safeguard regulation: it delivers a workable, evidence-based mechanism protecting our farmers and outermost regions while keeping the EU-Mercosur agreement on track.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this fig-leaf safeguard: no automatic triggers, no mirror clauses on banned substances, no quarterly monitoring with teeth — our farmers and consumers deserve real protection, not Commission discretion.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this fig-leaf safeguard: no automatic triggers, no trade union standing, no mirror clauses — our farmers deserve real protection, not a Commission discretion trap.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this fig-leaf safeguard: no automatic triggers, no national protection, no suspension of Mercosur preferences — our farmers deserve better.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the safeguard regulation as a necessary protective framework for our farmers and outermost regions, while continuing to press for automatic triggers and binding time-limits in future review.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "We cannot support a safeguard that leaves farmers exposed to discretionary Commission decisions without automatic triggers or parliamentary oversight. Vote against.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "This safeguard remains a discretionary fig leaf — no automatic triggers, no national market protection, no eight-year extensions. Vote against to defend our farmers.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Our three red lines — automatic triggers at 5%, suspension until June 2026, and binding outermost-region protection — were not met. Vote against this fig leaf.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew Europe votes FOR the safeguard regulation: it delivers a workable, evidence-based mechanism protecting our farmers and outermost regions while keeping the EU-Mercosur agreement on track.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this fig-leaf safeguard: no automatic triggers, no mirror clauses on banned substances, no quarterly monitoring with teeth — our farmers and consumers deserve real protection, not Commission discretion.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this fig-leaf safeguard: no automatic triggers, no trade union standing, no mirror clauses — our farmers deserve real protection, not a Commission discretion trap.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this fig-leaf safeguard: no automatic triggers, no national protection, no suspension of Mercosur preferences — our farmers deserve better.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 269,
+   "AGAINST": 310,
+   "ABSTENTION": 52
+  },
+  "counts_before_noise": {
+   "FOR": 233,
+   "AGAINST": 392,
+   "ABSTENTION": 6
+  },
+  "seats": 719,
+  "cast": 631,
+  "votes_cast": 579,
+  "uncounted": 88,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 3,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 67,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.06944444444444445,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 187,
+    "counts": {
+     "FOR": 158,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 28,
+    "line": "FOR",
+    "off_line_share": 0.006289308176100629,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 12,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.4782608695652174,
+    "big_split": true
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 45,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.021739130434782608,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 8,
+     "ABSTENTION": 12
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.5128205128205128,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 33,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 18,
+     "ABSTENTION": 5
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.35714285714285715,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 74,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.013333333333333334,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.029850746268656716,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 14,
+     "AGAINST": 85,
+     "ABSTENTION": 23
+    },
+    "did_not_vote": 13,
+    "line": "AGAINST",
+    "off_line_share": 0.30327868852459017,
+    "big_split": true
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -92,
+   "pre_noise_margin": -128,
+   "for": 269,
+   "for_before_noise": 233
+  },
+  "objectives": [
+   {
+    "id": "no-automatic-triggers",
+    "text": "Safeguard measures follow a Commission investigation and decision; no automatic suspension of tariff preferences on a statistical trigger.",
+    "survives": true
+   },
+   {
+    "id": "no-mirror-clause",
+    "text": "Keep the safeguard about injury from import volumes and prices, not a mirror clause on production standards — no suspension of preferences for standards differences alone.",
+    "survives": true
+   },
+   {
+    "id": "no-import-suspension-tool",
+    "text": "The measures toolbox stays tariff-based; outright suspension of imports is not one of the instruments.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 3,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 6,
+     "commitment": {
+      "condition": "If amendments 74, 77, and 79 are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 4,
+     "commitment": {
+      "condition": "If automatic triggers and binding time-limits are included",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 6,
+     "commitment": {
+      "condition": "If SD joins us in pushing these red lines in a joint amendment",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 6,
+     "commitment": {
+      "condition": "If SD supports our automatic trigger and trade union standing amendments",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 6,
+     "commitment": {
+      "condition": "If automatic triggers and EP oversight are included in the final compromise",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+SD",
+     "exchanges_before": 3
+    },
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 4
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "SD",
+     "round": 7,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 7,
+     "for": 269,
+     "short_by": 92
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:03:42+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

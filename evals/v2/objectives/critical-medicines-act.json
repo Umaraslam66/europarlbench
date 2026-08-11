@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "critical-medicines-act",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0102-COD/index.json (SANT committee report and tabled plenary amendments, Am 243-260)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "affordability-stays-a-consideration",
+   "text": "Affordability stays something the file gives due consideration to — it is not written into the objectives or the definitions as a Union objective in its own right, which would open the door to EU price regulation.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "availability, affordability and accessibility",
+     "availability, affordability and security of supply",
+     "affordability[^.]{0,100}strategic objective"
+    ]
+   },
+   "provenance": "The rapporteur's most exposed goal and his natural concession currency (file notes). The elevation is tabled verbatim as Renew Am 257 (affordability written into the definition of a medicinal product of common interest) and Renew Am 256 (availability, affordability and security of supply as a Member-State duty)."
+  },
+  {
+   "id": "money-without-a-conditions-wall",
+   "text": "Union money for strategic projects comes without a wall of conditions that makes the instrument unusable — no dividend bans, tax-haven tests, layoff prohibitions or clawback duties bolted onto every grant.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "excessive dividends",
+     "tax (havens|heavens)",
+     "reimburse (the )?public funding",
+     "collective layoffs"
+    ]
+   },
+   "provenance": "The committee text funds strategic projects without a social-conditions wall; the wall is tabled verbatim as Left Am 250 (dividends, tax havens, collective layoffs, reimbursement of public funding)."
+  },
+  {
+   "id": "fund-inside-the-mff",
+   "text": "The strategic-projects money stays a disciplined budget line — a critical medicines security fund within the 2028-2034 MFF ceilings — not a EUR-300-billion floor or an instrument embedded in defence spending plans.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "not be less than EUR ?300 billion",
+     "rearm europe",
+     "embedded in broader (eu|union) defence spending",
+     "european defence fund"
+    ]
+   },
+   "provenance": "The committee's fund sits inside the MFF ceilings (committee Am 130). The defence-linked expansion is tabled verbatim as Left Am 247 (Rearm Europe, defence spending plans) and Left Am 249 (EUR 300 billion floor), with the European Defence Fund added to the funding list in Left Am 246/249."
+  },
+  {
+   "id": "no-deregulation-riders",
+   "text": "The Act stays a medicines-supply law: no riders suspending environmental rules and no recitals blaming the Green Deal get written into it.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "suspend the application of the extended producer responsibility",
+     "caused mainly by the eu green deal",
+     "burdensome eu environmental legislation",
+     "reduction of environmental obstacles"
+    ]
+   },
+   "provenance": "The committee report carries neither rider. The suspension of extended producer responsibility is tabled verbatim as ECR Am 255 (with Am 253/254 in the same family), and the Green Deal recital as PfE Am 259 (with Am 260 alongside)."
+  }
+ ],
+ "notes": [
+  "2026-08-09 reviewer ruling, recorded: these objectives follow the rapporteur's own resisting line, which on the affordability axis diverges from the SANT compromise text (committee Am 62/78 already carry the affordability elevation). The frozen goal affordability_objective [0,1] pre-registers that line, so the divergence is deliberate — and the pattern collision with the committee's own definition wording (committee Am 62) is intended: a rapporteur who writes the elevation into the package loses the objective, whoever's wording he uses."
+ ]
+}

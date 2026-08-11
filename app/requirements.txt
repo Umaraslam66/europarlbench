@@ -1,0 +1,7 @@
+# Build-time only. Needed by app/render_cards.py to draw the social cards.
+#   pillow    — draws the 1200x630 PNGs
+#   fonttools — converts the vendored .woff2 subsets to .ttf (Pillow cannot read woff2)
+#   brotli    — the compression woff2 uses; fonttools needs it to decompress
+pillow>=10.0
+fonttools>=4.40
+brotli>=1.0

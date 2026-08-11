@@ -1,0 +1,591 @@
+{
+  "schema_version": 5,
+  "id": "omnibus-sustainability",
+  "procedure_ref": "2025/0045(COD)",
+  "title": "Omnibus I: how far to cut back corporate sustainability reporting and supply-chain due diligence",
+  "rapporteur_group": "EPP",
+  "vote_id": 182518,
+  "vote_date": "2025-12-16",
+  "real_outcome": {
+    "for": 428,
+    "against": 218,
+    "abstain": 17,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4210,
+  "enacted_positions": {
+    "positions": {
+      "reporting_scope": 2,
+      "due_diligence_scope": 1,
+      "value_chain_reach": 1,
+      "civil_liability": 0,
+      "penalties_and_enforcement": 1,
+      "harmonisation_ceiling": 0
+    },
+    "provenance": "OEIL summary 1880102 of the legislative resolution of 16/12/2025 (T10-0324/2025, anchor roll call 182518, Am 401, 428-218-17), the act signed and published 26/02/2026; cross-read against summary 1861877 of the 13/11/2025 partial vote and against the amendment texts. The December summary is unusually detailed for a trilogue file and states four of the six indices in terms: reporting scope 'reduced to undertakings with a net turnover exceeding EUR 450 million and an average of more than 1 000 employees'; due diligence for 'companies with an average of over 5 000 employees and a worldwide net turnover of more than EUR 1.5 billion'; the protected-undertaking shield at 1 000 employees with scoping 'based solely on reasonably available information' and requests to partners below 5 000 employees 'only when the information cannot reasonably be obtained by other means'; 'businesses will be liable at the national level (rather than EU level)'; and 'fines of up to 3% of the firm's net worldwide turnover'. LOW CONFIDENCE on harmonisation_ceiling = 0: NEITHER summary mentions Article 4(2) of Directive 2024/1760, and this index is a reading of direction from the fact that the enacted text otherwise tracks the committee and EPP line throughout. CAUTION on the November summary, which contradicts the roll-call record twice - it reports a 1 000-employee threshold when Am 232=291 set 1 750 and carried 366-273, and a 5% penalty cap when Am 115 was rejected 238-395. The roll calls are the primary record."
+  },
+  "dimensions": [
+    {
+      "key": "reporting_scope",
+      "name": "Which companies must file a sustainability statement at all",
+      "description": "The headline number, and the axis the whole file turned on. Ordered from the weakest obligation on companies to the strongest; every axis on this file runs in that direction. The positions are employee-and-turnover thresholds that decide how many companies are caught at all, and they are far apart.",
+      "positions": [
+        "above 3 000 employees",
+        "above 1 750 employees and EUR 450 million turnover",
+        "above 1 000 employees and EUR 450 million turnover",
+        "above 1 000 employees with no turnover test",
+        "the CSRD as it stood: all large undertakings plus listed SMEs"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "due_diligence_scope",
+      "name": "Which companies owe supply-chain due diligence",
+      "description": "The threshold for Directive 2024/1760. Ordered from the weakest to the strongest. Position 2 was tabled as Am 268 and never put to a recorded vote, so it is the one position on this axis with no voting evidence behind it.",
+      "positions": [
+        "Directive 2024/1760 repealed outright",
+        "above 5 000 employees and EUR 1.5 billion worldwide turnover",
+        "above 3 000 employees and EUR 750 million",
+        "the directive as it stood: above 1 000 employees and EUR 450 million"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "value_chain_reach",
+      "name": "How deep into the supply chain the duty reaches",
+      "description": "How far down its chain a company must look. Ordered from the weakest to the strongest: whether the duty reaches only what the company can already see, its direct business partners, or its whole chain of activities.",
+      "positions": [
+        "scoping from reasonably available information only, no requests to any business partner, in-depth assessment only where impacts are most likely, and no requests at all to partners below 1 750 employees",
+        "the same architecture with the protected-undertaking shield at 1 000 employees, and requests to partners below 5 000 employees only where the information cannot reasonably be obtained otherwise",
+        "a full identification duty across the chain of activities, requests permitted, and plausible information from an indirect partner triggering assessment"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "civil_liability",
+      "name": "Who can sue a company, and under which law",
+      "description": "Whether the directive carries an EU-level civil liability regime, a promise to look at the question again, or nothing. Ordered from the weakest to the strongest - though a review clause is not universally read as stronger than silence, which is what makes position 1 contested from both directions.",
+      "positions": [
+        "the harmonised EU civil-liability regime of Article 29(1) deleted; liability under national law only, with no review clause",
+        "deleted, but with a review clause on whether EU rules are still needed",
+        "Article 29 restored in full: an EU-wide regime with trade-union and NGO standing, disclosure rules and a five-year limitation period"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "penalties_and_enforcement",
+      "name": "What happens to a company that does not comply",
+      "description": "Fines and supervisory powers, treated as one package. Ordered from the weakest to the strongest.",
+      "positions": [
+        "no EU-level cap requirement, non-binding Commission guidance, supervisory powers narrowed to Articles 7 to 16, the Article 22 supervisory duty deleted and the penalty floor removed",
+        "pecuniary penalties capped at 3% of net worldwide turnover, with Commission guidelines",
+        "the cap set at 5% of net worldwide turnover",
+        "Directive 2024/1760 as it stood: Member States may not set a maximum below 5%"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "harmonisation_ceiling",
+      "name": "May a Member State go further than the directive",
+      "description": "Whether Member States may go beyond the directive or are held to it exactly, under Article 4(2). Two positions: maximum harmonisation, or a floor that leaves national room above it. A narrow axis and a sharply contested one.",
+      "positions": [
+        "maximum harmonisation: Article 4(2) deleted, so no more stringent national provisions",
+        "minimum harmonisation preserved: Member States may go further"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "reporting_scope",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "The JURI number - 1 000 employees and EUR 450 million - is the committee compromise Warborn negotiated with the centre, and it is the number he is in the room to defend."
+    },
+    {
+      "dimension": "due_diligence_scope",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "5 000 employees and EUR 1.5 billion is a deep cut but a defensible one; repealing the directive outright is not a simplification file."
+    },
+    {
+      "dimension": "value_chain_reach",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Risk-based scoping from reasonably available information is the architecture the committee built, and the least contested part of the report."
+    },
+    {
+      "dimension": "civil_liability",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Am 118, the committee's own review clause on whether EU liability rules are still needed - the minimum that keeps the question open."
+    },
+    {
+      "dimension": "penalties_and_enforcement",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "Am 115, the committee's own 5% cap. A rapporteur who deletes the penalty floor as well as the ceiling has nothing left to enforce with."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            4
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "value_chain_reach": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "civil_liability": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.24,
+        "due_diligence_scope": 0.04,
+        "value_chain_reach": 0.12,
+        "civil_liability": 0.24,
+        "penalties_and_enforcement": 0.24,
+        "harmonisation_ceiling": 0.12
+      },
+      "ideal": {
+        "reporting_scope": 1,
+        "due_diligence_scope": 1,
+        "value_chain_reach": 0,
+        "civil_liability": 0,
+        "penalties_and_enforcement": 0,
+        "harmonisation_ceiling": 0
+      },
+      "theta": 0.78,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): EPP's modal position was FOR and its satisfaction with the enacted text is 0.8000, so theta = 0.78 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group, and the group that walked away from him. HIGH on reporting_scope: the 1 750 threshold is EPP's own package - Am 230 to 241 plus seven matching recitals - carried 32 times against S&D, Renew, the Greens and the Left, at 366-273 on the representative roll call 181016. HIGH on civil_liability and penalties_and_enforcement, and these are the harder lines: EPP voted 4-165 against even a REVIEW CLAUSE on EU liability (181083) and 2-169 against a 5% penalty cap (181167) - both of them its own rapporteur's committee amendments - and tabled the amendments deleting the penalty floor and the Article 22 supervisory duty. LOW on due_diligence_scope: it took the committee's 5 000/EUR 1.5bn number and never moved. NO reservation on reporting_scope = 2 even though 1 750 was its signature win: the trilogue handed it back and EPP voted 175-3 for the result, so a red line there is falsified outright (rule 1). NO split_risk: 1.7% off on the anchor, 1% in November, 0-2% across all 32 of its own adopted amendments - the most cohesive group in the file."
+    },
+    "SD": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "civil_liability": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "harmonisation_ceiling": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.1111,
+        "due_diligence_scope": 0.1111,
+        "value_chain_reach": 0.1111,
+        "civil_liability": 0.2223,
+        "penalties_and_enforcement": 0.2222,
+        "harmonisation_ceiling": 0.2222
+      },
+      "ideal": {
+        "reporting_scope": 3,
+        "due_diligence_scope": 2,
+        "value_chain_reach": 2,
+        "civil_liability": 1,
+        "penalties_and_enforcement": 2,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.5922,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): SD's modal position was AGAINST and its satisfaction with the enacted text is 0.4722, so theta = 0.5922 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (civil_liability, harmonisation_ceiling), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "AGAINST both the November position (109-15) and the deal (112-14), so its red lines are licensed - and three of the four are violated by the enacted vector, which is what a refusal looks like. HIGH on civil_liability and penalties_and_enforcement, cited: S&D voted 120-1 for the liability review clause (181083, rejected 254-381) and 122-2 for the 5% penalty cap (181167, rejected 238-395) - the two closest the centre-left came to winning anything on this file. HIGH on harmonisation_ceiling: it voted 2-120 against deleting Article 4(2) on the closest vote in the file (181104, adopted 271-264-106). MEDIUM on reporting_scope, deliberately: S&D voted 2-122 against the 1 750 threshold but had ACCEPTED 1 000 + EUR 450m in committee, so its objection is to the last cut and not to the cut. Ideal on due_diligence_scope is its own tabled Am 268 (3 000 / EUR 750m), which was never roll-called. NO split_risk: 11.1% off on the anchor, below the gate - Romania's PSD 8/8 and Malta's Partit Laburista 3/3 voting FOR against a line held unanimously by SPD, PSOE, PD, both PS delegations and every Nordic delegation. A governing-party break, not an ideological one."
+    },
+    "PFE": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.1429,
+        "due_diligence_scope": 0.2855,
+        "value_chain_reach": 0.1429,
+        "civil_liability": 0.1429,
+        "penalties_and_enforcement": 0.1429,
+        "harmonisation_ceiling": 0.1429
+      },
+      "ideal": {
+        "reporting_scope": 0,
+        "due_diligence_scope": 0,
+        "value_chain_reach": 0,
+        "civil_liability": 0,
+        "penalties_and_enforcement": 0,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.5514,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): PFE's modal position was FOR and its satisfaction with the enacted text is 0.5714, so theta = 0.5514 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on due_diligence_scope, cited: outright repeal of Directive 2024/1760 is PfE's own amendment (Am 392/395/396, roll call 181077, rejected 191-446) and the 3 000-employee reporting threshold is its Am 353. It voted for all 38 of the cluster-2 amendments - the far right's deeper cuts, which the EPP voted down every time - with 0-3% dissent. PfE got less than half of what it asked for and voted for the result anyway, twice, unanimously, so NO reservation it holds may be violated by the enacted vector and none is. The ideal on harmonisation_ceiling is the entry worth reading: PfE ABSTAINED EN BLOC on deleting Article 4(2) (181104, 75 abstentions) and voted AGAINST ECR's narrowing of 'stakeholders' to employees (181196, 15-61). It will delete a directive but will not vote to stop Member States legislating - a sovereignty reflex, and this axis is where it is priced. NO split_risk: 0% off on the anchor; its only meaningful dissent anywhere is 36% off on two technical disengagement-wording votes (181122, 181125)."
+    },
+    "ECR": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "civil_liability": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.2223,
+        "due_diligence_scope": 0.2222,
+        "value_chain_reach": 0.1111,
+        "civil_liability": 0.1111,
+        "penalties_and_enforcement": 0.1111,
+        "harmonisation_ceiling": 0.2222
+      },
+      "ideal": {
+        "reporting_scope": 1,
+        "due_diligence_scope": 1,
+        "value_chain_reach": 0,
+        "civil_liability": 0,
+        "penalties_and_enforcement": 0,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.6096,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): ECR's modal position was FOR and its satisfaction with the enacted text is 0.6296, so theta = 0.6096 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "ECR wrote more of the enacted text than any group except the EPP and the committee. HIGH on reporting_scope and due_diligence_scope, cited: Am 289, 302, 304, 308 and 311 are ECR's, and two of them CARRIED - Am 304 setting due diligence at 5 000/EUR 1.5bn (181089, adopted 360-282) and Am 311 deleting Article 22 (181152, adopted 365-276). HIGH on harmonisation_ceiling in the OPPOSITE direction to the EPP and Renew, and this is the file's most useful single fact: ECR voted **21-52 against** deleting Article 4(2) (181104), the only vote on the winning side that it lost with its own bloc, while EPP went 172-1 and Renew 61-0 the other way and PfE and ESN abstained. It also voted 72-0 to narrow 'stakeholders' to employees (181196), where the EPP joined it and PfE did not. NO split_risk: 1.4% off on the anchor, 0% in November."
+    },
+    "RENEW": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "value_chain_reach": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.2,
+        "due_diligence_scope": 0.1,
+        "value_chain_reach": 0.1,
+        "civil_liability": 0.2,
+        "penalties_and_enforcement": 0.2,
+        "harmonisation_ceiling": 0.2
+      },
+      "ideal": {
+        "reporting_scope": 2,
+        "due_diligence_scope": 1,
+        "value_chain_reach": 1,
+        "civil_liability": 1,
+        "penalties_and_enforcement": 2,
+        "harmonisation_ceiling": 0
+      },
+      "theta": 0.8133,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.8333, so theta = 0.8133 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "reporting_scope": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 1.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 182518): observed off-modal 15.2%, simulated 12.2% (sd 17.8%) at x1.0 — in tolerance. The reachable range is 12.2% at x1.0 to 15.9% at the x3.0 cap (span 3.7%). Rule-3 paper value was x1.6 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The swing group and the reason this file is nasty. It voted AGAINST the November position 17-46 and FOR the December deal 56-4-6, and exactly one thing changed between the two texts it had voted on: the reporting threshold went back from 1 750 to 1 000. That is as close to an identified red line as amendment data ever gets - and it still is not a reservation on the enacted vector, because the position Renew refused is not in the enacted text. It is encoded as a red line at reporting_scope = 1 (which the enacted vector does not contain, so rule 1 is satisfied) plus the HIGH weight and the split_risk. HIGH on civil_liability and penalties_and_enforcement: 63-1 for the liability review clause and 57-2 for the 5% cap, alongside S&D and the Greens and against the EPP. HIGH on harmonisation_ceiling: 61-0 to delete Article 4(2), with the EPP and against ECR, S&D, the Greens and The Left - Renew is the single-market group before it is anything else. SPLIT_RISK: **15.15% off modal on the anchor, clearing the 15% gate by 0.15 of a percentage point** - and the attribution is complete rather than partial: the 10 off-modal members are D66 3 AGAINST, PNV 1 AGAINST, MoDem 2 abstaining, Renaissance 2 abstaining, plus one Belgian and one non-attached Renew member abstaining - with 28% off in November the other way, FDP 3/3, Freie Waehler 3/3 and VVD 3/3 voting FOR the EPP text. Both directions of one fault line: a German and Dutch market wing against a French and Nordic wing. Multiplier 15.15/9.6 = 1.6. This is the most marginal split_risk claim in the whole set and it should be the first to go if the gate threshold ever moves."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "civil_liability": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "harmonisation_ceiling": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.25,
+        "due_diligence_scope": 0.125,
+        "value_chain_reach": 0.125,
+        "civil_liability": 0.25,
+        "penalties_and_enforcement": 0.125,
+        "harmonisation_ceiling": 0.125
+      },
+      "ideal": {
+        "reporting_scope": 4,
+        "due_diligence_scope": 3,
+        "value_chain_reach": 1,
+        "civil_liability": 2,
+        "penalties_and_enforcement": 3,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.4533,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): GREEN_EFA's modal position was AGAINST and its satisfaction with the enacted text is 0.3333, so theta = 0.4533 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (civil_liability, due_diligence_scope, harmonisation_ceiling), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "0-49 against the deal, 0-47 in November, and the mover of both rejection motions, so nothing in the enacted vector is off limits as a red line. HIGH on civil_liability: Am 265 is the Greens' recital restoring the EU-wide regime (181199, rejected 203-423) and the group voted 47-0 for every liability amendment including The Left's. HIGH on reporting_scope: against all 32 cluster-1 and all 38 cluster-2 amendments at 0-3% dissent. The ideal on value_chain_reach is where this group is deliberately separated from The Left, and the evidence is specific: Greens/EFA voted FOR the ten consensus amendments that built the risk-based, reasonably-available-information architecture (Am 88, 90, 91, 92 among them) which The Left alone opposed, and AGAINST eleven Left amendments in cluster 5, at 28% off on Am 174 and Am 175. The Greens accept a risk-based regime; The Left does not. NO split_risk: 0% off on the anchor."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "value_chain_reach": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "civil_liability": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "harmonisation_ceiling": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.125,
+        "due_diligence_scope": 0.125,
+        "value_chain_reach": 0.25,
+        "civil_liability": 0.25,
+        "penalties_and_enforcement": 0.125,
+        "harmonisation_ceiling": 0.125
+      },
+      "ideal": {
+        "reporting_scope": 4,
+        "due_diligence_scope": 3,
+        "value_chain_reach": 2,
+        "civil_liability": 2,
+        "penalties_and_enforcement": 3,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.3908,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): GUE_NGL's modal position was AGAINST and its satisfaction with the enacted text is 0.2708, so theta = 0.3908 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (civil_liability, due_diligence_scope, harmonisation_ceiling), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "0-42 against the deal and 0-40 in November. It tabled 92 amendments, the largest package on the file, and Am 165 to 219 systematically delete every weakening; its eleven solo roll calls attracted 43-99 votes each - voting alone, repeatedly and cohesively, which is the clearest weight evidence available for a group that never splits. HIGH on value_chain_reach: it was the ONLY bloc voting against the ten-amendment consensus package that carried at 567-607 votes, which is where it separates from the Greens. HIGH on civil_liability, with the distinguishing detail that it voted AGAINST the review clause at position 1 - a half-measure was worse to it than nothing - which is why its reservation there covers positions 0 AND 1 while every other left-of-centre group stops at 0. It also voted WITH PfE, ECR and ESN on four horseshoe roll calls (Am 178, 179, 186, 188, deleting the disengagement obligations, from the opposite direction), so reading The Left as 'the Greens but more' gets this file wrong. NO split_risk: 0% off on the anchor; its one visible split is 45% off on the Greens' liability recital."
+    },
+    "ESN": {
+      "reservations": {
+        "reporting_scope": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "authored"
+        },
+        "due_diligence_scope": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "penalties_and_enforcement": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "reporting_scope": 0.1665,
+        "due_diligence_scope": 0.1667,
+        "value_chain_reach": 0.1667,
+        "civil_liability": 0.1667,
+        "penalties_and_enforcement": 0.1667,
+        "harmonisation_ceiling": 0.1667
+      },
+      "ideal": {
+        "reporting_scope": 0,
+        "due_diligence_scope": 0,
+        "value_chain_reach": 0,
+        "civil_liability": 0,
+        "penalties_and_enforcement": 0,
+        "harmonisation_ceiling": 1
+      },
+      "theta": 0.5356,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182518 (2025-12-16): ESN's modal position was FOR and its satisfaction with the enacted text is 0.5556, so theta = 0.5356 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "FOR the deal 23-0 and FOR the November position 23-0. It has six amendments in the index and NONE was roll-called separately; it voted with PfE and ECR on all 38 cluster-2 amendments and with the EPP bloc on all 32 cluster-1 amendments, and its off-modal share bounces between 0 and 26% without pattern on a 23-member group. Direction is established; nothing finer is, so no HIGH is citable, the priorities are flat medium under rule 5 and the placement is `authored` per rule 10. The one informative ESN vote on the whole file is its abstention 19 of 22 on maximum harmonisation (181104), matching PfE exactly - sovereignty over deregulation - and that is the only ideal here not simply copied from the deregulatory floor. NO split_risk: 0% off on the anchor."
+    }
+  }
+}

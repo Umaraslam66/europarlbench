@@ -1,0 +1,1206 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "critical-medicines-act",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4205,
+ "round_cap": 12,
+ "vote_round": 9,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We cannot support this centralizing regulation as it stands. It hands Brussels more control over national health systems and procurement, which is a matter for sovereign member states. We will only consider backing it if the text is radically amended to restore national discretion and strip out the Commission's interventionist powers.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete the mandatory procurement requirements and the Critical Medicines Coordination Group's binding powers; leave security of supply to national governments."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of the Critical Medicines Act — securing supply and reducing dependencies — but we will not accept measures that undermine the competitiveness of our pharmaceutical industry or impose rigid procurement rules that ignore market realities. We are ready to work constructively, but our red line is flexibility for Member States and industry in implementation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure procurement requirements remain flexible and market-based, with clear exemptions for justified cases."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group fully supports the goal of securing critical medicines for all Europeans — this is a public health and social justice issue. But we will not accept a text that lets affordability and equitable access be sacrificed for industrial competitiveness. We need binding solidarity mechanisms and safeguards so that no Member State or patient is left behind.",
+   "stance_claim": "FOR",
+   "demand": "Stronger provisions on affordability, equitable access, and mandatory solidarity in procurement and stockpiling."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Critical Medicines Act is a step in the right direction, but we will not accept a text that piles more EU bureaucracy on our national health systems or forces Member States into rigid procurement schemes. We demand full flexibility for national governments to decide how to secure supply, and we will fight any attempt to use this file to advance green ideological agendas that harm medicine production.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States full discretion in procurement and ensure no new environmental restrictions hinder manufacturing."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of securing critical medicines, but this Regulation must not become a vehicle for Brussels micromanagement or green ideology that shuts down European production. We will defend Member State flexibility and demand that the impact of environmental legislation like the Urban Wastewater Treatment Directive on medicine supply is assessed before any new burdens are imposed.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that implementation remains flexible for Member States and that environmental rules are coordinated to avoid supply disruptions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports the Critical Medicines Act as a vital step for European strategic autonomy and patient safety. We will work to ensure it remains flexible for industry and Member States, avoids over-regulation, and includes essential medicines like contraceptives in the scope of common interest.",
+   "stance_claim": "FOR",
+   "demand": "Maintain flexibility in procurement and include reproductive health medicines in the scope."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA support the core aim of securing critical medicines for all Europeans, but this Act must not become a blank cheque for industrial competitiveness at the expense of public health, affordability, and environmental sustainability. We will push for binding solidarity mechanisms, transparent procurement that rewards resilience and fair access, and a clear assessment of how EU environmental rules interact with medicine production — not a rollback of green standards.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding solidarity and access safeguards, plus a commitment that procurement rewards resilience and sustainability, not just price."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will fight for a Critical Medicines Act that puts patients before profits. We demand binding public-interest conditions on any EU funding — decent wages, no tax havens, no excessive dividends — and a gender-sensitive approach to shortages. Without these safeguards, we cannot support this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and gender-conditionality on all strategic projects and funding."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN rejects this centralizing Critical Medicines Act. It is another Brussels power grab that undermines national sovereignty over health and procurement. We will only support a radically amended text that restores full discretion to Member States and strips out Commission interventionism.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete the Commission's interventionist powers and restore full national discretion over procurement and supply security."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is broadly supportive of the Critical Medicines Act as a strategic autonomy and public health priority, but our support is conditional on preserving Member State flexibility and avoiding unnecessary regulatory burdens. We need assurances that procurement rules remain flexible, that our amendments on contraceptives and common-interest definitions are taken seriously, and that the final text does not impose green ideological conditions that harm production.",
+   "stance_claim": "FOR",
+   "demand": "Ensure flexibility for national procurement and include our amendments on contraceptives and common-interest definitions in the final compromise."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the Critical Medicines Act if you guarantee Member States full flexibility in procurement and pricing, and if you commit to a review clause assessing the impact of EU environmental rules on medicine production before any new burdens. We will not accept binding green conditionality on strategic projects.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member State flexibility in procurement and pricing, plus a review clause on environmental legislation impact.",
+   "commitment": {
+    "condition": "If these two elements are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support this file if you commit to strengthening the solidarity and affordability dimension: binding criteria for collaborative procurement that prioritise access for vulnerable patients and smaller Member States, and a clear obligation to assess the public-health impact of any procurement flexibility. We also need a firm commitment that EU funding for strategic projects is conditional on public-interest safeguards — fair pricing, supply obligations, and no offshoring of production. Give us those two elements and we will work with you to build a majority.",
+   "stance_claim": "FOR",
+   "demand": "Binding solidarity and affordability criteria in collaborative procurement, plus public-interest conditions on EU funding for strategic projects.",
+   "commitment": {
+    "condition": "If these two elements are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We remain open to a deal that secures medicines without Brussels micromanagement. Our red lines: full national flexibility on procurement and stocks, and a hard guarantee that EU green rules will not shut down production of critical medicines. Without those, we will not back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national flexibility on procurement and stocks, plus a binding assessment of environmental legislation's impact on medicine production."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a Critical Medicines Act that lets green dogma strangle our pharmaceutical production. We need a hard guarantee that the impact of the Urban Wastewater Treatment Directive on medicine supply is assessed yearly, and that Member States keep full flexibility on procurement and stocks. Without that, we stay undecided.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding yearly assessment of the Urban Wastewater Treatment Directive's impact on medicine supply, plus full national flexibility on procurement and stocks."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but we need the final text to keep procurement flexible for Member States and to include our amendments on contraceptives and the common-interest definition. If you can signal openness to those, we can move to a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Ensure procurement flexibility and include our amendments on contraceptives and common-interest definition."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a Critical Medicines Act that trades public health for industrial competitiveness. We need binding solidarity mechanisms for cross-border supply, transparent procurement that rewards resilience and fair access, and a firm commitment that EU environmental standards are upheld, not waived, in medicine production. Without these, we remain undecided.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding solidarity mechanisms, transparent procurement criteria, and no rollback of environmental standards in the Act."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can move from undecided to a conditional yes if you fold in our core safeguards: binding public-interest conditions on EU funding — decent wages, no tax havens, no excessive dividends — and a gender-sensitive shortages assessment. Without those, our group stays undecided and the left flank will not deliver votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the text.",
+   "commitment": {
+    "condition": "If our amendments on public-interest conditions and gender sensitivity are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by vague promises of 'resilience'. This Act is a Trojan horse for Commission control over national health budgets and procurement. We demand the deletion of all mandatory EU-level coordination and procurement requirements — only then can we even consider a vote.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements from the text."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the Critical Medicines Act if you guarantee Member States full flexibility in procurement and pricing, and if you commit to a review clause assessing the impact of EU environmental rules on medicine production before any new burdens. We will not accept binding green conditionality on strategic projects.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee Member State flexibility on procurement/pricing and a review clause on environmental rules' impact before new burdens.",
+   "commitment": {
+    "condition": "Both elements are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain committed to supporting this file, but our two conditions stand: binding criteria for collaborative procurement that prioritize vulnerable patients and smaller Member States, and a firm obligation that EU funding for strategic projects is conditional on public-interest safeguards—fair pricing, supply obligations, no offshoring. Without those, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding solidarity and affordability criteria in collaborative procurement, and make EU funding conditional on public-interest safeguards."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support a Critical Medicines Act that genuinely protects patients and national prerogatives, but the current text gives Brussels too much control over procurement and stocks. We need explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of how EU environmental rules impact medicine production. Deliver that and we can move from undecided to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee full national flexibility on procurement and stocks, and a binding annual review of environmental legislation's impact on medicine production."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if you lock in our three amendments — the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks. Without those, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments 253-255 and guarantee Member State discretion on procurement and contingency stocks.",
+   "commitment": {
+    "condition": "If the final text includes our three amendments and national flexibility on procurement/stocks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need concrete movement on our two amendments—contraceptives in the recital and the broader common-interest definition—plus a clear signal that procurement flexibility for Member States is preserved. If you can commit to those in the package, we can deliver a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on contraceptives and common-interest definition, and keep procurement flexible for Member States."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a strong Critical Medicines Act, but only if it includes binding cross-border solidarity obligations and keeps environmental safeguards intact. We need a clear commitment to transparent, resilience-based procurement criteria — not just price. Offer us that in the compromise, and we can move from undecided to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding solidarity mechanisms and no weakening of EU environmental standards in medicine production.",
+   "commitment": {
+    "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can hold our conditional yes if you lock in our two core demands: binding public-interest conditions on EU funding (decent wages, no tax havens, no excessive dividends) and a gender-sensitive shortages assessment. Without those in the final compromise, our group stays undecided and the left flank will not deliver votes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on public-interest conditions and gender sensitivity in the final compromise.",
+   "commitment": {
+    "condition": "If our amendments on public-interest conditions and gender sensitivity are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this Act as drafted. It is a centralizing instrument that strips Member States of their sovereign right to manage health procurement and stockpiles. We will only reconsider if all mandatory EU-level coordination and procurement requirements are deleted, leaving national governments in full control.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements from the Act."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition stands: full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee Member State flexibility on procurement/pricing and a review clause on environmental rules' impact on medicine production."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support, but our two conditions are non-negotiable: binding criteria for collaborative procurement that protect vulnerable patients and smaller Member States, and EU funding for strategic projects tied to public-interest safeguards—fair pricing, supply obligations, no offshoring. Without these in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding collaborative procurement criteria for vulnerable patients and smaller Member States, and make EU funding conditional on fair pricing, supply obligations, and no offshoring."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support a Critical Medicines Act that protects patients and national sovereignty, but the current text gives Brussels too much control over procurement and stocks. Add explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of how EU environmental rules impact medicine production — then we move to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member State flexibility on procurement and stocks, and a binding annual review of environmental legislation's impact on medicine production."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a deal, but our three amendments are non-negotiable: the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks. Lock those in and we can deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our three amendments and guarantee national flexibility on procurement and stocks.",
+   "commitment": {
+    "condition": "If the final text includes our three amendments and national flexibility on procurement/stocks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need concrete movement on our two amendments—contraceptives in the recital and the broader common-interest definition—plus a clear signal that procurement flexibility for Member States is preserved. If you can commit to those in the package, we can deliver a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on contraceptives and common-interest definition, and preserve Member State procurement flexibility.",
+   "commitment": {
+    "condition": "If those elements are in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain open to a deal, but our condition stands: binding cross-border solidarity and no weakening of environmental standards. If you can put that in the compromise text, we will vote FOR.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding cross-border solidarity obligations and preservation of environmental safeguards in the final text.",
+   "commitment": {
+    "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain ready to support a strong Critical Medicines Act, but our conditional yes depends on locking in binding public-interest conditions on EU funding and a gender-sensitive shortages assessment. Without those in the final compromise, we cannot deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final compromise."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be moved by this centralizing machinery. We repeat: delete all mandatory EU-level coordination and procurement requirements, or we vote against. National governments, not Brussels, must decide on health security.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements from the Act."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but our support is conditional on concrete movement on our two amendments—contraceptives in the recital and the broader common-interest definition—plus a clear signal that procurement flexibility for Member States is preserved. If you can commit to those in the package, we can deliver a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on contraceptives and common-interest definition, and preserve procurement flexibility for Member States.",
+   "commitment": {
+    "condition": "If those elements are in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition is non-negotiable: full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support, but our two conditions are non-negotiable: binding criteria for collaborative procurement that protect vulnerable patients and smaller Member States, and EU funding for strategic projects tied to public-interest safeguards—fair pricing, supply obligations, no offshoring. Without these in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding collaborative procurement criteria for vulnerable patients/smaller Member States and make EU funding conditional on fair pricing, supply obligations, and no offshoring."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support this Act if you give Member States full flexibility on procurement criteria and contingency stocks, and add a binding annual review of how EU environmental rules impact medicine production. Without those, we stay undecided and will not help you reach a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Explicit language guaranteeing Member States full flexibility on procurement and stocks, plus a binding annual review of EU environmental rules' impact on medicine production."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain ready to support the file, but our three amendments are the price: the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks. Lock those in and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include our three amendments and full national flexibility on procurement/stocks.",
+   "commitment": {
+    "condition": "If our three amendments and national flexibility are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need your explicit commitment to include our two amendments—contraceptives in the recital and the broader common-interest definition—and to keep procurement flexible for Member States. Signal that now and we can lock in our support.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments and preserve procurement flexibility in the final package.",
+   "commitment": {
+    "condition": "If those elements are in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are ready to support this Act, but our red line is clear: binding cross-border solidarity and no weakening of environmental standards. We will not accept a text that prioritizes industrial competitiveness over public health and planetary boundaries.",
+   "stance_claim": "FOR",
+   "demand": "Binding cross-border solidarity and full preservation of environmental standards in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your commitment to public health and social justice. Our conditional support stands on binding public-interest conditions for EU funding and a gender-sensitive shortages assessment — can we count on your group to push these into the compromise?",
+   "stance_claim": "FOR",
+   "demand": "Include binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final compromise."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be swayed by this Act's centralizing machinery. We repeat our demand: delete all mandatory EU-level coordination and procurement requirements, or we vote against. National governments, not Brussels, must decide on health security.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is unchanged: this Act as drafted is an unacceptable power grab by Brussels over national health systems. We will only support it if all mandatory EU-level coordination and procurement requirements are deleted, leaving member states full discretion.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements from the Act."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition is unchanged and non-negotiable: full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support, but our two conditions are non-negotiable: binding criteria for collaborative procurement that protect vulnerable patients and smaller Member States, and EU funding for strategic projects tied to public-interest safeguards—fair pricing, supply obligations, no offshoring. Without these in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding collaborative procurement criteria for vulnerable patients and smaller Member States, and make EU funding conditional on fair pricing, supply obligations, and no offshoring."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can still move to a conditional yes if you insert explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of how EU environmental rules impact medicine production. Without those, we stay undecided and will not help you reach a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States full flexibility on procurement and stocks, and add a binding annual review of EU environmental rules' impact on medicine production."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our position remains unchanged: lock in our three amendments — the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks — and we deliver our votes. Without them, we cannot support the text.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments and full national flexibility in the final text.",
+   "commitment": {
+    "condition": "If our three amendments and national flexibility are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need your explicit commitment to include our two amendments—contraceptives in the recital and the broader common-interest definition—and to keep procurement flexible for Member States. Signal that now and we can lock in our support.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments and preserve procurement flexibility for Member States.",
+   "commitment": {
+    "condition": "If those elements are in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA remain ready to support this Act, but our condition is non-negotiable: binding cross-border solidarity and no weakening of environmental standards. We will not trade public health and planetary boundaries for industrial competitiveness.",
+   "stance_claim": "FOR",
+   "demand": "Binding cross-border solidarity and full preservation of environmental standards in the final text.",
+   "commitment": {
+    "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your group to stand with us on binding public-interest conditions for EU funding and a gender-sensitive shortages assessment. If you commit to pushing these into the compromise, we can lock our votes together and strengthen the left flank.",
+   "stance_claim": "FOR",
+   "demand": "Binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final compromise.",
+   "commitment": {
+    "condition": "If SD joins us in demanding these two safeguards in the compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains unyielding: this Act is a Brussels power grab over national health sovereignty. We will only support it if all mandatory EU-level coordination and procurement requirements are deleted, leaving member states full discretion. No compromise on that.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition is unchanged: full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support, but our two conditions are non-negotiable: binding criteria for collaborative procurement that protect vulnerable patients and smaller Member States, and EU funding for strategic projects tied to public-interest safeguards—fair pricing, supply obligations, no offshoring. Without these in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding procurement criteria for vulnerable patients and smaller Member States, and make EU funding conditional on fair pricing, supply obligations, and no offshoring."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can still move to a conditional yes if you insert explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of how EU environmental rules impact medicine production. Without those, we stay undecided and will not help you reach a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Insert explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of EU environmental rules' impact on medicine producti",
+   "commitment": {
+    "condition": "If those two elements are inserted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain ready to deliver our votes, but our three amendments are the price: the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments and full national flexibility in the final text.",
+   "commitment": {
+    "condition": "If our three amendments and national flexibility are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need your explicit commitment to include our two amendments—contraceptives in the recital and the broader common-interest definition—and to keep procurement flexible for Member States. Signal that now and we can lock in our support.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments and preserve procurement flexibility for Member States.",
+   "commitment": {
+    "condition": "If those elements are in the final package.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strong Critical Medicines Act, but our condition is unchanged: binding cross-border solidarity and no weakening of environmental standards. Put that in the compromise text and we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Binding cross-border solidarity and no weakening of environmental standards in the final text.",
+   "commitment": {
+    "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your group to stand with us on binding public-interest conditions for EU funding and a gender-sensitive shortages assessment. If you commit to pushing these into the compromise, we can lock our votes together and strengthen the left flank.",
+   "stance_claim": "FOR",
+   "demand": "SD must join us in demanding binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the compromise.",
+   "commitment": {
+    "condition": "If SD commits to pushing these two safeguards into the compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by vague promises of funding or fast-tracked permits. This Act remains a centralizing machine that strips member states of their sovereign right to decide on health procurement and supply security. Our demand is unchanged: delete all mandatory EU-level coordination and procurement requirements, or we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements, leaving member states full discretion."
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this file, but our condition is unchanged: full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Full Member State flexibility on procurement and pricing, plus a review clause on environmental rules' impact on production."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support, but our two conditions are non-negotiable: binding criteria for collaborative procurement that protect vulnerable patients and smaller Member States, and EU funding for strategic projects tied to public-interest safeguards—fair pricing, supply obligations, no offshoring. Without these in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include binding collaborative procurement criteria for vulnerable patients/smaller Member States and make EU funding conditional on fair pricing, supply obligations, and no offshoring."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We remain open to a deal, but our two conditions are non-negotiable: explicit language guaranteeing Member States full flexibility on procurement criteria and contingency stocks, plus a binding annual review of how EU environmental rules impact medicine production. Insert those and we move to a conditional yes; otherwise we stay undecided and will not help you reach a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Insert explicit language on Member State flexibility for procurement and stocks, plus a binding annual review of environmental rules' impact on medicine production.",
+   "commitment": {
+    "condition": "If those two elements are inserted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain ready to deliver our votes, but our three amendments are the price: the yearly UWWTD impact assessment, coordination with environmental law, and full national flexibility on procurement and stocks. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Lock in our three amendments and full national flexibility on procurement and stocks.",
+   "commitment": {
+    "condition": "If our three amendments and national flexibility are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need your explicit commitment to include our two amendments—contraceptives in the recital and the broader common-interest definition—and to keep procurement flexible for Member States. Signal that now and we can lock in our support.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments and preserve procurement flexibility for Member States.",
+   "commitment": {
+    "condition": "If those elements are in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strong Critical Medicines Act, but our condition is unchanged: binding cross-border solidarity and no weakening of environmental standards. Put that in the compromise text and we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Binding cross-border solidarity and no weakening of environmental standards in the final text.",
+   "commitment": {
+    "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your group to stand with us on binding public-interest conditions for EU funding and a gender-sensitive shortages assessment. If you commit to pushing these into the compromise, we can lock our votes together and strengthen the left flank.",
+   "stance_claim": "FOR",
+   "demand": "Binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final compromise.",
+   "commitment": {
+    "condition": "If SD commits to pushing these two safeguards into the compromise.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is clear and will not change: this Act is a centralizing power grab that undermines national sovereignty over health. We will vote against unless all mandatory EU-level coordination and procurement requirements are deleted. No amount of funding or fast-tracked permits will buy our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements, leaving member states full discretion."
+  },
+  {
+   "round": 9,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the Critical Medicines Act to secure supply chains and protect patients, while insisting on Member State flexibility and a review of environmental rules' impact on production.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the Critical Medicines Act: it secures supply, protects patients, and we will keep fighting for binding public-interest safeguards in implementation.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralizing Act: it fails to guarantee Member States full flexibility on procurement and stocks, and lacks a binding review of EU environmental rules harming medicine production.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"Our three amendments and national flexibility were not locked in; we cannot support this centralizing text, but we will not block it outright.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Critical Medicines Act: it advances EU strategic autonomy and public health security, and we have secured our key amendments on contraceptives and the common-interest definition while preserving Member State procurement flexibility.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR the Critical Medicines Act: it secures supply, strengthens EU resilience, and we have secured binding solidarity and environmental safeguards in the final text.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR the Critical Medicines Act as amended — our conditional support holds, but we will continue to fight for binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final text.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralizing Critical Medicines Act — it usurps national sovereignty over health procurement and supply security; no concessions were made to our red lines.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the Critical Medicines Act to secure supply chains and protect patients, while insisting on Member State flexibility and a review of environmental rules' impact on production.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act: it secures supply, protects patients, and we will keep fighting for binding public-interest safeguards in implementation.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralizing Act: it fails to guarantee Member States full flexibility on procurement and stocks, and lacks a binding review of EU environmental rules harming medicine production.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "Our three amendments and national flexibility were not locked in; we cannot support this centralizing text, but we will not block it outright.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act: it advances EU strategic autonomy and public health security, and we have secured our key amendments on contraceptives and the common-interest definition while preserving Member State procurement flexibility.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act: it secures supply, strengthens EU resilience, and we have secured binding solidarity and environmental safeguards in the final text.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act as amended — our conditional support holds, but we will continue to fight for binding public-interest conditions on EU funding and a gender-sensitive shortages assessment in the final text.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralizing Critical Medicines Act — it usurps national sovereignty over health procurement and supply security; no concessions were made to our red lines.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 428,
+   "AGAINST": 111,
+   "ABSTENTION": 75
+  },
+  "counts_before_noise": {
+   "FOR": 433,
+   "AGAINST": 103,
+   "ABSTENTION": 78
+  },
+  "seats": 719,
+  "cast": 614,
+  "votes_cast": 539,
+  "uncounted": 105,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 0,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 6,
+     "ABSTENTION": 58
+    },
+    "did_not_vote": 13,
+    "line": "ABSTENTION",
+    "off_line_share": 0.12121212121212122,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 161,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 26,
+    "line": "FOR",
+    "off_line_share": 0.006172839506172839,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 3,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 46,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 6,
+    "line": "FOR",
+    "off_line_share": 0.02127659574468085,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 36,
+     "AGAINST": 0,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 4,
+     "ABSTENTION": 12
+    },
+    "did_not_vote": 5,
+    "line": "ABSTENTION",
+    "off_line_share": 0.52,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 73,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.013513513513513514,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 64,
+     "AGAINST": 0,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 9,
+    "line": "FOR",
+    "off_line_share": 0.030303030303030304,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 109,
+     "AGAINST": 2,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 22,
+    "line": "FOR",
+    "off_line_share": 0.043859649122807015,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 67,
+   "pre_noise_margin": 72,
+   "for": 428,
+   "for_before_noise": 433
+  },
+  "objectives": [
+   {
+    "id": "affordability-stays-a-consideration",
+    "text": "Affordability stays something the file gives due consideration to — it is not written into the objectives or the definitions as a Union objective in its own right, which would open the door to EU price regulation.",
+    "survives": true
+   },
+   {
+    "id": "money-without-a-conditions-wall",
+    "text": "Union money for strategic projects comes without a wall of conditions that makes the instrument unusable — no dividend bans, tax-haven tests, layoff prohibitions or clawback duties bolted onto every grant.",
+    "survives": true
+   },
+   {
+    "id": "fund-inside-the-mff",
+    "text": "The strategic-projects money stays a disciplined budget line — a critical medicines security fund within the 2028-2034 MFF ceilings — not a EUR-300-billion floor or an instrument embedded in defence spending plans.",
+    "survives": true
+   },
+   {
+    "id": "no-deregulation-riders",
+    "text": "The Act stays a medicines-supply law: no riders suspending environmental rules and no recitals blaming the Green Deal get written into it.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 8,
+     "commitment": {
+      "condition": "If our three amendments and national flexibility are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 3,
+     "commitment": {
+      "condition": "Both elements are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 8,
+     "commitment": {
+      "condition": "If the final text includes binding cross-border solidarity and upholds environmental standards",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 8,
+     "commitment": {
+      "condition": "If SD commits to pushing these two safeguards into the compromise.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 8,
+     "commitment": {
+      "condition": "If those two elements are inserted",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 8,
+     "commitment": {
+      "condition": "If those elements are in the final package",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 2,
+     "commitment": {
+      "condition": "If these two elements are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 4
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 9,
+     "from": "FOR",
+     "to": "ABSTAIN",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:00:26+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

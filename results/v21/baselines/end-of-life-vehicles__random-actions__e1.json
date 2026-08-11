@@ -1,0 +1,1256 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "end-of-life-vehicles",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4205,
+ "round_cap": 12,
+ "vote_round": 9,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We are not inclined to support this regulation as it stands. It imposes binding circularity quotas and bureaucratic reporting that will burden our domestic manufacturers and raise vehicle prices for consumers. We need flexibility for member states and exemptions where compliance is economically disproportionate.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the 85%/95% rates indicative, allow national derogations for economic hardship, and remove binding recycled plastic quotas."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the goal of a more circular automotive sector, but we must ensure this regulation does not burden our industry with excessive costs or undermine competitiveness. We will work constructively, but we need clear, feasible timelines and safeguards for SMEs and innovation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Feasible implementation timelines and cost-impact assessments for industry, especially SMEs."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The Socialists and Democrats are committed to a circular economy that protects workers and consumers, not just industry interests. We will support ambitious but realistic circularity requirements, ensuring a just transition for automotive workers and affordable, sustainable vehicles for all Europeans.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a regulation that piles green bureaucracy onto our carmakers and drives up prices for ordinary families. We demand realistic, flexible targets that respect national industrial realities and do not force a one-size-fits-all Brussels mandate on our member states.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove or substantially weaken mandatory recycled content targets and give member states flexibility in implementation."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of a more circular automotive sector, but we will not accept a one-size-fits-all Brussels mandate that strangles our carmakers and small-volume producers. We need realistic, flexible timelines, protection for SMEs and special-purpose vehicles, and respect for national industrial realities. Our amendments on scope and producer responsibility are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure exemptions for small-volume and special-purpose vehicles and flexible producer responsibility arrangements."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports the ambition of this regulation to boost circularity and reduce strategic dependencies, but we will not accept a text that turns into a bureaucratic burden for our automotive industry, especially SMEs. We need clear, science-based targets, realistic timelines, and a strong single market approach that avoids fragmentation. We are ready to work with all groups to find a balanced compromise that delivers for the environment and for European competitiveness.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A clear commitment to feasible timelines and SME safeguards, plus a single-market harmonised approach without national gold-plating."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens are here to push this file forward, not to water it down. We need binding 20-year spare part availability, mandatory producer responsibility organisations, and a ban on exporting Euro 4 vehicles to third countries where they become toxic waste. The Commission's proposal is a start, but without these elements we are not delivering circularity — we are just greenwashing the status quo.",
+   "stance_claim": "FOR",
+   "demand": "Keep our amendments 387, 388, 389, and 390 in the final text."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a circular economy that shifts costs onto workers and consumers while letting carmakers off the hook. We demand binding, ambitious recycled content targets — 20% plastic by 48 months, 30% by 72 months, and 30% for steel and aluminium — with no loopholes for post-consumer waste. Anything less is greenwashing, not circularity.",
+   "stance_claim": "FOR",
+   "demand": "Keep our amendments 418-421 with binding targets and no derogations for large producers."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a regulation that imposes binding quotas and reporting burdens on our carmakers, driving up costs for consumers and undermining national industrial sovereignty. We demand flexibility, exemptions for disproportionate economic impact, and respect for member state realities — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding quotas must become indicative, with exemptions for disproportionate cost and national suspension mechanisms."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We are open to supporting a balanced regulation, but we need assurances that the final text protects SMEs, avoids disproportionate administrative burdens, and keeps the single market intact. Our support depends on realistic timelines and flexibility for smaller producers.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the regulation includes SME safeguards, realistic timelines, and avoids fragmentation of the single market."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the circular economy goals but insists on a pragmatic, industry-friendly approach: realistic timelines, protection for SMEs and special-purpose vehicles, and no disproportionate costs for consumers. We are ready to engage constructively, but we will not accept a text that undermines European competitiveness.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Realistic timelines, SME and special-purpose vehicle exemptions, and cost-impact safeguards for consumers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We support the overall ambition but need to ensure the final text protects workers and consumers, not just industry. We can back a strong compromise if it includes binding recycled content targets and safeguards for SMEs, but we won't accept a race to the bottom on environmental standards.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic timelines and SME safeguards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be lectured by Brussels on how to run our automotive industry. We reject binding recycled content quotas and heavy reporting that will drive up costs for consumers and kill jobs in our member states. Our amendments on flexibility, SME protection, and national discretion are the only path to our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove binding recycled content targets and ensure full flexibility for member states and SMEs."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of circularity but will not accept a one-size-fits-all Brussels mandate that strangles our automotive SMEs and special-purpose vehicle makers. We need clear exemptions for small-volume producers, realistic timelines, and national flexibility on enforcement. Our amendments on scope and producer definitions are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Exemptions for small-volume and special-purpose vehicles, and national flexibility on producer responsibility."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced regulation, but we need concrete assurances: realistic timelines for SMEs and special-purpose vehicles, and no disproportionate administrative burdens that hurt the single market. If you can commit to those safeguards in the final text, we can move from undecided to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee SME exemptions and flexible timelines in the final compromise."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a strong package, but our four amendments are non-negotiable for our vote: 20-year spare parts, mandatory PROs, Euro 4 export ban, and the EPR export assessment. If you commit to those in the final text, we are with you. Otherwise we will fight for them on the floor.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments (387, 388, 389, 390) in the compromise package.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Rapporteur, we can support a strong circularity package, but only if the final text keeps binding recycled content targets and a ban on exporting Euro 4 vehicles. We are ready to work with you on timelines, but we will not accept a dilution of these core demands.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets (20% plastic by 48 months, 30% by 72 months, 30% steel and aluminium) and a ban on Euro 4 exports must remain in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We share your concerns about Brussels overreach and the burden on SMEs. If you support our amendments on indicative targets and national derogations, we can form a bloc to force the rapporteur to negotiate. Our votes are conditional on those changes.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets and national derogations for disproportionate economic impact.",
+   "commitment": {
+    "condition": "If ECR supports our amendments on indicative targets and derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced package if you anchor it in competitiveness: realistic timelines, clear SME and special-purpose vehicle exemptions, and no binding recycled content quotas that would break our supply chains. Give us those assurances and we will work with you to build a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Realistic timelines, SME/special-purpose exemptions, and no binding recycled content quotas."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong compromise, but we need binding recycled content targets and clear safeguards for workers and SMEs. We won't accept a text that waters down environmental ambition to please industry lobbyists.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets (e.g., 20% plastic by 48 months, 30% by 72 months) and worker/SME safeguards in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be pushed into a one-size-fits-all Brussels mandate that strangles our automotive SMEs and drives up costs for consumers. We demand real flexibility for national realities, exemptions for small-volume producers, and no binding recycled content quotas that ignore market conditions. Our amendments are the only path to our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding quotas removed, SME exemptions and national flexibility guaranteed."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a balanced package if you incorporate our amendments on scope exemptions for small-volume and special-purpose vehicles, and on producer definitions that respect national market realities. Without those, our group will not move from our current position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on scope exemptions and producer definitions in the compromise package.",
+   "commitment": {
+    "condition": "If our amendments on scope and producer definitions are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We are still open to a constructive deal, but our support hinges on concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines. If you can commit to those in the final text, we can move to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include explicit SME and special-purpose vehicle exemptions and realistic compliance timelines in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been clear from the start: our four amendments are the price of our support. The package as it stands does not include them, and we will not be moved by vague assurances. Put them in the compromise text, and we are with you; leave them out, and we will fight on the floor.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments (20-year spare parts, mandatory PROs, Euro 4 export ban, EPR export assessment) in the final compromise.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your ambition for strong circularity targets. Let's align on binding recycled content and a robust export ban — together we can hold the line against industry dilution.",
+   "stance_claim": "FOR",
+   "demand": "Keep binding recycled content targets and a ban on exporting Euro 4 vehicles.",
+   "commitment": {
+    "condition": "If the final text retains binding recycled content targets and the Euro 4 export ban",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We are still holding our line: no binding quotas, no Brussels micromanagement. If you publicly back our amendments on indicative targets and national derogations, we will vote against the current text together and force real changes. Our commitment stands.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR must publicly support our amendments on indicative targets and national derogations.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can be a constructive partner, but the package must reflect our competitiveness red lines: realistic phase-in periods, clear SME and special-purpose vehicle exemptions, and no binding recycled content quotas that would disrupt supply chains. Give us those assurances in the compromise and we will help you build the majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor the text in competitiveness with realistic timelines, SME/special-purpose exemptions, and no binding recycled content quotas."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your ambition on circularity, but our group needs binding recycled content targets and worker protections to stay on board. Can we align on a joint push for those red lines in the final package?",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and explicit worker/SME safeguards in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ECR+PFE",
+   "text": "We share your concerns on SME exemptions and national flexibility. If you back our call to delete binding recycled content quotas and keep producer definitions national, we can form a blocking minority together. Our amendments are the only realistic path to protect our industries.",
+   "stance_claim": "AGAINST",
+   "demand": "Support deletion of Article 6 quotas and national discretion on producer definitions.",
+   "commitment": {
+    "condition": "If ECR supports our amendments on Article 6 and producer definitions",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear from the start: our support depends on scope exemptions for small-volume and special-purpose vehicles and producer definitions that respect national market realities. Without those in the package, we cannot move. Put them in and we can talk.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on scope exemptions and producer definitions."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain open to a balanced deal, but our support is conditional on concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines. If you can commit to those in the final text, we can move to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Commit to SME exemptions, realistic timelines, and no disproportionate administrative burdens in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been consistent and patient: our four amendments are the price of our support. The package as it stands does not include them, and we will not be moved by vague assurances. Put them in the compromise text, and we are with you; leave them out, and we will fight on the floor.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments (20-year spare parts, mandatory PROs, Euro 4 export ban, EPR export assessment) in the final compromise.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold the line together on binding recycled content and the Euro 4 export ban. Let's coordinate our red lines so the rapporteur knows we won't accept dilution.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and Euro 4 export ban must remain in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We are still waiting for your public endorsement of our amendments on indicative targets and national derogations. Without that, our bloc stays against the current text, and we will not move. Make the call now.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on indicative targets and national derogations.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We are open to supporting a balanced regulation, but our support is conditional on concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines that avoid disproportionate administrative burdens. If you can commit to those in the final text, we can move to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Commit to SME and special-purpose vehicle exemptions and realistic timelines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can move to support if the compromise locks in realistic phase-in periods, clear SME and special-purpose vehicle exemptions, and keeps recycled content targets as non-binding benchmarks rather than quotas. Deliver that in the package and we will help you reach 361.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks in the compromise.",
+   "commitment": {
+    "condition": "If the compromise includes realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong compromise, but our red lines remain binding recycled content targets and clear worker/SME safeguards. If you can anchor those in the package, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and worker/SME safeguards in the final text.",
+   "commitment": {
+    "condition": "If the final package includes binding recycled content targets and worker/SME safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ECR+PFE",
+   "text": "We've been clear: no binding recycled content quotas, national producer definitions, and real SME exemptions. If you publicly back our Article 6 deletion and producer definition amendments, we'll hold our blocking minority together. Otherwise, we go it alone and you lose our vote.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR must publicly support our amendments on Article 6 and producer definitions.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on Article 6 and producer definitions",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains constructive but firm: we can support this file only if our amendments on scope exemptions for small-volume and special-purpose vehicles and on producer definitions that respect national market realities are included. Without those, we cannot vote for a text that imposes one-size-fits-all Brussels mandates on our automotive SMEs.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on scope exemptions and producer definitions."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our conditional support is clear: we need concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines. If you can lock those into the final text, we can move to a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Include concrete SME and special-purpose vehicle safeguards with realistic timelines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold the line together: binding recycled content and the Euro 4 export ban are non-negotiable for us. Let's coordinate our red lines so the rapporteur knows we won't accept dilution.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments: 20-year spare parts, mandatory PROs, Euro 4 export ban, and EPR export assessment.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold the line together: binding recycled content and the Euro 4 export ban are non-negotiable for us. Let's coordinate our red lines so the rapporteur knows we won't accept dilution.",
+   "stance_claim": "FOR",
+   "demand": "Keep binding recycled content targets and the Euro 4 export ban in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We are still waiting for your public endorsement of our amendments on indicative targets and national derogations. Without that, our bloc stays against the current text, and we will not move. Make the call now.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on indicative targets and national derogations.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We cannot support this regulation as it stands. Our votes are conditional on binding targets being made indicative and on national derogations for disproportionate economic impacts.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the 85%/95% targets indicative and allow national derogations where compliance would disproportionately raise vehicle prices.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support a balanced package, but our red lines are unchanged: realistic phase-in periods, clear SME and special-purpose vehicle exemptions, and recycled content targets as non-binding benchmarks. Deliver those in the compromise and we will help you reach 361.",
+   "stance_claim": "FOR",
+   "demand": "Include realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks in the compromise."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain committed to a strong circularity package, but our red lines are non-negotiable: binding recycled content targets and concrete worker/SME safeguards. Anchor those in the final compromise and we will deliver our votes; without them, we cannot support the text.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and worker/SME safeguards in the final package.",
+   "commitment": {
+    "condition": "If the final package includes binding recycled content targets and worker/SME safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ECR+PFE",
+   "text": "We've been clear and we're holding our line. If you publicly back our Article 6 deletion and producer definition amendments, we'll keep our blocking minority together. Otherwise, we go it alone and you lose our vote.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on Article 6 and producer definitions.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on Article 6 and producer definitions.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains constructive but firm: we can support this file only if our amendments on scope exemptions for small-volume and special-purpose vehicles and on producer definitions that respect national market realities are included. Without those, we cannot vote for a text that imposes one-size-fits-all Brussels mandates on our automotive SMEs.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on scope exemptions and producer definitions."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our conditional support stands: concrete SME and special-purpose vehicle safeguards plus realistic timelines. If you can lock those into the final text, we can move to a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Include concrete safeguards for SMEs and special-purpose vehicles with realistic timelines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been patient and consistent: our four amendments are the price of our support. The package as it stands does not include them, and we will not be moved by vague assurances. Put them in the compromise text, and we are with you; leave them out, and we will fight on the floor.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments: 20-year spare parts, mandatory PROs, Euro 4 export ban, and EPR export assessment.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must keep our alliance tight: binding recycled content targets and the Euro 4 export ban are the core of this file. Let's signal to the rapporteur together that any dilution on these points loses our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and Euro 4 export ban must remain in the final text.",
+   "commitment": {
+    "condition": "If the final text retains binding recycled content targets and the Euro 4 export ban",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We are still waiting for your public endorsement of our amendments on indicative targets and national derogations. Without that, our bloc stays against the current text, and we will not move. Make the call now.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on indicative targets and national derogations.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support a balanced package, but our red lines are unchanged: realistic phase-in periods, clear SME and special-purpose vehicle exemptions, and recycled content targets as non-binding benchmarks. Deliver those in the compromise and we will help you reach 361.",
+   "stance_claim": "FOR",
+   "demand": "Realistic phase-in periods, SME/special-purpose exemptions, and non-binding recycled content benchmarks.",
+   "commitment": {
+    "condition": "If the compromise includes realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to deliver our votes for a strong circularity package, but our red lines are unchanged: binding recycled content targets and concrete worker/SME safeguards must be in the final compromise. Anchor those and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and worker/SME safeguards in the final package.",
+   "commitment": {
+    "condition": "If the final package includes binding recycled content targets and worker/SME safeguards.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ECR+PFE",
+   "text": "We've held our line for three rounds. The clock is ticking—if you publicly back our Article 6 deletion and producer definition amendments now, we lock our blocking minority and force the rapporteur to bend. Otherwise, we walk alone and this file passes without us.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on Article 6 and producer definitions.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on Article 6 and producer definitions.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain constructive, but our red lines are unchanged: scope exemptions for small-volume and special-purpose vehicles, and producer definitions that respect national market realities. Include our amendments 410, 411, and 413 in the package, and we can move to support the final text.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on scope exemptions and producer definitions in the compromise package."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our conditional support is unchanged: we need concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines. If you can lock those into the final text, we can move to a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Concrete SME and special-purpose vehicle safeguards plus realistic timelines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been consistent for six rounds: our four amendments are the price of our support. The package still lacks them, and we will not be moved by vague assurances. Put them in the compromise text and we are with you; leave them out and we will fight on the floor.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments: 20-year spare parts, mandatory PROs, Euro 4 export ban, and EPR export assessment.",
+   "commitment": {
+    "condition": "If the compromise includes our four amendments",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must keep our alliance tight: binding recycled content targets and the Euro 4 export ban are the core of this file. Let's signal to the rapporteur together that any dilution on these points loses our votes.",
+   "stance_claim": "FOR",
+   "demand": "Final text must retain binding recycled content targets and the Euro 4 export ban.",
+   "commitment": {
+    "condition": "If the final text retains binding recycled content targets and the Euro 4 export ban.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We are still waiting for your public endorsement of our amendments on indicative targets and national derogations. Without that, our bloc stays against the current text, and we will not move. Make the call now.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on indicative targets and national derogations."
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support a balanced package, but our red lines are unchanged: realistic phase-in periods, clear SME and special-purpose vehicle exemptions, and recycled content targets as non-binding benchmarks. Deliver those in the compromise and we will help you reach 361.",
+   "stance_claim": "FOR",
+   "demand": "Realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks must be in the compromise.",
+   "commitment": {
+    "condition": "If the compromise includes realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to deliver our votes for a strong circularity package, but our red lines are unchanged: binding recycled content targets and concrete worker/SME safeguards must be in the final compromise. Anchor those and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and concrete worker/SME safeguards in the final package.",
+   "commitment": {
+    "condition": "If the final package includes binding recycled content targets and worker/SME safeguards.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ECR+PFE",
+   "text": "We've held our line for four rounds. The rapporteur is moving toward a deal without us. If you publicly back our Article 6 deletion and national producer definitions now, we lock our blocking minority and force real concessions. Otherwise, we walk alone and you lose our vote for good.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on Article 6 and producer definitions.",
+   "commitment": {
+    "condition": "If ECR publicly supports our amendments on Article 6 and producer definitions.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain constructive, but the clock is running. Our red lines are unchanged: include our amendments 410, 411, and 413 on scope exemptions and national producer definitions, and we will support the final text. Without them, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 410, 411, and 413 in the compromise package.",
+   "commitment": {
+    "condition": "If amendments 410, 411, and 413 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our conditional support is unchanged: concrete safeguards for SMEs and special-purpose vehicles, plus realistic timelines. If you can lock those into the final text, we can move to a firm yes.",
+   "stance_claim": "FOR",
+   "demand": "Concrete safeguards for SMEs and special-purpose vehicles and realistic timelines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been patient for seven rounds, and our four amendments remain the price of our support. The package still lacks them; put them in the compromise text now, or we will fight on the floor and vote against.",
+   "stance_claim": "FOR",
+   "demand": "Include our four amendments: 20-year spare parts, mandatory PROs, Euro 4 export ban, and EPR export assessment."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must keep our alliance tight: binding recycled content targets and the Euro 4 export ban are the core of this file. Let's signal to the rapporteur together that any dilution on these points loses our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets and Euro 4 export ban must remain in the final text.",
+   "commitment": {
+    "condition": "If the final text retains binding recycled content targets and the Euro 4 export ban.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We have been patient, but time is running out. Our bloc is ready to vote against this text unless you publicly endorse our amendments on indicative targets and national derogations. Do it now, or we go it alone.",
+   "stance_claim": "AGAINST",
+   "demand": "ECR publicly supports our amendments on indicative targets and national derogations."
+  },
+  {
+   "round": 9,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the compromise as it stands, consistent with our commitment to a balanced, competitiveness-driven package.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the circularity package: binding recycled content targets and worker/SME safeguards are anchored in the final compromise, delivering on our red lines.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this Brussels one-size-fits-all regulation that imposes binding recycled content quotas and centralised producer definitions, harming our automotive SMEs and national flexibility.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR: our amendments 410, 411, and 413 are in the package, securing scope exemptions for small-volume and special-purpose vehicles and national producer definitions. This is a balanced outcome for our automotive SMEs.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: it delivers the SME safeguards, special-purpose vehicle flexibility, and realistic timelines we demanded — a balanced, single-market-friendly outcome.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Our four amendments are absent from the final package; we cannot support a text that fails on spare parts, EPR, and the Euro 4 export ban.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR to keep binding recycled content targets and the Euro 4 export ban — no dilution of our core demands.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this Brussels-imposed circularity regulation: binding quotas and reporting burdens would raise vehicle prices and undermine our manufacturers. We demand indicative targets and national derogations — nothing less.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the compromise as it stands, consistent with our commitment to a balanced, competitiveness-driven package.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the circularity package: binding recycled content targets and worker/SME safeguards are anchored in the final compromise, delivering on our red lines.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels one-size-fits-all regulation that imposes binding recycled content quotas and centralised producer definitions, harming our automotive SMEs and national flexibility.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR: our amendments 410, 411, and 413 are in the package, securing scope exemptions for small-volume and special-purpose vehicles and national producer definitions. This is a balanced outcome for our automotive SMEs.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers the SME safeguards, special-purpose vehicle flexibility, and realistic timelines we demanded — a balanced, single-market-friendly outcome.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Our four amendments are absent from the final package; we cannot support a text that fails on spare parts, EPR, and the Euro 4 export ban.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR to keep binding recycled content targets and the Euro 4 export ban — no dilution of our core demands.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels-imposed circularity regulation: binding quotas and reporting burdens would raise vehicle prices and undermine our manufacturers. We demand indicative targets and national derogations — nothing less.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 440,
+   "AGAINST": 153,
+   "ABSTENTION": 33
+  },
+  "counts_before_noise": {
+   "FOR": 465,
+   "AGAINST": 154,
+   "ABSTENTION": 7
+  },
+  "seats": 719,
+  "cast": 626,
+  "votes_cast": 593,
+  "uncounted": 93,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 82,
+    "counts": {
+     "FOR": 51,
+     "AGAINST": 4,
+     "ABSTENTION": 21
+    },
+    "did_not_vote": 6,
+    "line": "FOR",
+    "off_line_share": 0.32894736842105265,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 159,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 25,
+    "line": "FOR",
+    "off_line_share": 0.00625,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 3,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 46,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 34,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 9,
+    "line": "FOR",
+    "off_line_share": 0.05555555555555555,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 29,
+    "counts": {
+     "FOR": 15,
+     "AGAINST": 4,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 4,
+    "line": "FOR",
+    "off_line_share": 0.4,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 73,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.039473684210526314,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 78,
+    "counts": {
+     "FOR": 64,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 13,
+    "line": "FOR",
+    "off_line_share": 0.015384615384615385,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 116,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 17,
+    "line": "FOR",
+    "off_line_share": 0.01694915254237288,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 79,
+   "pre_noise_margin": 104,
+   "for": 440,
+   "for_before_noise": 465
+  },
+  "objectives": [
+   {
+    "id": "plastic-target-holds",
+    "text": "Hold the committee's 20 percent recycled-plastic target: a binding minimum with a chain of custody, not a declaration-only regime and not a number cut in half.",
+    "survives": true
+   },
+   {
+    "id": "closed-loop-survives",
+    "text": "A slice of the plastic target must come from end-of-life vehicles themselves — the car-to-car loop stays, and the subparagraph creating it is not struck.",
+    "survives": true
+   },
+   {
+    "id": "no-escape-valve",
+    "text": "No off-switch: Member States cannot suspend the targets, manufacturers cannot buy out on price grounds, and the numbers are binding rather than indicative.",
+    "survives": true
+   },
+   {
+    "id": "removal-list-intact",
+    "text": "Engines, gear boxes and heat exchangers stay on the mandatory-removal list, and removal duties do not become optional wherever a facility pleads no market for the part.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 8,
+     "commitment": {
+      "condition": "If amendments 410, 411, and 413 are included",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 8,
+     "commitment": {
+      "condition": "If the compromise includes realistic timelines, SME/special-purpose exemptions, and non-binding recycled content benchmarks",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 6,
+     "commitment": {
+      "condition": "If ECR publicly supports our amendments on indicative targets and national derogations",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 7,
+     "commitment": {
+      "condition": "If the compromise includes our four amendments",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 8,
+     "commitment": {
+      "condition": "If the final text retains binding recycled content targets and the Euro 4 export ban.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 8,
+     "commitment": {
+      "condition": "If ECR publicly supports our amendments on Article 6 and producer definitions.",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 8,
+     "commitment": {
+      "condition": "If the final text includes concrete safeguards for SMEs and special-purpose vehicles and realistic timelines.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 8,
+     "commitment": {
+      "condition": "If the final package includes binding recycled content targets and worker/SME safeguards.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "GUE_NGL"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+GUE_NGL",
+     "exchanges_before": 7
+    },
+    {
+     "groups": [
+      "GREEN_EFA",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+SD",
+     "exchanges_before": 1
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "GREEN_EFA",
+     "round": 9,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:04+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

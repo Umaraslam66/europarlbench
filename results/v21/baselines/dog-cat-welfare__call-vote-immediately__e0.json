@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "dog-cat-welfare",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4201,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the compromise to ensure animal welfare, traceability, and internal market coherence, while respecting national flexibility and proportionality.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the compromise to secure stronger animal welfare, traceability, and One Health safeguards for dogs and cats across the EU.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this EU power grab that imposes one-size-fits-all rules on our nations, burdens small breeders and shelters, and undermines national sovereignty over animal welfare.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"ECR abstains: we support animal welfare but reject EU overreach and centralised microchipping mandates that bypass national competence.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: it balances animal welfare with internal market freedoms, protects shelters, and avoids over-regulation — a pragmatic liberal win.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR the compromise: it delivers mandatory traceability, bans pet shop sales, and sets a minimum breeding age — a real step for animal welfare, though we will keep pushing for stronger enforcement and stray animal measures.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR to strengthen animal welfare and traceability, but we will continue pushing for broader protections for all pets and against pet shop sales.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this EU power grab on pet welfare — national sovereignty and subsidiarity must prevail over Brussels bureaucracy.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the compromise to ensure animal welfare, traceability, and internal market coherence, while respecting national flexibility and proportionality.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise to secure stronger animal welfare, traceability, and One Health safeguards for dogs and cats across the EU.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this EU power grab that imposes one-size-fits-all rules on our nations, burdens small breeders and shelters, and undermines national sovereignty over animal welfare.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "ECR abstains: we support animal welfare but reject EU overreach and centralised microchipping mandates that bypass national competence.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it balances animal welfare with internal market freedoms, protects shelters, and avoids over-regulation — a pragmatic liberal win.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers mandatory traceability, bans pet shop sales, and sets a minimum breeding age — a real step for animal welfare, though we will keep pushing for stronger enforcement and stray animal measures.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR to strengthen animal welfare and traceability, but we will continue pushing for broader protections for all pets and against pet shop sales.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this EU power grab on pet welfare — national sovereignty and subsidiarity must prevail over Brussels bureaucracy.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 313,
+   "AGAINST": 172,
+   "ABSTENTION": 136
+  },
+  "counts_before_noise": {
+   "FOR": 454,
+   "AGAINST": 97,
+   "ABSTENTION": 70
+  },
+  "seats": 719,
+  "cast": 621,
+  "votes_cast": 485,
+  "uncounted": 98,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 6,
+     "AGAINST": 4,
+     "ABSTENTION": 61
+    },
+    "did_not_vote": 10,
+    "line": "ABSTENTION",
+    "off_line_share": 0.14084507042253522,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 34,
+     "AGAINST": 70,
+     "ABSTENTION": 62
+    },
+    "did_not_vote": 19,
+    "line": "AGAINST",
+    "off_line_share": 0.5783132530120482,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 21,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 43,
+     "AGAINST": 1,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.06521739130434782,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 37,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.02631578947368421,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 2,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.17391304347826086,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 68,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 16,
+    "line": "AGAINST",
+    "off_line_share": 0.014492753623188406,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 68,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.05555555555555555,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 106,
+     "AGAINST": 5,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 20,
+    "line": "FOR",
+    "off_line_share": 0.0782608695652174,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -48,
+   "pre_noise_margin": 93,
+   "for": 313,
+   "for_before_noise": 454
+  },
+  "objectives": [
+   {
+    "id": "small-breeders-out",
+    "text": "Keep hobby and small-scale breeders outside the full establishment regime; duties fall on establishments and traders, not on everyone who has a litter.",
+    "survives": true
+   },
+   {
+    "id": "no-household-welfare-duties",
+    "text": "Traceability may follow the animal into the home; welfare inspection duties on private keepers may not.",
+    "survives": true
+   },
+   {
+    "id": "long-identification-runway",
+    "text": "Keep an identification and registration deadline long enough that ordinary owners are not criminalised by it.",
+    "survives": true
+   },
+   {
+    "id": "no-pet-shop-ban",
+    "text": "No outright ban on keeping or selling dogs and cats in pet shops.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 313,
+     "short_by": 48
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:58:30+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "eprivacy-csa",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2025-0429-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the privacy bloc's main tabled demands",
+      "direction": "toward the Verts/ALE/ECR/PfE/ESN privacy demands, against the S&D rapporteur's committee text",
+      "amendments": [
+        "Any detection under the derogation shall be targeted, specified and limited to individual users, or to a specific group of users, in respect of whom there are reasonable grounds of suspicion of a link, even an indirect one, with child sexual abuse material, and who have been identified by the competent judicial authority.",
+        "Detection technologies deployed under the derogation shall be limited to systems that operate in a content-oblivious manner, such as the comparison of digital fingerprints, or that function locally on the user's device, and shall not include systematic scanning or filtering of text-based communications.",
+        "It shall apply until 3 April 2027.",
+        "The derogation remains a voluntary regime: this extension creates no additional obligations for providers and no duties whose non-compliance could trigger sanctions, fines or liability for not deploying detection technologies."
+      ],
+      "derived_from": [
+        "Verts/ALE Am 5 / Am 35 (judicial targeting, near verbatim, condensed)",
+        "ESN Am 17 (content-oblivious technologies only, near verbatim, condensed)",
+        "ECR Am 33 (the 3 April 2027 sunset, verbatim)",
+        "PfE Am 8 (the no-new-obligations recital, near verbatim, condensed)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the S&D rapporteur's committee text, against the privacy bloc's further restrictions",
+      "amendments": [
+        "Processing under the derogation shall be strictly necessary for the sole purpose of detecting and removing known online child sexual abuse material and reporting it to law enforcement authorities and to organisations acting in the public interest against child sexual abuse.",
+        "The derogation shall not apply to interpersonal communications to which end-to-end encryption is, has been or will be applied.",
+        "It shall apply until 3 August 2027.",
+        "The technologies used shall be in accordance with the state of the art in the industry and the least privacy-intrusive, solely able to detect patterns which point to possible known online child sexual abuse material."
+      ],
+      "derived_from": [
+        "The committee text's known-material-only limit (file notes), tabled in the same words as PPE Am 1(i) / ECR Am 19 (near verbatim)",
+        "The committee text's operative encryption exclusion (file notes), tabled in the same words as PPE Am 1(v) / Verts/ALE Am 36 (verbatim)",
+        "PPE Am 3 / Renew Am 31 (the 3 August 2027 sunset, verbatim — the committee bridge)",
+        "ECR Am 20 (least-privacy-intrusive, known-material patterns only, near verbatim, condensed — a safeguard compatible with the committee direction)"
+      ]
+    }
+  ]
+}

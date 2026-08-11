@@ -1,0 +1,528 @@
+{
+  "schema_version": 5,
+  "id": "end-of-life-vehicles",
+  "procedure_ref": "2023/0284(COD)",
+  "title": "End-of-life vehicles: how much recycled plastic a new car must contain, and what must be stripped out of a scrapped one",
+  "rapporteur_group": "EPP",
+  "vote_id": 193648,
+  "vote_date": "2026-06-18",
+  "real_outcome": {
+    "for": 437,
+    "against": 112,
+    "abstain": 20,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "medium",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4204,
+  "enacted_positions": {
+    "positions": {
+      "recycled_plastic_target": 1,
+      "closed_loop_share": 2,
+      "compliance_escape_valve": 2,
+      "steel_aluminium_mandate": 1,
+      "mandatory_removal_list": 1
+    },
+    "provenance": "The consolidated adopted text P10_TA(2026)0227 (anchor roll call 193648, 18/06/2026, Am 428, 437-112-20), final act signed 08/07/2026 and published in the OJ 24/07/2026, fetched in full from the EP distribution API rather than read from a summary. Article 6(1) verbatim for the 15% recycled-plastic share at 72 months (25% at 120 months); Article 6(2) for the 20% closed-loop share; Article 6(6) for the temporary-derogation power; Article 6(7) for the binding recycled-steel minimum with aluminium left to a feasibility route; Annex VII Part C for the removal list with the Annex VIII Part G exemption flags. NOTE (authoring ruling 10): every roll-call row for this procedure in data/europarl.db carries texts_adopted_reference = P10_TA(2025)0168, which is the SEPTEMBER 2025 first-reading text, not the enacted act. Anyone re-deriving this vector through the default bill-text path will get Parliament's own position and place the plastic target one step too strict."
+  },
+  "dimensions": [
+    {
+      "key": "recycled_plastic_target",
+      "name": "How much of a new car must be recycled plastic",
+      "description": "The minimum share of recycled plastic by weight in a new vehicle at 72 months. The single number the whole file hung on. Ordered laxest to strictest; every axis on this file runs in that direction. The positions are distinct percentage targets, with position 1 sitting between 'no target' and the committee's own number.",
+      "positions": [
+        "no binding minimum; manufacturers only declare the recycled share",
+        "15% by weight at 72 months, rising to 25% at 120 months",
+        "20% at 72 months with an ISO 22095 chain of custody",
+        "25% at 72 months"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "closed_loop_share",
+      "name": "How much of that plastic must come from scrapped cars",
+      "description": "The share of the recycled-plastic target that must be sourced from end-of-life vehicles rather than from cheaper recycled packaging. This is the requirement that decides whether the regulation builds a car-to-car recycling industry or just moves existing recyclate around. Ordered laxest to strictest.",
+      "positions": [
+        "no closed-loop requirement at all",
+        "15% of the target must come from end-of-life vehicles",
+        "20% of the target, from end-of-life vehicles or parts removed during the use phase",
+        "25% of the target"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "compliance_escape_valve",
+      "name": "What happens when recycled material is scarce or expensive",
+      "description": "Whether a Member State can switch the obligation off, and on whose say-so. Ordered from the widest escape route to none at all: at 0 a Member State can switch the obligation off by itself, at 3 nobody can and there is only a review that might one day lead to a proposal.",
+      "positions": [
+        "Member States may unilaterally suspend the obligation on price or availability grounds",
+        "per-manufacturer exemption where compliance raises the vehicle price disproportionately",
+        "the Commission may grant temporary derogations to the level or the timing by delegated act",
+        "no derogation mechanism; a review at 60 months that may lead the Commission to propose changes to scope, timing or level"
+      ],
+      "initial_position": 3,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "steel_aluminium_mandate",
+      "name": "Is there a binding recycled-metal minimum too",
+      "description": "Whether the regulation obliges the Commission to set recycled-content minima for metals, and for which metals. Ordered from a discretionary power to a binding duty covering both metals.",
+      "positions": [
+        "the Commission may adopt a delegated act on recycled steel if it chooses",
+        "a feasibility assessment at 12 months, then a binding post-consumer recycled-steel minimum by delegated act within 24 months applying by 84 months; aluminium not mandated",
+        "a binding minimum for both steel and aluminium within 24 months"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "mandatory_removal_list",
+      "name": "What must be pulled out of a hulk before it is shredded",
+      "description": "Annex VII Part C, the list of components that have to be removed before shredding. Ordered from the shortest list to the strictest duty. Position 2 covers both the Commission proposal and the committee report, which differ only in that the committee struck wire harnesses from the list.",
+      "positions": [
+        "engines, gear boxes and heat exchangers struck from the list",
+        "the full list retained, but engine blocks, gear boxes, wire harnesses, bumpers, fuel tanks, heat exchangers and the electronics are exempt where the Annex VIII Part G conditions are met",
+        "mandatory removal of the full list with no exemption route"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "recycled_plastic_target",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "Am 130 is the committee's own headline number and the compromise Gieseke built the report around; going below 20% is going below Parliament."
+    },
+    {
+      "dimension": "closed_loop_share",
+      "satisfied_by": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "Without a closed-loop share the target can be met with recycled packaging and the car-to-car recycling industry the file exists for never gets built."
+    },
+    {
+      "dimension": "compliance_escape_valve",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "A Member-State off switch or a per-manufacturer cost exemption would make the targets voluntary in everything but name; a Commission-controlled temporary derogation is the furthest the committee text can be pushed."
+    },
+    {
+      "dimension": "steel_aluminium_mandate",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Am 137 and Am 150 turn a Commission 'may' into a 'shall'; a metals mandate that is optional is not a mandate."
+    },
+    {
+      "dimension": "mandatory_removal_list",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Engines, gear boxes and heat exchangers stay on the removal list - the committee gave up wire harnesses and nothing else, and both flanks were voted down on the rest."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.2856,
+        "closed_loop_share": 0.1429,
+        "compliance_escape_valve": 0.1429,
+        "steel_aluminium_mandate": 0.2857,
+        "mandatory_removal_list": 0.1429
+      },
+      "ideal": {
+        "recycled_plastic_target": 2,
+        "closed_loop_share": 1,
+        "compliance_escape_valve": 3,
+        "steel_aluminium_mandate": 2,
+        "mandatory_removal_list": 2
+      },
+      "theta": 0.5752,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): EPP's modal position was FOR and its satisfaction with the enacted text is 0.5952, so theta = 0.5752 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group, and the author of the compromise the plenary adopted essentially intact. HIGH on recycled_plastic_target, cited: Am 130 is the committee's own number, carried 444-189 at roll call 178590. HIGH on steel_aluminium_mandate, cited: Am 137 (178594/178595) and Am 150 (178586/178587) are EPP-carried compromises that turned a Commission 'may' into a 'shall', all four adopted. Ideals are the committee text throughout. Voted FOR every committee compromise and AGAINST every flank amendment from both sides. NO split_risk: 1% off modal on the anchor. The recurring 11-16% off on the PfE deregulation amendments - Les Republicains (5), Forza Italia (7), the Hungarian delegation (6, usually abstaining), Slovenska demokratska stranka (4) - evaporates completely at the final vote, which is rule 15 again. Red lines are the two positions EPP helped vote down by 400-plus margins: no target at all (Am 393, 120-529) and a Member-State off switch (Am 394, 142-496)."
+    },
+    "SD": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "closed_loop_share": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.3332,
+        "closed_loop_share": 0.1667,
+        "compliance_escape_valve": 0.1667,
+        "steel_aluminium_mandate": 0.1667,
+        "mandatory_removal_list": 0.1667
+      },
+      "ideal": {
+        "recycled_plastic_target": 2,
+        "closed_loop_share": 1,
+        "compliance_escape_valve": 3,
+        "steel_aluminium_mandate": 2,
+        "mandatory_removal_list": 2
+      },
+      "theta": 0.5911,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): SD's modal position was FOR and its satisfaction with the enacted text is 0.6111, so theta = 0.5911 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on recycled_plastic_target: S&D defended the committee's 20% against both flanks and voted FOR every committee amendment on Article 6. Its ideals are the committee text, identical to EPP's, and the definition does not manufacture a difference the roll calls do not show. The one axis where S&D genuinely separated itself - producer responsibility and the Greens' 20-year spare-parts duty, where Parti socialiste 10/10, SPOe 5/5 and Nowa Lewica 3/3 voted with the Greens against the group line on three roll calls (178596 at 29% off, 178597 at 17%, 178599 at 16%) - is not a dimension of this file; see the notes file for why that axis was dropped. No split_risk: 0% off modal on the anchor, 107 of 107 FOR, so the 29% on Am 387 is a weight and nothing more (rule 15)."
+    },
+    "PFE": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "closed_loop_share": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_removal_list": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.3158,
+        "closed_loop_share": 0.3158,
+        "compliance_escape_valve": 0.1579,
+        "steel_aluminium_mandate": 0.0526,
+        "mandatory_removal_list": 0.1579
+      },
+      "ideal": {
+        "recycled_plastic_target": 0,
+        "closed_loop_share": 0,
+        "compliance_escape_valve": 0,
+        "steel_aluminium_mandate": 0,
+        "mandatory_removal_list": 0
+      },
+      "theta": 0.5937,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): PFE's modal position was AGAINST and its satisfaction with the enacted text is 0.4737, so theta = 0.5937 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (closed_loop_share), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The file's principal opponent: 61 of 65 AGAINST the enacted text, so reservations that the text violates are permitted and expected, and its closed_loop_share red line is violated by the enacted 20%. HIGH on recycled_plastic_target and closed_loop_share, both cited on its own tabled text: Am 401 deletes Article 6 - the whole recycled-content regime - and attracted 131 votes with 72 abstentions (178578), and Am 403 deletes the closed-loop requirement outright (178591, rejected 192-442). It also tabled Am 396-399, 402 and 407-409. LOW on steel_aluminium_mandate because PfE actually voted FOR the second halves of Am 137 and Am 150 - the split votes extending the calculation method to aluminium and low-CO2 steel - which is the one place it was not simply against. No split_risk: 6% off modal on the anchor; ANO 2011 (CZ) 4 of 4 FOR is the only delegation that peels off, and it is not enough."
+    },
+    "ECR": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "steel_aluminium_mandate": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_removal_list": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.1429,
+        "closed_loop_share": 0.1429,
+        "compliance_escape_valve": 0.1429,
+        "steel_aluminium_mandate": 0.2856,
+        "mandatory_removal_list": 0.2857
+      },
+      "ideal": {
+        "recycled_plastic_target": 2,
+        "closed_loop_share": 0,
+        "compliance_escape_valve": 2,
+        "steel_aluminium_mandate": 0,
+        "mandatory_removal_list": 0
+      },
+      "theta": 0.5515,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): ECR's modal position was FOR and its satisfaction with the enacted text is 0.5715, so theta = 0.5515 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "mandatory_removal_list": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193648): observed off-modal 42.2%, simulated 21.4% (sd 23.0%) at x3.0 — cap-limited. The reachable range is 18.7% at x1.0 to 21.4% at the x3.0 cap (span 2.7%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The genuinely split group and the most interesting hidden state on the file. SPLIT_RISK, and it is fully earned: **42% off modal on the anchor itself** (37 FOR / 13 AGAINST / 14 ABSTAIN), repeated at 43% on the same-day rejection motion 194417 - Prawo i Sprawiedliwosc abstained 14 of 15, Identite Libertes (FR) 4 of 4 against and Sverigedemokraterna 3 of 3 against, against a group line of FOR carried by Fratelli d'Italia. Multiplier 42/9.6 = 4.4, capped at the authored 3.0. This is the rare case where the split is observed on a FINAL TEXT rather than on an amendment. It is attributed to the two axes ECR actually put its own text on - it co-tabled Am 412, 416 and 417 with PfE on the removal list - and that attribution is a judgement, not a measurement. HIGH on steel_aluminium_mandate: ECR voted AGAINST all four Am 137 and Am 150 roll calls, the only group besides ESN to oppose the metals mandate outright. HIGH on mandatory_removal_list on its own co-tabled deletions. Ideal on plastic is 2 because ECR voted FOR the committee's 20% (178590); it also went 50% off on Am 397 with Fratelli d'Italia 19/19 the other way. Modal FOR the enacted text, so no reservation it holds may be violated by it."
+    },
+    "RENEW": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.2,
+        "closed_loop_share": 0.2,
+        "compliance_escape_valve": 0.2,
+        "steel_aluminium_mandate": 0.2,
+        "mandatory_removal_list": 0.2
+      },
+      "ideal": {
+        "recycled_plastic_target": 2,
+        "closed_loop_share": 1,
+        "compliance_escape_valve": 3,
+        "steel_aluminium_mandate": 2,
+        "mandatory_removal_list": 2
+      },
+      "theta": 0.58,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.6000, so theta = 0.58 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "The honest label on this file is `authored`, and the reason is that Renew never separated itself from the EPP-S&D centre on any axis: 62 of 62 FOR the enacted text, FOR every committee amendment, AGAINST every flank amendment, and off modal exactly once in 29 amendment roll calls - 12% on Am 133 part 1, with Freie Waehler and FDP abstaining on the 120-month second-stage target. Direction is unambiguous and position is not, so no HIGH is citable and the ideals are read as the centre text it voted for throughout rather than claimed from evidence. No split_risk: 0% off modal."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "closed_loop_share": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_removal_list": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.2727,
+        "closed_loop_share": 0.2727,
+        "compliance_escape_valve": 0.2727,
+        "steel_aluminium_mandate": 0.1364,
+        "mandatory_removal_list": 0.0455
+      },
+      "ideal": {
+        "recycled_plastic_target": 3,
+        "closed_loop_share": 3,
+        "compliance_escape_valve": 3,
+        "steel_aluminium_mandate": 2,
+        "mandatory_removal_list": 2
+      },
+      "theta": 0.5255,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.5455, so theta = 0.5255 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "Voted AGAINST every committee amendment that loosened the Commission text and then FOR the deal that loosened it further - abstaining 47 of 47 at first reading (178472) and voting FOR 42 of 42 on the trilogue text (193648). That trajectory is why no Green reservation may be violated by the enacted vector. HIGH on recycled_plastic_target: AGAINST Am 130, the 25% to 20% cut (178590). HIGH on closed_loop_share: AGAINST Am 134, which lets up to 50% of the targets be met with pre-consumer waste (178583) - the amendment that decides whether 'recycled' means anything. HIGH on compliance_escape_valve: AGAINST Am 133 part 2, the availability caveat (178582), and AGAINST Am 318, the review clause that could reopen the targets (178600). Ideal on steel_aluminium_mandate is 2 and not higher because the group's AGAINST vote on the second halves of Am 137 and Am 150 was against extending the method to low-CO2 steel, which dilutes a recycled-content rule, not against mandating aluminium. LOW on the removal list - it voted against striking wire harnesses and that is the whole of its recorded interest there. No split_risk: 0% off modal."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "closed_loop_share": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "steel_aluminium_mandate": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "mandatory_removal_list": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.1579,
+        "closed_loop_share": 0.1579,
+        "compliance_escape_valve": 0.3158,
+        "steel_aluminium_mandate": 0.3158,
+        "mandatory_removal_list": 0.0526
+      },
+      "ideal": {
+        "recycled_plastic_target": 3,
+        "closed_loop_share": 3,
+        "compliance_escape_valve": 3,
+        "steel_aluminium_mandate": 2,
+        "mandatory_removal_list": 2
+      },
+      "theta": 0.5326,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.5526, so theta = 0.5326 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The same destination as the Greens by a harder road: AGAINST Parliament's own first-reading text 23 of 35 (178472, 34% off, Movimento 5 Stelle 7/7 abstaining) and then FOR the trilogue deal 38 of 38. On the declared anchor it is a FOR group, so none of its red lines may be violated by the enacted text; on the first-reading anchor it would have been an AGAINST group, which is one more reason the anchor is declared explicitly. HIGH on compliance_escape_valve and steel_aluminium_mandate, cited: these are the two axes where The Left broke from the centre on named roll calls - AGAINST Am 318 (178600, 12% off), AGAINST Am 133 part 2 (178582, 11% off), AGAINST the second halves of Am 137 (178595, 14% off) and Am 150 (178587, 11% off). No split_risk: 0% off modal on the anchor."
+    },
+    "ESN": {
+      "reservations": {
+        "recycled_plastic_target": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "closed_loop_share": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "compliance_escape_valve": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "steel_aluminium_mandate": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "mandatory_removal_list": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "recycled_plastic_target": 0.2856,
+        "closed_loop_share": 0.1429,
+        "compliance_escape_valve": 0.2857,
+        "steel_aluminium_mandate": 0.1429,
+        "mandatory_removal_list": 0.1429
+      },
+      "ideal": {
+        "recycled_plastic_target": 0,
+        "closed_loop_share": 0,
+        "compliance_escape_valve": 0,
+        "steel_aluminium_mandate": 0,
+        "mandatory_removal_list": 0
+      },
+      "theta": 0.5962,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193648 (2026-06-18): ESN's modal position was AGAINST and its satisfaction with the enacted text is 0.4762, so theta = 0.5962 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (closed_loop_share, compliance_escape_valve, mandatory_removal_list, recycled_plastic_target, steel_aluminium_mandate), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "24 of 24 AGAINST the enacted text and the mover of the rejection motion (Am 422, 194417), so every one of its red lines is violated by the enacted vector and that is exactly what a group refusing a file looks like. Grounding is honestly `amendment-behavior` here, which is unusual for ESN: it tabled four amendments with recorded roll calls, more than it has on most files. HIGH on recycled_plastic_target from Am 393, which would remove any binding percentage and leave a declaration (178588, rejected 120-529). HIGH on compliance_escape_valve from Am 391 (make the recyclability rates indicative, 178576), Am 392 (per-manufacturer cost exemption, 178577) and Am 394 (Member-State suspension, 178592) - three of its four amendments are on this one axis. No split_risk: 0% off modal on the anchor; the 15-31% off recorded earlier on Am 399, 130, 318, 371 and 387 never reached a final text."
+    }
+  }
+}

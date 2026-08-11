@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==2.5.1
+requests==2.34.2
+pdfplumber==0.11.10
+pypdf==5.9.0
+tqdm==4.70.0
+beautifulsoup4==4.15.0
+lxml==6.1.1
+python-dotenv==1.2.2

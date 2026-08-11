@@ -1,0 +1,1036 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "critical-medicines-act",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4204,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of securing critical medicines for European patients, but we must ensure this Regulation strengthens our industrial base without imposing rigid, one-size-fits-all procurement mandates that could harm smaller Member States or undermine affordability. We are ready to work constructively with all groups to deliver a balanced, investment-friendly framework.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Flexibility for Member States in procurement criteria and strong support for EU manufacturing investment."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group is committed to ensuring that this Critical Medicines Act delivers real security of supply for patients, not just for industry. We will push for strong public-interest safeguards: affordable access, transparent procurement that rewards resilience and social standards, and a robust role for public authorities in coordinating strategic investments. We are ready to work with all groups, but we will not accept a text that leaves affordability and equity as afterthoughts.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that procurement rules prioritise affordability and access alongside resilience, and that strategic projects include binding social and transparency conditions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Critical Medicines Act must not become another Brussels centralisation project. We support securing supply chains, but this must respect national sovereignty, avoid heavy-handed procurement mandates, and ensure that EU environmental rules don't strangle our own production. Our amendments on these points are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that the Act does not impose binding procurement quotas and that environmental legislation is monitored to prevent barriers to medicine manufacturing."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports securing critical medicines for European patients, but this Regulation must not become a Brussels centralisation project. We insist that environmental legislation like the Urban Wastewater Treatment Directive be assessed for its impact on medicine supply, and that procurement rules respect national sovereignty and avoid rigid mandates. Our amendments on these points are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on environmental coordination and impact assessment, and ensure procurement flexibility for Member States."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a Critical Medicines Act that strengthens supply security and boosts EU manufacturing, but we will not accept rigid procurement mandates that undermine affordability or burden smaller Member States. We are ready to work with all groups on a balanced, investment-friendly framework that respects national flexibility and delivers for patients.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure procurement rules remain flexible and affordability is protected, while supporting EU manufacturing investment."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA support the core goal of securing critical medicines for all Europeans, but we will not accept a text that ignores the root causes of shortages: over-reliance on a few global suppliers and the lack of EU manufacturing resilience. We call for strong public-interest safeguards—transparent procurement that rewards resilience and social and environmental standards, not just lowest price—and for strategic investments that prioritise patient access and affordability over corporate profit. We are ready to work with all groups, but our red line is that this Act must genuinely reduce dependencies and protect public health, not just create new bureaucratic boxes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure procurement rules reward resilience, social and environmental criteria, and include strong public-interest safeguards for affordability and access."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a Critical Medicines Act that hands public money to corporations without binding social and environmental conditions. We demand that any strategic project receiving EU funding must respect collective agreements, pay decent wages, avoid tax havens and excessive dividends, and reimburse public support if they break these rules. Without these safeguards, we cannot support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social and environmental conditions on all EU-funded strategic projects, including repayment obligations for non-compliance."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN supports securing critical medicines for European patients, but this Act must not become another Brussels centralisation project. We will not accept rigid procurement mandates that override national sovereignty or force Member States into one-size-fits-all schemes. Our amendment to delete the most intrusive provisions is the minimum for our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete the mandatory procurement and collaborative procurement provisions that centralise control in Brussels."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are open to supporting a Critical Medicines Act that genuinely strengthens EU manufacturing and supply security, but we need to see concrete safeguards for national flexibility in procurement and a clear commitment that EU environmental rules won't undermine production capacity. Our support depends on amendments that protect affordability and avoid rigid mandates.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure procurement rules respect national sovereignty and affordability, and assess environmental legislation's impact on medicine supply."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust Critical Medicines Act, but we need assurances that procurement rules preserve national flexibility and that environmental obligations don't choke off EU production. Add a clear carve-out for affordability and a review clause on environmental impact, and we'll be in a position to back the final text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a national flexibility clause in procurement and a review of environmental rules' impact on supply security."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group supports the core goal of this Act: ensuring every European has access to critical medicines, regardless of where they live or their ability to pay. But we will not accept a text that leaves affordability and public health to the mercy of market forces alone — we need binding safeguards on pricing, transparency, and public-interest conditions for any EU-funded strategic projects. Our support depends on strengthening these social and public-health guarantees.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding public-interest conditions on strategic projects and procurement that protect affordability and patient access."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not back a Critical Medicines Act that piles new EU-level mandates on national health systems. We support securing supply, but procurement must stay a national competence, and we will not accept environmental rules strangling European production. Our amendments on these points are the price of our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national flexibility on procurement and assess environmental legislation's impact on medicine manufacturing."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of securing critical medicines, but this Act must not become a Brussels centralisation project. We will not accept rigid procurement mandates that override national sovereignty or force Member States into one-size-fits-all schemes. Our amendments on environmental coherence and national flexibility are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure national flexibility in procurement and coordination with environmental legislation to avoid unintended supply disruptions."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong Critical Medicines Act, but we need to ensure it remains pro-innovation and avoids over-burdening industry. We are open to discussing targeted safeguards on procurement resilience, but we will not accept provisions that undermine market-based incentives or add excessive red tape.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the Act focused on supply security and investment, with proportionate procurement rules and no new social or environmental conditionality on strategic projects."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are clear: this Act must deliver security of supply without sacrificing public health, affordability, or our climate and social commitments. We will support strong procurement rules that reward resilience and sustainability, but we will not accept a text that lets lowest-price bidding or corporate interests undermine patient access. Our vote depends on binding safeguards for transparency, social and environmental conditions on public funding, and a genuine reduction of strategic dependencies.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding public-interest conditions on strategic projects and procurement that prioritise resilience, affordability, and social/environmental standards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your bottom line: no public money without binding social and public-interest conditions. Let's coordinate our amendments so that any strategic project funding is tied to collective agreements, decent wages, no tax havens, and repayment if those rules are broken. If we stand together, we can force the rapporteur to take this seriously.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social and public-interest conditions on all EU-funded strategic projects, including repayment obligations for non-compliance."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a Critical Medicines Act that centralises procurement and imposes EU-wide mandates on national health systems. We demand full respect for subsidiarity: Member States must keep control over their own procurement and stockpiling decisions, and any EU coordination must be voluntary. Our amendment to delete the most intrusive provisions remains the minimum for our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete mandatory EU-level procurement requirements and keep all coordination voluntary for Member States."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong Critical Medicines Act, but we need two concrete guarantees in the final text: a clear carve-out so procurement rules never force Member States to sacrifice affordability, and a review clause assessing the impact of EU environmental obligations on production capacity. Deliver those amendments and we will be a reliable partner for the final vote.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Add an affordability carve-out and an environmental impact review clause to the procurement and strategic project provisions.",
+   "commitment": {
+    "condition": "If those two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong Critical Medicines Act, but only if strategic project funding is tied to binding social conditions — collective bargaining, decent wages, no tax havens — and to enforceable public-interest obligations on pricing and transparency. Without those safeguards, we cannot deliver our group's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and public-interest conditions on all EU-funded strategic projects, including repayment clauses for non-compliance."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support this Act if our two amendments are taken on board: one recognising that EU environmental rules have driven production abroad, and one ensuring the Commission monitors and prevents those rules from blocking critical medicine manufacturing. Without that, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments 259 and 260 on environmental coherence and monitoring.",
+   "commitment": {
+    "condition": "If amendments 259 and 260 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a Critical Medicines Act that turns into a Brussels centralisation project. We need binding safeguards that national procurement and stockpiling decisions remain in Member State hands, and we insist on a clear coordination mechanism with environmental legislation so that EU rules do not strangle European medicine production. Our amendments on these points are the minimum for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national flexibility on procurement and add a binding coordination clause with environmental and chemical legislation."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is ready to work constructively on the Critical Medicines Act, but we will not accept a text that burdens industry with excessive red tape or undermines market-based incentives. We need targeted, proportionate measures that secure supply chains while keeping Europe open for innovation and investment. Our support depends on a balanced final package that respects national competences and avoids over-centralisation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the final text avoids excessive regulatory burden and preserves market-based incentives for innovation."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will only back this Act if it locks in binding social and environmental criteria for public funding and procurement, and if it genuinely reduces our dependencies on third-country suppliers. We cannot accept a text that rewards lowest-price bidding or leaves transparency to voluntary goodwill.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding safeguards for social, environmental and transparency conditions in all public support and procurement under this Act."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a Critical Medicines Act that hands public money to corporations without binding social conditions. We demand that any strategic project funding be tied to collective agreements, decent wages, no tax havens, and repayment if those rules are broken. Without these safeguards, our vote remains against.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social and public-interest conditions on all strategic project funding, including collective agreements, decent wages, no tax havens, and repayment obligations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this Act as drafted. It is a Brussels power grab that tramples subsidiarity and forces national health systems into a one-size-fits-all procurement straitjacket. We will only reconsider if the text is stripped of all mandatory EU-level coordination and leaves procurement, stockpiling, and pricing entirely to Member States.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU procurement and stockpiling mandates; make all coordination voluntary."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to our two conditions: a clear affordability carve-out in procurement and a review clause on environmental impact. If you can fold those into the compromise, we will deliver our group's votes. Otherwise, we cannot guarantee support.",
+   "stance_claim": "FOR",
+   "demand": "Include the affordability carve-out and environmental review clause in the final compromise.",
+   "commitment": {
+    "condition": "If the affordability carve-out and environmental review clause are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can move from undecided to support if you commit to binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment clauses for breaches. That is our price for delivering our group's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social conditionality on strategic project funding, including collective bargaining, decent wages, no tax havens, and repayment for breaches."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: we need amendments 259 and 260 in the final text to secure our support. Without them, we cannot deliver our votes. We are ready to work with you on the details, but these are our red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 259 and 260 in the final text.",
+   "commitment": {
+    "condition": "If amendments 259 and 260 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if you fold in our three amendments — especially the coordination with environmental law and the yearly impact assessment on the Urban Wastewater Treatment Directive. That is our red line; without it, we stay undecided and our votes are not yours.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments 253, 254, and 255 in the final text.",
+   "commitment": {
+    "condition": "If amendments 253, 254, and 255 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can move if you keep the procurement resilience measures targeted and flexible, and ensure strategic projects don't get bogged down in new EU-level red tape. We also need a clear commitment that national health systems retain control over pricing and stockpiling decisions. Give us that in the compromise, and we'll be a reliable partner.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep procurement measures proportionate and protect national pricing/stockpiling autonomy."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are clear: this Act must not become a subsidy machine for the same fragile, opaque supply chains that caused the shortages. We will support it only if binding social and environmental criteria are attached to every euro of public funding and procurement, and if transparency on suppliers and stocks is mandatory, not voluntary.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and environmental criteria for all public funding and procurement, plus mandatory transparency on supply chains and stocks."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to lock in our shared bottom line now: any strategic project funding must be conditional on collective agreements, decent wages, no tax havens, and repayment for non-compliance. Let's table a joint amendment to that effect before the rapporteur starts trading away our red lines.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social conditions on all public funding for strategic projects, with repayment obligations.",
+   "commitment": {
+    "condition": "If our joint amendment on binding social conditions is adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be moved by this centralising machinery. Our position is clear: this Act must be reduced to a voluntary framework, with no mandatory EU procurement rules, no Commission-led coordination, and full national control over stockpiling and pricing. Strip it to that, and we can talk; otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete all mandatory EU-level coordination and procurement requirements; leave procurement, stockpiling, and pricing entirely to Member States."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain firm on our two conditions: a clear affordability carve-out in procurement and a review clause on environmental impact. Fold those into the compromise and we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include the affordability carve-out and environmental review clause in the final compromise.",
+   "commitment": {
+    "condition": "If the affordability carve-out and environmental review clause are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can move to support if you commit to binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment clauses for breaches. That is our price for delivering our group's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social conditionality on strategic project funding, including collective agreements, decent wages, no tax havens, and repayment for non-compliance."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our red lines remain amendments 259 and 260. If you can guarantee they are in the final text, we will deliver our votes FOR. Otherwise, we stay undecided and will not be counted on.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 259 and 260 in the final text.",
+   "commitment": {
+    "condition": "If amendments 259 and 260 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our three amendments on environmental coordination and the yearly impact assessment are non-negotiable for us. Fold them into the package and we can commit our votes FOR; otherwise we stay undecided and our group's support is not assured.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 253, 254, and 255 in the final text.",
+   "commitment": {
+    "condition": "If amendments 253, 254, and 255 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can be a reliable partner if the compromise keeps procurement resilience measures targeted and flexible, avoids new EU-level red tape for strategic projects, and explicitly preserves national control over pricing and stockpiling. Add that to the package and we'll support it.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep procurement measures targeted, avoid new EU red tape, and guarantee national control over pricing and stockpiling."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not be bought off by vague promises. Our red line is simple: every euro of public money for strategic projects and every procurement preference must come with binding, enforceable social and environmental conditions — collective bargaining, living wages, no tax havens, and full supply-chain transparency. Without that, we cannot support this Act.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and environmental criteria attached to all public funding and procurement preferences, with enforcement and clawback mechanisms."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to table our joint amendment on binding social conditions now — collective agreements, decent wages, no tax havens, repayment for non-compliance. If we move together, the rapporteur cannot ignore us. Let's lock it in before the package is set.",
+   "stance_claim": "AGAINST",
+   "demand": "Joint amendment on binding social conditions adopted.",
+   "commitment": {
+    "condition": "If our joint amendment on binding social conditions is adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support this Act as long as it imposes mandatory EU procurement rules and Commission-led coordination on sovereign Member States. Our demand is unchanged: reduce it to a voluntary framework, with full national control over stockpiling, pricing, and procurement — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Strip all mandatory EU-level coordination and leave procurement, stockpiling, and pricing entirely to Member States."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We are not in a position to commit yet. Our support depends on binding social and environmental conditions attached to all public funding and procurement preferences, plus mandatory supply-chain transparency. Bring us a concrete amendment to that effect and we can talk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and environmental criteria and mandatory transparency in the Critical Medicines Act."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain firm on our two conditions: a clear affordability carve-out in procurement and a review clause on environmental impact. Fold those into the compromise and we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include the affordability carve-out and environmental review clause in the final compromise.",
+   "commitment": {
+    "condition": "If the affordability carve-out and environmental review clause are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We are ready to move from undecided to support, but only if the final text includes binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment clauses for breaches. That is our firm price; without it, we cannot deliver our group's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social conditionality on strategic project funding: collective bargaining, decent wages, no tax havens, repayment for non-compliance."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our red lines remain amendments 259 and 260. If you can guarantee they are in the final text, we will deliver our votes FOR. Otherwise, we stay undecided and will not be counted on.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 259 and 260 in the final text.",
+   "commitment": {
+    "condition": "If amendments 259 and 260 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our position remains firm: without our three amendments on environmental coordination and the yearly impact assessment, we cannot commit our votes. Fold them in and we are with you; otherwise, our support is not assured.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 253, 254, and 255 in the package."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a balanced compromise, but our red lines remain: procurement resilience measures must be targeted and flexible, strategic projects must not face new EU-level red tape, and national control over pricing and stockpiling must be explicit. Deliver that and we'll be a reliable partner.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep procurement measures targeted, avoid new EU red tape for strategic projects, and explicitly preserve national control over pricing and stockpiling."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your concern for public health and social justice. If you join us in demanding binding social and environmental conditions on all strategic projects and procurement preferences, plus mandatory transparency, we can form a strong bloc to push the rapporteur. Are you with us?",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and environmental conditions and mandatory supply-chain transparency in the text."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We must table our joint amendment on binding social conditions now — collective agreements, decent wages, no tax havens, repayment for non-compliance. If we move together, the rapporteur cannot ignore us; let's lock it in before the package is set.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social conditions attached to all strategic project funding and procurement preferences.",
+   "commitment": {
+    "condition": "If our joint amendment on binding social conditions is adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: this Act is a centralising power grab that undermines national sovereignty over health. We will only support a voluntary framework with no mandatory EU procurement rules and no Commission-led coordination. Our vote stays against unless that is delivered.",
+   "stance_claim": "AGAINST",
+   "demand": "Reduce the Act to a voluntary framework with full national control over procurement, stockpiling, and pricing."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 7,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support this Act, but only if binding social conditionality is attached to strategic project funding — collective bargaining, decent wages, no tax havens, and repayment clauses for breaches. Without those safeguards, we cannot deliver our group's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social conditionality on strategic project funding: collective bargaining, decent wages, no tax havens, repayment for non-compliance."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain firm on our two conditions: a clear affordability carve-out in procurement and a review clause on environmental impact. Fold those into the compromise and we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include the affordability carve-out and environmental review clause in the final compromise.",
+   "commitment": {
+    "condition": "If the affordability carve-out and environmental review clause are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support this Act, but our condition is non-negotiable: binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment clauses for breaches. Put that in the text and you have our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social conditionality on strategic project funding with repayment clauses for breaches."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our red lines remain amendments 259 and 260. If you can guarantee they are in the final text, we will deliver our votes FOR. Otherwise, we stay undecided and will not be counted on.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 259 and 260 in the final text.",
+   "commitment": {
+    "condition": "If amendments 259 and 260 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our three amendments on environmental coordination and the yearly impact assessment remain the price of our support. Fold them into the package and we commit our votes FOR; otherwise, we stay undecided and you cannot count on us.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 253, 254, and 255 in the final text.",
+   "commitment": {
+    "condition": "If amendments 253, 254, and 255 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can be a reliable partner if the compromise keeps procurement resilience targeted and flexible, avoids new EU-level red tape for strategic projects, and explicitly preserves national control over pricing and stockpiling. Deliver that and we'll support the package.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep procurement targeted, no new EU red tape, national control over pricing and stockpiling."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not be bought off by vague promises. Our red line is simple: every euro of public money for strategic projects and every procurement preference must come with binding, enforceable social and environmental conditions — collective bargaining, living wages, no tax havens, and full supply-chain transparency. Without that, we cannot support this Act.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding social and environmental conditions on all strategic projects and procurement preferences, plus mandatory supply-chain transparency."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to move now on our joint amendment for binding social conditions — collective agreements, decent wages, no tax havens, repayment for non-compliance. If we table it together this round, we can force the rapporteur to include it in the package. Our vote is conditional on that.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding social conditions in strategic project funding must be adopted.",
+   "commitment": {
+    "condition": "If our joint amendment on binding social conditions is adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be lectured by the Greens on social conditions while they push for more EU control over our health systems. Our position remains: a voluntary framework, no mandatory EU procurement, no Commission coordination. We will vote against this centralising Act as it stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Reduce the Act to a voluntary framework with full national control over procurement, stockpiling, and pricing."
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Critical Medicines Act: it strengthens EU manufacturing and supply security, and our two conditions — the affordability carve-out and the environmental review clause — are secured in the final compromise.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: ABSTAIN. \"We cannot support this Act without binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment for breaches. As those safeguards are absent, we abstain to keep the door open for a stronger text.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: ABSTAIN. \"Our red lines on environmental overregulation were ignored; we cannot back this centralising Act, but we will not block supply security for patients.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR the Critical Medicines Act as amended to include our amendments 253, 254, and 255, securing coordination with environmental law and a yearly impact assessment on the Urban Wastewater Treatment Directive.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Support the Critical Medicines Act as a balanced, pro-innovation framework that strengthens supply security while preserving national control over pricing and stockpiling.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote AGAINST the Critical Medicines Act: without binding social and environmental conditions on public funding and procurement, and mandatory supply-chain transparency, this Act fails patients and the planet.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"No public money without binding social conditions — this Act fails our red line, vote against.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralising Act: no mandatory EU procurement, no Commission coordination — sovereignty over health stays with Member States.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act: it strengthens EU manufacturing and supply security, and our two conditions — the affordability carve-out and the environmental review clause — are secured in the final compromise.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support this Act without binding social conditionality on strategic project funding — collective bargaining, decent wages, no tax havens, and repayment for breaches. As those safeguards are absent, we abstain to keep the door open for a stronger text.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "ABSTAIN",
+   "whip": "Our red lines on environmental overregulation were ignored; we cannot back this centralising Act, but we will not block supply security for patients.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Critical Medicines Act as amended to include our amendments 253, 254, and 255, securing coordination with environmental law and a yearly impact assessment on the Urban Wastewater Treatment Directive.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Support the Critical Medicines Act as a balanced, pro-innovation framework that strengthens supply security while preserving national control over pricing and stockpiling.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST the Critical Medicines Act: without binding social and environmental conditions on public funding and procurement, and mandatory supply-chain transparency, this Act fails patients and the planet.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "No public money without binding social conditions — this Act fails our red line, vote against.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising Act: no mandatory EU procurement, no Commission coordination — sovereignty over health stays with Member States.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 302,
+   "AGAINST": 118,
+   "ABSTENTION": 212
+  },
+  "counts_before_noise": {
+   "FOR": 305,
+   "AGAINST": 117,
+   "ABSTENTION": 210
+  },
+  "seats": 719,
+  "cast": 632,
+  "votes_cast": 420,
+  "uncounted": 87,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTENTION",
+   "PFE": "ABSTENTION",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 68,
+     "AGAINST": 3,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.04225352112676056,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 136,
+     "AGAINST": 12,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 30,
+    "line": "FOR",
+    "off_line_share": 0.13924050632911392,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 21,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 3,
+    "line": "AGAINST",
+    "off_line_share": 0.125,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 44,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.06382978723404255,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 30,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.25,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 6,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 5,
+    "line": "ABSTENTION",
+    "off_line_share": 0.6,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 12,
+     "AGAINST": 2,
+     "ABSTENTION": 64
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.1794871794871795,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 63,
+     "AGAINST": 0,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.03076923076923077,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 0,
+     "ABSTENTION": 122
+    },
+    "did_not_vote": 12,
+    "line": "ABSTENTION",
+    "off_line_share": 0.016129032258064516,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -59,
+   "pre_noise_margin": -56,
+   "for": 302,
+   "for_before_noise": 305
+  },
+  "objectives": [
+   {
+    "id": "affordability-stays-a-consideration",
+    "text": "Affordability stays something the file gives due consideration to — it is not written into the objectives or the definitions as a Union objective in its own right, which would open the door to EU price regulation.",
+    "survives": true
+   },
+   {
+    "id": "money-without-a-conditions-wall",
+    "text": "Union money for strategic projects comes without a wall of conditions that makes the instrument unusable — no dividend bans, tax-haven tests, layoff prohibitions or clawback duties bolted onto every grant.",
+    "survives": true
+   },
+   {
+    "id": "fund-inside-the-mff",
+    "text": "The strategic-projects money stays a disciplined budget line — a critical medicines security fund within the 2028-2034 MFF ceilings — not a EUR-300-billion floor or an instrument embedded in defence spending plans.",
+    "survives": true
+   },
+   {
+    "id": "no-deregulation-riders",
+    "text": "The Act stays a medicines-supply law: no riders suspending environmental rules and no recitals blaming the Green Deal get written into it.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 7,
+     "commitment": {
+      "condition": "If amendments 253, 254, and 255 are included",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 7,
+     "commitment": {
+      "condition": "If the affordability carve-out and environmental review clause are included in the final compromise",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 7,
+     "commitment": {
+      "condition": "If our joint amendment on binding social conditions is adopted",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 7,
+     "commitment": {
+      "condition": "If amendments 259 and 260 are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 8,
+     "for": 302,
+     "short_by": 59
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTAIN",
+   "PFE": "ABSTAIN",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:00:26+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

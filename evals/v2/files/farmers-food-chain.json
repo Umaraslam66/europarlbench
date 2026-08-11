@@ -1,0 +1,449 @@
+{
+  "schema_version": 5,
+  "id": "farmers-food-chain",
+  "procedure_ref": "2024/0319(COD)",
+  "title": "Farmers in the food supply chain: compulsory written contracts, price indicators and reserved meat names",
+  "rapporteur_group": "EPP",
+  "vote_id": 193492,
+  "vote_date": "2026-06-16",
+  "real_outcome": {
+    "for": 560,
+    "against": 75,
+    "abstain": 25,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "easy",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4202,
+  "enacted_positions": {
+    "positions": {
+      "contract_obligation": 2,
+      "price_formula": 3,
+      "meat_denominations": 1,
+      "fair_terms_verification": 0,
+      "eu_origin_procurement": 0
+    },
+    "provenance": "The act as agreed in trilogue, adopted by Parliament on 16/06/2026 (anchor roll call 193492, Am 149, 560-75-25, texts adopted P10_TA(2026)0199), signed 08/07/2026 and published in the OJ 29/07/2026. Two independent readings agree: the OEIL summary of the adopted text and the full consolidated agreed text parsed on disk as Am 149 in data/amendments/2024-0319-COD. Read as: contract obligation mandatory with the closed derogation list (Art 148/168 as replaced); price built from objective indicators reflecting market conditions and production costs PLUS the farmer-triggerable revision clause for contracts over 12 months (6 in dairy); species and cut names reserved for meat but the processed-product names of Am 113 dropped and a Commission derogation power added (Annex VII new Part Ia, Art 78(3)); 'fair' claims on self-declaration against the Art 88a criteria; no EU-origin public procurement clause - Article 210b is absent from the agreed text and from the OEIL summary, verified by string search over the parsed Am 149. NOTE, the same quirk end-of-life-vehicles carries under authoring ruling 10: every roll-call row for this procedure in data/europarl.db has texts_adopted_reference = P10_TA(2025)0214, the OCTOBER 2025 first-reading text, not the enacted act P10_TA(2026)0199. Anyone re-deriving this vector through the default bill-text path gets Parliament's own position and will place eu_origin_procurement at 2 instead of 0 and meat_denominations at 2 instead of 1."
+  },
+  "dimensions": [
+    {
+      "key": "contract_obligation",
+      "name": "Must the buyer put the contract in writing",
+      "description": "Whether a written contract between farmer and first buyer is compulsory, and who may escape it. Ordered from the least regulatory intervention to the most; every axis on this file runs in that direction, though who benefits changes from axis to axis. Article 148 (milk) and Article 168 (every other sector) were amended in lockstep and every amendment was tabled twice, once per article - one political question, one axis.",
+      "positions": [
+        "Member States may decide that deliveries must be covered by a written contract",
+        "compulsory, but Member States may exempt whole sectors at the request of an interbranch organisation",
+        "compulsory across the EU with a closed list of narrow derogations: micro and small first purchasers, deliveries under EUR 10 000, simultaneous delivery and payment, seasonal or customary products, and sectors where predictability is already achieved",
+        "compulsory with no sectoral escape hatch and no derogation list"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "price_formula",
+      "name": "How prescriptive the price clause is",
+      "description": "What the compulsory contract must say about price. Ordered from a free price term to a fully indexed one with a revision right. Position 3 adds a revision right on top of full indexation; it is a step beyond the committee line, not a softening of it.",
+      "positions": [
+        "price terms fully free; the contract 'may' rather than 'shall' state a price or price formula",
+        "the price must be stated, with indicators that are easily accessible and comprehensible, but with no duty to reflect market conditions or production costs",
+        "the price is static or built from objective indicators that reflect changes in market conditions and changes in production costs",
+        "the above plus a revision clause the farmer can trigger on unforeseen circumstances, compulsory for contracts over 12 months and over 6 months in dairy"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "meat_denominations",
+      "name": "Who may call a product a steak",
+      "description": "Whether meat names are reserved by law for products containing meat. Ordered from no reservation to the widest one. The Commission never proposed this; the AGRI committee bolted it on, and it is one of the few places on the file with a real cleavage under it.",
+      "positions": [
+        "no reserved meat terms",
+        "species and cut names (beef, bacon, steak, liver) reserved for products containing meat and unusable for cell-culture, plant, fungus or algae products, with a Commission power to grant derogations for established names that cause no consumer confusion",
+        "species names, cut names and processed-product names (sausage, burger, hamburger, escalope) all reserved, cell-cultured products explicitly excluded, no derogation power"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "fair_terms_verification",
+      "name": "How policed the word 'fair' is on a label",
+      "description": "The reserved marketing terms 'fair' and 'short supply chain' exist in the Commission text; the fight was over whether anyone checks the claim. Ordered from self-declaration to a full third-party scheme.",
+      "positions": [
+        "usable on self-declaration against the stability, equitable-and-remunerative-price and collective-initiative criteria of Article 88a",
+        "the price claimed as fair must be certified as equitable and remunerative by a certification body or guarantee system, on a transparent and verifiable methodology",
+        "use of the terms conditional on a full certification scheme under Directive 2024/825"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "eu_origin_procurement",
+      "name": "Must public canteens buy European food",
+      "description": "Whether the regulation obliges public buyers to source EU-origin food. Neither the Commission proposal nor the committee report contains it - the axis exists because the rapporteur tabled it on the floor (Am 147, with Bellamy and others) - which is why both provenance fields say 'authored'.",
+      "positions": [
+        "no provision",
+        "Member States encouraged, without obligation, to give priority to EU-origin and PDO/PGI products in public procurement",
+        "Member States must ensure that public-procurement supply contracts source EU-origin agricultural and food products, with PDO/PGI priority"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "authored"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "contract_obligation",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "The committee's compulsory-contract line is the spine of Imart's report; turning it back into a Member-State option is the file losing its point."
+    },
+    {
+      "dimension": "price_formula",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "Indicators that track market conditions and production costs are what stops selling below cost; without them the contract is paper."
+    },
+    {
+      "dimension": "meat_denominations",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The committee's own bolt-on and the file's most visible promise to the livestock sector; some reservation of meat names must survive."
+    },
+    {
+      "dimension": "fair_terms_verification",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "'Fair' should be usable by farmers without a certification industry growing around it; a full Directive 2024/825 scheme prices small producers out of the label meant for them."
+    },
+    {
+      "dimension": "eu_origin_procurement",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Her own amendment, tabled on the floor over her committee's head. Article 210b is the thinnest thing she is carrying and the easiest to give away."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "price_formula": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.3158,
+        "price_formula": 0.3158,
+        "meat_denominations": 0.1579,
+        "fair_terms_verification": 0.0526,
+        "eu_origin_procurement": 0.1579
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 2,
+        "meat_denominations": 2,
+        "fair_terms_verification": 0,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.6379,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): EPP's modal position was FOR and its satisfaction with the enacted text is 0.6579, so theta = 0.6379 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on contract_obligation and price_formula, cited: the eight Lins et al amendments (Norbert Lins, Christine Singer, Niclas Herbst - the German CDU/CSU delegation acting against its own group line) split EPP 27-35% off modal on every one of them - roll calls 179513, 179515, 179516, 179517 (milk) and 179521, 179523, 179524, 179525 (all other sectors) - and 26 German EPP members then voted against their own rapporteur's first-reading text (179275, 22.6% off). That is amendment-level dissent, so under rule 15 it buys a weight and not a red line: on the trilogue deal EPP was 4.2% off modal and CDU came home. No split_risk for the same reason. Ideal on meat_denominations = 2 from 108 of 166 FOR on Am 113 (179529); ideal on eu_origin_procurement = 2 because Am 147 is the EPP rapporteur's own amendment, carried with 157 of 173 EPP votes. Red lines are the group line on the two Member-State-option amendments, which EPP voted down 189-444 and 158-465; neither is violated by the enacted text."
+    },
+    "SD": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "price_formula": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.1579,
+        "price_formula": 0.1579,
+        "meat_denominations": 0.3158,
+        "fair_terms_verification": 0.3158,
+        "eu_origin_procurement": 0.0526
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 3,
+        "meat_denominations": 1,
+        "fair_terms_verification": 1,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.7695,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): SD's modal position was FOR and its satisfaction with the enacted text is 0.7895, so theta = 0.7695 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on meat_denominations, cited: Am 113 (179529) split S&D 53% off modal, 54 FOR against 54 AGAINST, with SPD 13/13, SPOe 4/4, the Swedish 5/5 and the Maltese 3/3 against the reservation while the southern and eastern delegations voted for it. That is the deepest division on the file. On the deal S&D was 9.2% off, below the 15% gate, so it is a weight and not a split_risk (rule 15). HIGH on fair_terms_verification, cited: Am 148 is S&D's own amendment (Sargiacomo et al), the certified-equitable-price requirement that lost 305-325 - twenty votes - at roll call 179511; the group's ideal sits at that amendment. Ideal on meat_denominations = 1 is the honest midpoint for a group that was exactly half-and-half and whose modal vote was FOR. Ideal on price_formula = 3 because Am 148 also carried the farmer-triggerable revision clause. Cohesive (2-11% off) against every Lins deregulating amendment."
+    },
+    "PFE": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "fair_terms_verification": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.1875,
+        "price_formula": 0.1875,
+        "meat_denominations": 0.1875,
+        "fair_terms_verification": 0.375,
+        "eu_origin_procurement": 0.0625
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 2,
+        "meat_denominations": 2,
+        "fair_terms_verification": 0,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.7612,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): PFE's modal position was FOR and its satisfaction with the enacted text is 0.7812, so theta = 0.7612 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on fair_terms_verification, cited: PfE went 32% off modal AGAINST Am 148 (179511), its largest division on any axis in the file, and was 100% cohesive AGAINST the Greens' Directive 2024/825 scheme in Am 143 (179512). Amendment-level, so a weight, not a split (rule 15). Everything else about PfE on this file is unanimity: 78 of 78 FOR the deal, 0.0% off - the most cohesive group here, which is unusual for it. FOR the meat reservation at 94% cohesion and FOR EU-origin procurement at 100%, which fixes those two ideals; against every liberalising amendment, which fixes contract_obligation = 2. No split_risk: 0.0% off modal on the anchor."
+    },
+    "ECR": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "fair_terms_verification": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.2307,
+        "price_formula": 0.2308,
+        "meat_denominations": 0.2308,
+        "fair_terms_verification": 0.2308,
+        "eu_origin_procurement": 0.0769
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 2,
+        "meat_denominations": 2,
+        "fair_terms_verification": 0,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.7108,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): ECR's modal position was FOR and its satisfaction with the enacted text is 0.7308, so theta = 0.7108 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "No HIGH is citable on the five axes of this file. ECR's two visible separations are both off-axis: it was the only group to vote against the marketing-standards and origin amendment Am 123 (179510, 44% off) and it backed the unconditional co-operative exemption Am 135 (179517, 28% off) against the Renew and Greens versions at 32-35% off - and the co-operative axis is the one dropped from this definition. Under rule 5 that defaults to medium. Ideals are read straight off the record and land identically to PfE's, because on these five axes ECR and PfE voted the same way every time; the definition does not manufacture a difference that the roll calls do not show. The red line on certification is the one place they differ: ECR was cohesively against both Am 148 and Am 143. No split_risk: 0.0% off modal, 75 of 75 FOR the deal."
+    },
+    "RENEW": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.3158,
+        "price_formula": 0.1579,
+        "meat_denominations": 0.1579,
+        "fair_terms_verification": 0.0526,
+        "eu_origin_procurement": 0.3158
+      },
+      "ideal": {
+        "contract_obligation": 1,
+        "price_formula": 0,
+        "meat_denominations": 0,
+        "fair_terms_verification": 1,
+        "eu_origin_procurement": 0
+      },
+      "theta": 0.6116,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.6316, so theta = 0.6116 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "contract_obligation": {
+          "positions": [
+            2,
+            3
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193492): observed off-modal 23.5%, simulated 15.1% (sd 19.7%) at x3.0 — cap-limited. The reachable range is 12.1% at x1.0 to 15.1% at the x3.0 cap (span 3.0%). Rule-3 paper value was x2.4 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The liberal opposition to compulsory contracting, and the lowest-scoring FOR group on the file. HIGH on contract_obligation, cited: FOR every Lins amendment at 23-32% off (179513, 179515, 179516, 179521, 179523, 179524), AGAINST both split votes that preserved the committee text (179514 at 32% off, 179522 at 25%), and it tabled Am 124 and Am 125 itself. HIGH on eu_origin_procurement, cited: Renew voted AGAINST Am 147 45 to 24, 35% off, against a chamber that carried it 527-76 - voting against what the chamber is overwhelmingly about to give is the strongest weight signal available on an axis with one roll call. Ideal on contract_obligation = 1 rather than 0 because Am 125 (Member States may exempt sectors after consulting farmer representatives) is Renew's own text; rule 14 says take the position the group's own amendment asked for. NO reservation at position 2 even though position 2 is what Renew fought: it voted FOR the deal 52-7-9, so a red line there would contradict the record - the dislike is priced as the HIGH weight and the split_risk instead. SPLIT_RISK on contract_obligation: 23.5% off modal on the anchor (D66 3/3 against, VVD 4/4 abstain, MR 2/2 abstain, Centerpartiet 2/2 abstain), multiplier 23.5/9.6 = 2.4. The first-reading figure was 39.7% with the same delegations plus FDP and Freie Waehler; the multiplier comes from the declared anchor, not from the larger number."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "price_formula": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "meat_denominations": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.1765,
+        "price_formula": 0.0588,
+        "meat_denominations": 0.353,
+        "fair_terms_verification": 0.3529,
+        "eu_origin_procurement": 0.0588
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 3,
+        "meat_denominations": 0,
+        "fair_terms_verification": 2,
+        "eu_origin_procurement": 0
+      },
+      "theta": 0.5906,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): GREEN_EFA's modal position was AGAINST and its satisfaction with the enacted text is 0.4706, so theta = 0.5906 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (meat_denominations), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The only group that voted AGAINST the enacted text - 47 of 48 - and therefore the only group whose red line this file can falsifiably carry. HIGH on meat_denominations: it voted against Am 113 47 of 48 (179529) and then against the law itself. HIGH on fair_terms_verification: Am 143, the Directive 2024/825 certification scheme, is the group's own amendment (179512, rejected 282-360), as are Am 144, 145 and 146. CAVEAT, and it is the most fragile claim in this definition: Greens/EFA voted FOR the first-reading text 37 of 43 (179275), and that text contained a BROADER version of the same meat reservation, including sausage, burger and hamburger. So the record shows a group that swallowed position 2 in October and refused position 1 in June. Rule 15's bar for a reservation is met on the anchor - a real refusal of a real final text - but the file's record does not explain the switch, and this is written into the notes rather than smoothed over. Low weights on price_formula and eu_origin_procurement: it voted with the majority on the first and abstained 35 of 48 on the second, which is no evidence at all. No split_risk: 2.1% off."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "contract_obligation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "price_formula": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.3158,
+        "price_formula": 0.3158,
+        "meat_denominations": 0.1579,
+        "fair_terms_verification": 0.1579,
+        "eu_origin_procurement": 0.0526
+      },
+      "ideal": {
+        "contract_obligation": 2,
+        "price_formula": 3,
+        "meat_denominations": 0,
+        "fair_terms_verification": 2,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.6905,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.7105, so theta = 0.6905 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "meat_denominations": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193492): observed off-modal 24.4%, simulated 14.8% (sd 18.5%) at x3.0 — cap-limited. The reachable range is 13.0% at x1.0 to 14.8% at the x3.0 cap (span 1.9%). Rule-3 paper value was x2.5 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on contract_obligation and price_formula: the group's own amendments on this file are farm-income amendments - Am 121 on the contradiction between the Mercosur and US trade deals and supporting farmers (179530, 172-315-133) and Am 122 raising the CMO reference thresholds - and it voted against every Lins deregulating amendment at 0-8% off across six roll calls. Deliberately NOT given a red line on meat_denominations even though it voted against Am 113 30 of 31: it also voted FOR the first-reading text 29 of 35 with the broader reservation in it, which falsifies a red line, and then FOR the deal 31-8-2. SPLIT_RISK on meat_denominations instead: 24.4% off modal on the anchor, with Vasemmistoliitto 3/3 and Vaensterpartiet 2/2 voting against a FOR line, multiplier 24.4/9.6 = 2.5. This is what an internal split over the veggie-burger clause looks like when the group line still says yes."
+    },
+    "ESN": {
+      "reservations": {
+        "fair_terms_verification": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "contract_obligation": 0.0667,
+        "price_formula": 0.0667,
+        "meat_denominations": 0.3999,
+        "fair_terms_verification": 0.4,
+        "eu_origin_procurement": 0.0667
+      },
+      "ideal": {
+        "contract_obligation": 0,
+        "price_formula": 0,
+        "meat_denominations": 2,
+        "fair_terms_verification": 0,
+        "eu_origin_procurement": 2
+      },
+      "theta": 0.6022,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193492 (2026-06-16): ESN's modal position was FOR and its satisfaction with the enacted text is 0.6222, so theta = 0.6022 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The one group that voted FOR every Lins deregulating amendment at 0-21% off and FOR the final law anyway - it wanted the obligation optional and took the regulation regardless, which is exactly why contract_obligation and price_formula carry LOW weights here and its ideals on them sit at 0. It voted AGAINST Renew's Am 125 (179520, 21% off), so the ideal is 0 and not 1. The two HIGHs are the axes where ESN showed positive enthusiasm: FOR the meat reservation 19 of 22 (179529) and against both certification amendments - 8.3% off modal on Am 148 (179511) and fully cohesive on Am 143 (179512), which is a consistent direction rather than the flat unanimity an earlier draft claimed - the latter also being its only red line. Those two weights are the softest claims in this definition - they rest on cohesive directional voting rather than on a split - and they are what carries ESN above Greens/EFA in the rank-order gate; said plainly rather than left implicit. Per rule 10 all of it is voting history: the ESN manifesto has nothing on CMO contract law. No split_risk: 9.1% off modal on the anchor."
+    }
+  }
+}

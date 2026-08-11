@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "deforestation-delay",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0329-COD (empty: Rule 170 urgent procedure, no amendment documents published)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "start-date-holds",
+   "text": "The law starts biting on 30 December 2025 as scheduled; a six-month enforcement grace is the most that can be given, not a full year's postponement.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "(postpon|defer|delay)[a-z]*[^.]{0,100}30 December 2026",
+     "30 June 2027",
+     "postpone[a-z]* by (a further |one |a )?year"
+    ]
+   },
+   "provenance": "The rapporteur's opening text is the Commission proposal — there is no committee report on this urgency file (notes): keep the 30 December 2025 start and buy peace with a six-month enforcement deferral. The counter-demand — a year's postponement to 30 December 2026, and 30 June 2027 for the smallest operators — is attributed by the notes to the delay bloc's amendments (Am 63=128, Am 64=129), whose documents were never published; patterns authored from the notes' phrasing of that demand."
+  },
+  {
+   "id": "traceability-stays-live",
+   "text": "Small operators may file a lighter declaration, but it stays tied to the plot and kept up to date — geolocation, not a postal address, and updates whenever the facts change.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "one[- ]?(time|off)[^.]{0,40}declaration",
+     "postal address(?![^.]{0,60}(or geolocation|of the plots))",
+     "only in the event of major changes",
+     "national database"
+    ]
+   },
+   "provenance": "The Commission proposal's light-touch regime keeps a mandatory update and the postal address or geolocation of the plots (frozen definition, position 1); the counter-demand — a one-time declaration, a postal address in place of geolocation, a national-database exemption, updates only on major changes — is the small-operator package the notes attribute to the delay bloc (Am 60=91=132 and companions). No documents exist under the Rule 170 urgency; patterns authored from the notes' phrasing of that demand."
+  },
+  {
+   "id": "chain-of-custody-survives",
+   "text": "The reference-number chain keeps flowing: cutting it back to the first downstream operator is survivable, cutting the duty out entirely is not.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "no obligation to collect[^.]{0,80}reference numbers",
+     "reference numbers[^.]{0,80}(shall not|no longer) be",
+     "exempt[a-z]* from collecting"
+    ]
+   },
+   "provenance": "The Commission proposal's pass-it-down duty is the mechanism the regulation exists for (notes); the hostile end of the axis — no reference-number duty on downstream operators at all — comes from Article 5 amendments tabled under the Rule 170 urgency, whose text was never published whose text is not recoverable anywhere. Patterns authored from the natural phrasing of that demand, stated as such."
+  },
+  {
+   "id": "no-standing-invitation-to-reopen",
+   "text": "One simplification round does not become a standing promise to cut again: no review clause carrying a mandate to deregulate further.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "mandate to (deregulate|simplify) further",
+     "further deregulation",
+     "review[^.]{0,80}with a view to further (reducing|cutting)"
+    ]
+   },
+   "provenance": "The Commission proposal keeps only the general review due by 30 June 2030 (frozen definition); the hostile end — a review with an explicit mandate to deregulate further — comes from Article 34 amendments tabled under the Rule 170 urgency, whose text was never published whose text is not recoverable. Patterns authored from the notes' phrasing of that demand, stated as such. An early review with a proposal 'where appropriate' (the notes attribute Am 62=123 to the EPP) sits inside the tolerated range and is deliberately not caught."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: start-date pattern anchored to the postponement act so the frozen-tolerated small-operator 'application from 30 December 2026' no longer fires it; postal-address pattern guarded against the tolerated 'postal address or geolocation of the plots' form; two 'rejected' provenance strings reworded to the pre-vote fact (outcome leak); position-1 misquote corrected; reopen pattern bound to the review clause."
+ ]
+}

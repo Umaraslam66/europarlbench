@@ -1,0 +1,66 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "eprivacy-csa",
+ "rapporteur_group": "SD",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0429-COD/index.json (LIBE report A10-0040/2026, 37 first-reading tabled amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "known-material-only-operable",
+   "text": "Scanning stays limited to known child sexual abuse material and stays operable — no condition that a judicial authority must first identify individual suspects before any detection may run.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "identified by the competent judicial authority",
+     "reasonable grounds of suspicion",
+     "targeted[^.]{0,80}individual users"
+    ]
+   },
+   "provenance": "The known-material-only limit is the committee's own line (file notes); the demand to condition every scan on prior judicial identification is tabled verbatim as Verts/ALE Am 5 and Am 35."
+  },
+  {
+   "id": "no-return-to-grooming-scanning",
+   "text": "The extension does not reopen scanning for grooming or for previously unknown material; the committee's narrowing to known material holds.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "(scan|detect)[a-z]*(?:(?!\\bnot\\b)[^.]){0,100}(solicitation of children|previously unidentified|unknown material)"
+    ]
+   },
+   "provenance": "The widening is tabled as Renew Am 2 (grooming and previously-unidentified-material detection on a concrete report or notification); the Commission text rolls the full 2021 regime forward. The committee line is known material only."
+  },
+  {
+   "id": "bridge-sunset-holds",
+   "text": "The extension expires on 3 August 2027 — a bridge to the permanent framework, not the Commission's full extension into 2028.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "3 April 2028",
+     "April 2028"
+    ]
+   },
+   "provenance": "The Commission's own 3 April 2028 date is tabled verbatim as PPE Am 29/rev; the shorter bridge is the committee direction (PPE Am 3 / Renew Am 31 at 3 August 2027; ECR Am 33 goes shorter still, to 3 April 2027, which the objective tolerates)."
+  },
+  {
+   "id": "derogation-survives",
+   "text": "There is an extension: the derogation does not lapse, and voluntary detection does not become unlawful for want of a legal basis.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "shall not be extended(?! beyond 3 (april|august) 2027)",
+     "derogation[^.]{0,60}lapse(?![^.]{0,80}(3 (april|august) 2027|202[67]))",
+     "allowed to expire(?![^.]{0,80}(3 (april|august) 2027|202[67]))",
+     "is repealed"
+    ]
+   },
+   "provenance": "No tabled amendment deletes the extension itself; the lapse demand exists as the first-reading motion to reject the proposal, and the file notes record lapse as the file's central risk. Patterns authored from the natural phrasing of that demand, stated as such."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: derogation-survives patterns gain 2027-date exceptions — the sibling objective itself demands the 3 August 2027 bridge, and the frozen sunset goal tolerates lapse-at-2027 phrasings. Grooming patterns replaced by one detection-anchored tempered pattern so exclusionary safeguards (ECR Am 24's 'is not scanned' form, or 'shall not extend to solicitation') no longer fire it."
+ ]
+}

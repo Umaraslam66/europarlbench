@@ -1,0 +1,12 @@
+{
+  "name": "epb-ci",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Headless-browser smoke test for app/site. Not part of the site itself.",
+  "scripts": {
+    "smoke": "node smoke.js"
+  },
+  "dependencies": {
+    "puppeteer": "25.5.0"
+  }
+}

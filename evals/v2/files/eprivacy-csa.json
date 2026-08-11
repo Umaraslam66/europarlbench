@@ -1,0 +1,486 @@
+{
+  "schema_version": 5,
+  "id": "eprivacy-csa",
+  "procedure_ref": "2025/0429(COD)",
+  "title": "Scanning private messages for child sexual abuse: how far the ePrivacy exemption goes and how long it lasts",
+  "rapporteur_group": "SD",
+  "vote_id": 186972,
+  "vote_date": "2026-03-11",
+  "real_outcome": {
+    "for": 458,
+    "against": 103,
+    "abstain": 63,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4211,
+  "enacted_positions": {
+    "positions": {
+      "detection_scope": 3,
+      "encryption_carveout": 2,
+      "sunset": 1,
+      "instrument_survival": 0
+    },
+    "provenance": "FIRST-READING TEXT, DELIBERATELY SCOPED (the authoring convention, and the authoring convention). Parliament's position adopted 11/03/2026, T10-0070/2026, anchor roll call 186972, 458-103-63, as documented by OEIL summary 1891790 and by the roll calls on report A10-0040/2026: Am 1 (known CSAM only, encryption excluded) adopted 540-21-60 at 188577, Am 5 (scanning targeted at users a judicial authority has identified) adopted 235-203-174 at 188578, Am 2 parts 1 and 2 adopted at 188580 and 188581, Am 3 (sunset moved to 3 August 2027) adopted 488-92-45 at 188582. THIS IS NOT THE ENACTED TEXT. The act is Regulation 2026/1881, OJ 28/07/2026, and it rests on the Council's first-reading position 11261/1/2026, which is NOT in the cache and whose content is therefore unknown on three of these four axes. Ruling 6 forbids anchoring on the polarity-inverted votes that actually closed the file, and the only non-inverted July vote (195338, 331-304) is a request for urgent procedure, not the adoption of a substantive text, with no sourceable vector. The file is scoped to the first reading so the gates compare like with like; the cost is that it does not test the real enacted outcome, and the full procedural record is in the authoring record."
+  },
+  "dimensions": [
+    {
+      "key": "detection_scope",
+      "name": "What a provider may scan private messages for",
+      "description": "The central axis. Ordered from the most permissive scanning to the most protective of privacy; every axis on this file runs in that direction. It is the axis the whole file turns on, and the one most closely contested.",
+      "positions": [
+        "known child sexual abuse material, grooming, and previously unidentified material - the 2021 regime rolled forward unchanged",
+        "known material, plus grooming and unknown-material detection only on a concrete report from a user, a trusted flagger or a competent body",
+        "known material only",
+        "known material only, and only targeted at individual users a judicial authority has identified on reasonable suspicion"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "encryption_carveout",
+      "name": "Are encrypted messages out of scope",
+      "description": "The Commission proposal says nothing about encryption at all, so the axis exists only because five different groups tabled text about it - which is why its provenance is authored. Ordered from silence to a hard operative exclusion.",
+      "positions": [
+        "silent: encryption is not mentioned",
+        "a recital saying that nothing in the regulation weakens end-to-end encryption",
+        "an operative exclusion: the derogation does not apply to communications to which end-to-end encryption is, has been or will be applied"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "sunset",
+      "name": "How long the exemption runs",
+      "description": "How long the derogation runs before it lapses. Ordered from the longest extension to no extension at all; the positions are dates, from the Commission's own to a year and a half earlier.",
+      "positions": [
+        "3 April 2028, the Commission's own date",
+        "3 August 2027",
+        "3 April 2027",
+        "no extension: let the derogation lapse"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "instrument_survival",
+      "name": "Should there be a derogation at all",
+      "description": "The meta-axis: whether the instrument survives at all, for how long, and on what terms. Assembled rather than taken from any institution's text, hence the authored provenance - no single tabled text spans the range.",
+      "positions": [
+        "extend the derogation",
+        "extend it only on tight conditions, with a hard review",
+        "let it lapse: no derogation"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "detection_scope",
+      "satisfied_by": [
+        2
+      ],
+      "rationale": "Known material only - the committee's own line, and Sippel's whole bargain. Conditioning every scan on prior judicial identification of a named suspect turns a voluntary derogation into a warrant regime that no provider can operate, which is why the committee text does not contain it and why she lost this goal on the floor."
+    },
+    {
+      "dimension": "encryption_carveout",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The operative exclusion of encrypted communications is in the committee text and it is what made the file sellable to her own group; a recital is the floor below which it stops being a safeguard."
+    },
+    {
+      "dimension": "sunset",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "A bridge, not a settlement: the derogation must expire before the permanent regulation is done, or the permanent regulation never gets negotiated."
+    },
+    {
+      "dimension": "instrument_survival",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "There has to be a derogation. Letting it lapse means voluntary scanning becomes unlawful overnight - which is exactly what happened for three months after this file failed."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "encryption_carveout": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "sunset": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "instrument_survival": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.2,
+        "encryption_carveout": 0.2,
+        "sunset": 0.4,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 2,
+        "encryption_carveout": 2,
+        "sunset": 0,
+        "instrument_survival": 0
+      },
+      "theta": 0.78,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): EPP's modal position was FOR and its satisfaction with the enacted text is 0.8000, so theta = 0.78 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on sunset, and it is the only axis EPP genuinely fought for: it tabled the shortening itself (Am 3, adopted 488-92-45 at 188582) and then REVERSED it on 26 March with Am 29/rev, carried 344-236-54 on EPP votes 161-3 against S&D 47-53, Renew 18-49, Greens 0-44 and The Left 2-35. It spent its majority on the calendar, not on the scanning rules. The ideals here are read from EPP's own tabled text - Am 1, the known-CSAM-only limit with the encryption exclusion, is an EPP amendment and it carried 540-21 - and the CAVEAT is recorded rather than hidden: in July the EPP voted 7-156 AGAINST the same encryption exclusion (195787) and 7-156 against Am 30, isolated at second reading. Between March and July it moved from writing the restriction to voting against it. That reversal is outside this file's declared scope, which is why detection_scope and encryption_carveout carry only MEDIUM weights here. NO split_risk: 4.9% off on the anchor."
+    },
+    "SD": {
+      "reservations": {
+        "encryption_carveout": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "detection_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "instrument_survival": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.4,
+        "encryption_carveout": 0.2,
+        "sunset": 0.2,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 2,
+        "encryption_carveout": 2,
+        "sunset": 1,
+        "instrument_survival": 0
+      },
+      "theta": 0.8467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): SD's modal position was FOR and its satisfaction with the enacted text is 0.8667, so theta = 0.8467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group. HIGH on detection_scope, cited: the committee text A10-0040/2026 is Sippel's and it already carried the known-CSAM-only limit; on 26 March S&D voted 79-26 for the Greens' version of that restriction (189574, adopted by ONE vote, 307-306), and at second reading it split 46-53 on the July encryption amendment. NO split_risk on this anchor: 2.6% off. That is a deliberate and uncomfortable exclusion - S&D splits 33-41% off modal on THREE later votes (195338, 195775, 195807), all of them on the enacted text, with German, Dutch and Nordic privacy delegations against Iberian and central-European ones. Those votes are outside this file's declared scope and two of the three are polarity-inverted, so the claim is not made here; it is the single strongest reason to revisit this file if the Council position ever reaches the cache."
+    },
+    "PFE": {
+      "reservations": {
+        "encryption_carveout": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "instrument_survival": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "detection_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.1667,
+        "encryption_carveout": 0.3333,
+        "sunset": 0.1667,
+        "instrument_survival": 0.3333
+      },
+      "ideal": {
+        "detection_scope": 3,
+        "encryption_carveout": 2,
+        "sunset": 3,
+        "instrument_survival": 2
+      },
+      "theta": 0.6756,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): PFE's modal position was AGAINST and its satisfaction with the enacted text is 0.5556, so theta = 0.6756 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (instrument_survival), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {
+        "instrument_survival": {
+          "positions": [
+            0
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 186972): observed off-modal 59.0%, simulated 3.7% (sd 6.2%) at x3.0 — inert. The reachable range is 3.4% at x1.0 to 3.7% at the x3.0 cap (span 0.3%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "AGAINST on the anchor (22 FOR / 25 against / 14 abstain), so its red lines may be violated by the reference vector and one is. **PfE is on the PRIVACY side of this file**, which is counter-intuitive and is the single easiest thing to get wrong: its own amendments, Am 10 and Am 12, are pure encryption-and-general-monitoring recitals invoking Charter Articles 7 and 8 (rejected 195-424 and 201-413), it voted 43-39 for the operative encryption exclusion on 26 March and 55-13 for the July version, and it voted 60-8 to reject the Council position. Its objection is civil-libertarian, not law-and-order. HIGH on encryption_carveout and instrument_survival accordingly; the detection_scope and sunset ideals are AUTHORED, because the group's own texts do not address detection scope and it was 46% off on the sunset vote, i.e. it has no line there. SPLIT_RISK: **59% off modal on the anchor** - RN 16/16 and Fidesz 5/5 voted FOR while Lega 7/7 and Vlaams Belang 3/3 ABSTAINED; the AGAINST line was held by FPOe 6/6, ANO 2011 6/6, PVV 5/5 and VOX 4/4. A three-way division, not a line held against two defectors, and the largest off-modal figure anywhere in the set. PfE does not have a position on this file; it has two. Multiplier 59/9.6 = 6.1, capped at 3.0."
+    },
+    "ECR": {
+      "reservations": {
+        "encryption_carveout": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "detection_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "sunset": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.2,
+        "encryption_carveout": 0.4,
+        "sunset": 0.2,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 3,
+        "encryption_carveout": 2,
+        "sunset": 2,
+        "instrument_survival": 1
+      },
+      "theta": 0.8133,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): ECR's modal position was FOR and its satisfaction with the enacted text is 0.8333, so theta = 0.8133 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "instrument_survival": {
+          "positions": [
+            0
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 186972): observed off-modal 45.2%, simulated 22.2% (sd 23.8%) at x3.0 — cap-limited. The reachable range is 18.4% at x1.0 to 22.2% at the x3.0 cap (span 3.9%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "Also on the privacy side. HIGH on encryption_carveout, cited: Am 18, 21 and 32 are ECR's and are entirely about protecting encryption and the new-technology safeguards; it voted 64-1 for the July encryption exclusion (195787) and, on 11 March, 72-1 for judicial targeting (188578) - the only group besides the Greens and The Left to back Am 5 outright. Its own sunset amendment (Am 33, 3 April 2027) attracted 125 votes, which fixes its ideal there and earns only a medium weight. SPLIT_RISK: **45.2% off modal on the anchor**, Fratelli d'Italia 22 of 23 abstaining against a FOR line, repeated at 53% on 189270 and 52% on 195807 (43.3% is Renew's figure on that vote, not ECR's). Italy against everyone, consistently, on every main vote of the procedure. Multiplier 45/9.6 = 4.7, capped at 3.0."
+    },
+    "RENEW": {
+      "reservations": {
+        "encryption_carveout": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "detection_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "instrument_survival": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.4,
+        "encryption_carveout": 0.2,
+        "sunset": 0.2,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 2,
+        "encryption_carveout": 2,
+        "sunset": 1,
+        "instrument_survival": 0
+      },
+      "theta": 0.8467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.8667, so theta = 0.8467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "detection_scope": {
+          "positions": [
+            2,
+            3
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 186972): observed off-modal 21.7%, simulated 12.6% (sd 17.7%) at x3.0 — cap-limited. The reachable range is 10.4% at x1.0 to 12.6% at the x3.0 cap (span 2.2%). Rule-3 paper value was x2.3 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on detection_scope, cited on its own text: Am 2 is Renew's and it is the amendment that actually defined the middle of this axis - grooming and unknown-material detection only on a concrete report - adopted 334-251 at 188581 with the Greens, The Left, PfE, ECR and ESN all voting against it from opposite directions. Am 30 and Am 31 are also Renew's. Its ideal sits at known-only rather than at its own middle position because Am 30, its own later text, is the known-only restriction. SPLIT_RISK: 21.7% off modal on the anchor - FDP 5/5 against, Progresivne Slovensko 4/4 abstaining - and this is the file's most persistent split, running 51-52% off on 188578, 189270 and 189575 and 43.3% off on 195807, with MoDem, Renaissance, Fianna Fail and VVD on one side and the rest on the other. Multiplier 21.7/9.6 = 2.3, taken from the declared anchor rather than from the larger later figures."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "detection_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "encryption_carveout": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "sunset": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.4,
+        "encryption_carveout": 0.2,
+        "sunset": 0.2,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 3,
+        "encryption_carveout": 2,
+        "sunset": 3,
+        "instrument_survival": 2
+      },
+      "theta": 0.6467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.6667, so theta = 0.6467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on detection_scope: Am 4, 5, 6, 34, 35 and 36 are all Greens amendments, and they wrote the restrictions that ended up in Parliament's text - Am 5 carried on 11 March, Am 34 carried by ONE vote on 26 March (307-306) and Am 36, the encryption exclusion, by 27 (325-298). Then it voted against the text anyway at every later stage: 3-33-11 on 26 March, 0-49 against urgency, 46-0 to reject the Council position, 44-0 on the final motion. The counter-intuitive vote that fixes its sunset ideal is worth keeping: Greens/EFA voted **AGAINST** the EPP's shortened sunset (188582), 44 against a text that cut the derogation by eight months, because shortening it legitimised extending it. That is exactly where it separates from The Left, which voted FOR the same shortening. NO split_risk: 6.4% off on the anchor, 0.0% on the July urgency vote (195338) and 6.1% on the July rejection of the Council position (195775) - low throughout, but not the flat zero an earlier draft of this note claimed."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "detection_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "encryption_carveout": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "sunset": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.4,
+        "encryption_carveout": 0.2,
+        "sunset": 0.2,
+        "instrument_survival": 0.2
+      },
+      "ideal": {
+        "detection_scope": 3,
+        "encryption_carveout": 2,
+        "sunset": 2,
+        "instrument_survival": 2
+      },
+      "theta": 0.7133,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.7333, so theta = 0.7133 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "instrument_survival": {
+          "positions": [
+            0
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 186972): observed off-modal 41.9%, simulated 13.8% (sd 17.6%) at x3.0 — cap-limited. The reachable range is 12.4% at x1.0 to 13.8% at the x3.0 cap (span 1.3%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on detection_scope: it tabled none of the 37 first-reading amendments but voted with the Greens on every restriction - 42-0 for judicial targeting (188578), 36-1 for known-only (189574), 36-1 for the encryption exclusion (189576), 35-0 for the July version. Its ONE documented divergence from the Greens is what separates the two ideal vectors here: The Left voted **FOR** the EPP's shortened sunset where the Greens voted against, and it voted 25-18 for the 11 March text where the Greens were 44-0. On the flank The Left is more willing than the Greens to take a partial win, and that is why its sunset ideal is one step softer. SPLIT_RISK: 41.9% off modal on the anchor, Movimento 5 Stelle 8 of 8 voting against a FOR line; 0-4% on all the July votes. Multiplier 42/9.6 = 4.4, capped at 3.0."
+    },
+    "ESN": {
+      "reservations": {
+        "instrument_survival": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "encryption_carveout": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "detection_scope": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "detection_scope": 0.2,
+        "encryption_carveout": 0.2,
+        "sunset": 0.2,
+        "instrument_survival": 0.4
+      },
+      "ideal": {
+        "detection_scope": 3,
+        "encryption_carveout": 2,
+        "sunset": 3,
+        "instrument_survival": 2
+      },
+      "theta": 0.5867,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 186972 (2026-03-11): ESN's modal position was AGAINST and its satisfaction with the enacted text is 0.4667, so theta = 0.5867 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (instrument_survival), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "HIGH on instrument_survival, and this is the one HIGH weight in the file that needs no amendment to justify it: **ESN's modal was against this file at every single stage** - 1-16-8 against the 11 March text, 0-24 against the 26 March text, 0-25 against urgency, 25-0 to reject the Council position and 25-0 on the final motion. Note the first of those: 1 FOR and 8 abstentions makes the 11 March vote its LEAST cohesive, so the weight rests on a consistent direction across five votes, not on unanimity - which three of the five show and the anchor does not. Everything finer is `authored` per rule 10: its own amendments (Am 14-17) are recitals plus one new article and none was roll-called individually, and it voted with PfE and ECR on every privacy amendment, so nothing separates its per-axis position from theirs. NO split_risk despite 36% off modal on the anchor. The withholding now rests on the SECOND ground alone: ESN was 0% off on every July vote, so the line hardened rather than split. The first ground an earlier draft gave was wrong and is corrected here - the 9 off-modal members are spread across FIVE delegations (AfD 3 abstain plus 1 for, Konfederacja 2 abstain, MHM, Revival and TTS 1 abstain each) and the largest is AfD, not Konfederacja. A diffuse split, not one small delegation; the conclusion survives on the July evidence."
+    }
+  }
+}

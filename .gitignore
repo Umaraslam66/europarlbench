@@ -1,0 +1,50 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# The local database and everything downloaded to build it. Built by
+# `make data` from public sources; never committed. No trailing slash: in a git
+# worktree these paths are symlinks back to the main checkout, and a
+# directory-only pattern does not match a symlink.
+/data
+
+# `data/moments.json` is the one exception: a shipped artifact, not build
+# output. It is TRACKED (git tracks it explicitly; a `!` rule cannot work here,
+# because git will not re-include a file whose parent directory is excluded),
+# and the pattern above stays slash-less on purpose. The landing and the social
+# cards both read it, so a clone without it renders a page with no quotes.
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Generated site payloads and assets. `make site` writes these from the
+# committed episode records; they are large and reproducible.
+app/site/data/
+app/site/og/
+app/site/e/
+app/site/m/
+app/capture/
+app/ci/node_modules/
+app/ci/package-lock.json
+app/.fontcache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Screenshot scratch from local/browser checks. Never product.
+.shots/

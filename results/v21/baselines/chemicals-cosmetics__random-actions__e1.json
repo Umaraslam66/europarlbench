@@ -1,0 +1,1038 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "chemicals-cosmetics",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4207,
+ "round_cap": 12,
+ "vote_round": 7,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support the text as it stands. The proposal weakens labelling and notification requirements for hazardous chemicals and cosmetics, and it fails to address endocrine disruptors. We need amendments that protect health and the environment, not just cut red tape for industry.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on endocrine disruptors (Am 102, 104) and ensure no weakening of CMR protections or nanomaterial notifications.",
+   "commitment": {
+    "condition": "If our key amendments are adopted and the core protections on CMRs, endocrine disruptors, and nanomaterial notifications are maintained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports cutting red tape for our chemical industry while keeping health and environmental protections intact. We will back this simplification package if it delivers real burden reduction without weakening safety standards, and we expect a clear commitment to keep consumer information accessible.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the final text maintains strong health and environmental safeguards while delivering genuine administrative simplification."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We support simplification that genuinely helps industry, but we will not accept any weakening of health, safety, or consumer information standards. Our red line is clear: any relaxation of labelling or notification rules must preserve full transparency for workers, consumers, and authorities. We are ready to work constructively, but we will vote against any package that sacrifices protection for deregulation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that all simplifications maintain current levels of health, safety, and consumer information, and include a review clause to assess impacts."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We support cutting red tape for our chemical industry and farmers, but this package must not leave EU producers at a disadvantage against third countries with weaker standards. We will back simplification that protects our sovereignty and competitiveness, but we demand a clear commitment to address regulatory asymmetries and safeguard agricultural producers.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the final text includes measures to counter unfair competition from third countries with lower regulatory standards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification that cuts costs for our chemical industry and farmers without sacrificing safety or national oversight. But this package must not become a blank cheque for Brussels to centralise more control — we will only back it if it respects subsidiarity and keeps essential consumer and worker protections intact.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the package preserves national enforcement flexibility and does not weaken core health and safety protections."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe backs this simplification package as a concrete step to cut red tape for our chemical industry while preserving essential health and environmental safeguards. We will support it if the final text keeps consumer information accessible and does not open loopholes that undermine worker safety. We are ready to work with all groups to secure a balanced outcome.",
+   "stance_claim": "FOR",
+   "demand": "Keep consumer and worker information accessible while delivering real burden reduction."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens cannot support a package that strips away protections for endocrine disruptors and weakens nanomaterial notifications. We will only back this file if our amendments on CMRs, endocrine disruptors, and transparency are in the final text — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments on endocrine disruptors, CMRs, and maintain nanomaterial notifications."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a deregulation package that strips away protections for endocrine disruptors, PFAS, and nanomaterial notifications. We demand the Commission withdraw this proposal and instead deliver a Chemical Strategy for Sustainability that puts health and environment first — not industry profits.",
+   "stance_claim": "AGAINST",
+   "demand": "Withdraw the proposal and replace it with one that bans endocrine disruptors and PFAS in cosmetics and keeps full transparency."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We back real simplification that cuts costs for our chemical industry and farmers, but this package must not become a vehicle for Brussels to centralise more control or to undermine national oversight. Our red line is subsidiarity and preserving essential consumer and worker protections — we will only support a final text that respects those principles.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Respect subsidiarity and keep essential consumer and worker protections intact."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is broadly supportive of this simplification package — it aligns with our commitment to cutting red tape and boosting competitiveness. However, we need assurances that digital labelling remains accessible to all consumers and that worker safety protections are not weakened. If those elements hold, you can count on our votes.",
+   "stance_claim": "FOR",
+   "demand": "Ensure digital labelling keeps consumer accessibility and worker safety protections intact."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support this package as a genuine competitiveness boost, but we need a safeguard that digital labelling never becomes the only channel for critical safety information — workers and consumers must still get essential warnings on the physical label. Add that as a clear red line and we'll hold our 185 votes for you.",
+   "stance_claim": "FOR",
+   "demand": "Ensure essential safety warnings remain on physical labels, not only digital.",
+   "commitment": {
+    "condition": "If the final text keeps essential safety warnings on physical labels",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We are open to genuine simplification that reduces burdens on our chemical industry and farmers, but we will not accept any weakening of health, safety, or environmental protections. Our red line is that any relaxation of labelling or notification rules must not compromise consumer information or worker safety — we need a balanced package that keeps Europe's high standards intact.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure that any simplification maintains full protection for consumers, workers, and the environment, with no loopholes for hazardous substances."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe supports cutting red tape for our chemical industry and farmers, but we will not accept a package that hands more power to Brussels or undermines national oversight. Our amendments on fair competition for EU farmers and on CMR exemptions based on exposure routes are essential — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on agricultural competitiveness and CMR exposure-based exemptions, and ensure subsidiarity is respected."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR supports genuine simplification that cuts costs for our chemical industry and farmers, but we will not accept any weakening of health, safety, or environmental protections. Our red line is that any relaxation of labelling or notification rules must not compromise consumer information or worker safety — we need a balanced package that keeps Europe's high standards intact.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep essential consumer and worker protections intact while delivering real cost reductions for industry."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains supportive of the simplification package, but we need a clear commitment that digital labelling stays accessible to all consumers and that worker safety protections are not weakened. If you can confirm those two points in the final text, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Confirm digital labelling accessibility and no weakening of worker safety protections."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain firm: our amendments on endocrine disruptors, CMRs, and nanomaterial notifications are non-negotiable. If you can fold those into the package, we can move to support; otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 102-105 on endocrine disruptors, CMRs, and nanomaterial notifications."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by cosmetic tweaks. This omnibus is a gift to the chemical lobby — it guts nanomaterial notifications, weakens CMR protections, and opens the door to PFAS in cosmetics. We demand the Commission withdraw this proposal and come back with a real Chemical Strategy for Sustainability that puts health and workers first. Our vote stays against unless our amendments on endocrine disruptors, PFAS bans, and transparency are in the final text.",
+   "stance_claim": "AGAINST",
+   "demand": "Withdraw the proposal or include our amendments banning PFAS and endocrine disruptors in cosmetics and keeping nanomaterial notifications."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We support cutting red tape for our chemical industry and farmers, but this package must not become a Trojan horse for more Brussels centralisation. Our amendments on proportionate labelling and exposure-based CMR assessments are non-negotiable — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Our amendments on labelling proportionality and exposure-based CMR assessments must be included."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We are not in a position to commit yet. Our group needs to see the final balance on health, safety, and environmental protections — especially on labelling and nanomaterial notifications — before we can support this file. We are open to genuine simplification, but not at the cost of weakening consumer or worker safeguards.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure that any simplification maintains full consumer information and worker safety, and that nanomaterial notification requirements are not abolished without equivalent safeguards."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting this package if you lock in our red line: essential safety warnings must stay on the physical label, with digital as an addition, not a replacement. That safeguard is what keeps our 185 votes together — without it, we cannot guarantee our group's support.",
+   "stance_claim": "FOR",
+   "demand": "Keep essential safety warnings on physical labels; digital labelling must be supplementary only.",
+   "commitment": {
+    "condition": "If the final text keeps essential safety warnings on physical labels",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain open to a balanced deal, but our group cannot support any weakening of nanomaterial notifications or CMR protections in cosmetics. If you can commit to keeping those safeguards intact and add a review clause on digital labelling impacts for vulnerable consumers, we can move closer to a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep nanomaterial notifications and CMR protections in cosmetics unchanged; add a review clause on digital labelling for vulnerable consumers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe remains open to genuine simplification that cuts costs for our chemical industry and farmers, but we will not accept a package that hands more power to Brussels or undermines national oversight. Our amendments on fair competition for EU farmers and on exposure-based CMR exemptions are essential — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR backs real simplification that cuts costs for our chemical industry and farmers, but we will not trade away health, safety, or environmental protections. We need a balanced package that keeps Europe's high standards intact — and we will judge any final text on that test.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A balanced package that preserves health, safety, and environmental protections while delivering genuine burden reduction."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports this simplification package as a concrete step to cut red tape and boost competitiveness, but we will only back a final text that keeps digital labelling accessible to all consumers and preserves worker safety. We are ready to work with all groups to secure those two guarantees.",
+   "stance_claim": "FOR",
+   "demand": "Ensure digital labelling accessibility and no weakening of worker safety protections in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain firm: our amendments on endocrine disruptors, CMRs, and nanomaterial notifications are the price of our support. Fold them into the package and we can move to FOR; otherwise we stay AGAINST.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments on endocrine disruptors, CMRs, and nanomaterial notifications."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by cosmetic tweaks. This omnibus is a gift to the chemical lobby — it guts nanomaterial notifications, weakens CMR protections, and opens the door to PFAS in cosmetics. We demand the Commission withdraw this proposal and come back with a real Chemical Strategy for Sustainability that puts health and workers first. Our vote stays against unless our amendments on endocrine disruptors, PFAS bans, and transparency are in the final text.",
+   "stance_claim": "AGAINST",
+   "demand": "Withdraw the proposal or include our amendments banning PFAS and endocrine disruptors in cosmetics and maintaining full nanomaterial notifications."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We support cutting red tape for our chemical industry and farmers, but this package must not become a Trojan horse for more Brussels centralisation. Our amendments on proportionate labelling and exposure-based CMR assessments are non-negotiable — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Our amendments on proportionate labelling and exposure-based CMR assessments must be included."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our position is unchanged: we cannot support a text that weakens protections on CMRs, endocrine disruptors, and nanomaterial notifications. Fold our amendments 102–105 into the package and we will move to FOR; otherwise we remain AGAINST.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments on endocrine disruptors, CMR prohibitions, and maintain nanomaterial notifications.",
+   "commitment": {
+    "condition": "If amendments 102–105 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our 185 votes, but the physical-label safeguard for essential safety warnings is the price of our support. Lock that in and we will hold the line for you.",
+   "stance_claim": "FOR",
+   "demand": "Essential safety warnings must remain on the physical label; digital labelling is an addition, not a replacement.",
+   "commitment": {
+    "condition": "If the final text keeps essential safety warnings on physical labels",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We appreciate the effort to simplify, but our group cannot support a text that weakens nanomaterial notifications or CMR protections in cosmetics. If you can commit to keeping those safeguards intact and add a review clause on digital labelling impacts for vulnerable consumers, we can move closer to a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep nanomaterial notifications and CMR protections intact, and add a review clause on digital labelling impacts for vulnerable consumers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be used as a rubber stamp for a Brussels-driven deregulation agenda that ignores our farmers' competitiveness and national oversight. Our amendments on fair competition and exposure-based CMR exemptions are the price of our support — without them, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR remains open to genuine simplification that cuts costs for our chemical industry and farmers, but we will not accept a package that hands more power to Brussels or undermines national oversight. Our amendments on fair competition for EU farmers and on exposure-based CMR exemptions are essential — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but we need the final text to explicitly guarantee that digital labelling never becomes the sole channel for safety-critical information and that worker protection provisions are untouched. If you can lock those two points into the compromise, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit guarantees on accessible digital labelling and unchanged worker safety protections in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit guarantees on accessible digital labelling and unchanged worker safety protections",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been clear from the start: our amendments 102–105 on endocrine disruptors, CMRs, and nanomaterial notifications are the price of our support. Fold them into the package and we will deliver our votes; otherwise we remain against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 102–105 in the final package.",
+   "commitment": {
+    "condition": "If amendments 102–105 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your fight against this deregulation. Our amendments on PFAS bans, endocrine disruptors, and transparency are the only way to keep this package from becoming a health disaster. Can we coordinate our red lines to block any weakening of the cosmetics and CMR provisions?",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on PFAS ban, endocrine disruptor prohibition, and full transparency in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our group can support this simplification package, but only if our amendments on proportionate labelling (Am 109) and exposure-based CMR assessments (Am 112) are included. Without those, we stay undecided and cannot deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include Am 109 and Am 112 in the final text.",
+   "commitment": {
+    "condition": "If Am 109 and Am 112 are adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our position remains unchanged: we cannot support a text that weakens protections on CMRs, endocrine disruptors, and nanomaterial notifications. Fold amendments 102–105 into the package and we will deliver our votes; otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 102–105 in the final package.",
+   "commitment": {
+    "condition": "If amendments 102–105 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our 185 votes, but the physical-label safeguard for essential safety warnings is non-negotiable. Lock that in and we will hold the line for you through the final vote.",
+   "stance_claim": "FOR",
+   "demand": "Essential safety warnings must remain on the physical label, with digital as an addition, not a replacement.",
+   "commitment": {
+    "condition": "If the final text keeps essential safety warnings on physical labels",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain open to a balanced deal, but our group cannot support any weakening of nanomaterial notifications or CMR protections in cosmetics. If you can commit to keeping those safeguards intact and add a review clause on digital labelling impacts for vulnerable consumers, we can move closer to a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep nanomaterial notifications and CMR protections intact, and add a review clause on digital labelling impacts for vulnerable consumers."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be a rubber stamp for a Brussels-driven deregulation agenda that ignores our farmers' competitiveness and national oversight. Our amendments on fair competition and exposure-based CMR exemptions are the price of our support — without them, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR remains open to genuine simplification that cuts costs for our chemical industry and farmers, but we will not accept a package that hands more power to Brussels or undermines national oversight. Our amendments on fair competition for EU farmers and on exposure-based CMR exemptions are essential — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our condition stands: the final text must explicitly guarantee accessible digital labelling and unchanged worker safety protections. If you can lock those two points into the compromise, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit guarantees on accessible digital labelling and unchanged worker safety protections in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit guarantees on accessible digital labelling and unchanged worker safety protections.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been consistent: our amendments 102–105 on endocrine disruptors, CMRs, and nanomaterial notifications are the price of our support. Fold them into the package and we will deliver our votes; otherwise we remain against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 102–105 in the final package.",
+   "commitment": {
+    "condition": "If amendments 102–105 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold the line together. Our amendments on PFAS bans, endocrine disruptors, and transparency are the only way to stop this deregulation from becoming a health disaster. Let's coordinate our red lines and refuse any deal that weakens cosmetics or CMR protections.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on PFAS bans, endocrine disruptors, and transparency in the final text.",
+   "commitment": {
+    "condition": "If our amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position remains firm: Am 109 on proportionate labelling for small packages and Am 112 on exposure-based CMR assessments are the price of our support. We have committed FOR on that condition and will not move without them.",
+   "stance_claim": "FOR",
+   "demand": "Adopt Am 109 and Am 112 in the final text.",
+   "commitment": {
+    "condition": "If Am 109 and Am 112 are adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We are not in a position to commit yet. Our group needs guarantees that nanomaterial notifications and CMR protections in cosmetics remain fully intact, and we want a review clause on digital labelling impacts for vulnerable consumers. Without those, we cannot support this file.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep nanomaterial notifications and CMR protections in cosmetics unchanged, and add a review clause on digital labelling impacts for vulnerable consumers."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our 185 votes, but the physical-label safeguard for essential safety warnings is non-negotiable. Lock that in and we will hold the line for you through the final vote.",
+   "stance_claim": "FOR",
+   "demand": "Keep essential safety warnings on physical labels; digital labelling must be additional, not a replacement.",
+   "commitment": {
+    "condition": "If the final text keeps essential safety warnings on physical labels",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can move to a conditional yes if you lock in three guarantees: keep nanomaterial notifications and CMR protections in cosmetics fully intact, and add a review clause on digital labelling impacts for vulnerable consumers. Give us that in the compromise package and we will deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep nanomaterial notifications and CMR protections intact, and add a review clause on digital labelling impacts for vulnerable consumers.",
+   "commitment": {
+    "condition": "If those three safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We remain open to a deal, but our two amendments are the floor: fair competition for EU farmers against third-country imports, and exposure-based CMR exemptions for cosmetics. Fold those in and we can move from undecided to support; otherwise our 85 votes stay out.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition and exposure-based CMR exemptions in the final text.",
+   "commitment": {
+    "condition": "If both amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR remains open to genuine simplification that cuts costs for our chemical industry and farmers, but we will not accept a package that hands more power to Brussels or undermines national oversight. Our amendments on fair competition for EU farmers and on exposure-based CMR exemptions are essential — without them, we cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on fair competition for EU farmers and exposure-based CMR exemptions."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our condition is firm: the final text must explicitly guarantee accessible digital labelling and unchanged worker safety protections. Lock those two points into the compromise and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicit guarantees on accessible digital labelling and unchanged worker safety protections in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit guarantees on accessible digital labelling and unchanged worker safety protections.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been consistent and patient: our amendments 102–105 on endocrine disruptors, CMRs, and nanomaterial notifications are the price of our support. Fold them into the package and we will deliver our votes; otherwise we remain against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 102–105 in the final package.",
+   "commitment": {
+    "condition": "If amendments 102–105 are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold the line together. Our amendments on PFAS bans, endocrine disruptors, and transparency are the only way to stop this deregulation from becoming a health disaster. Let's coordinate our red lines and refuse any deal that weakens cosmetics or CMR protections.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on PFAS bans, endocrine disruptors, and transparency, or we vote against.",
+   "commitment": {
+    "condition": "If our amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is unchanged: Am 109 and Am 112 are the price of our support. We have committed FOR on that condition and will not move without them. If you want our 27 votes, put those amendments in the package.",
+   "stance_claim": "FOR",
+   "demand": "Adopt Am 109 and Am 112."
+  },
+  {
+   "round": 7,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Omnibus VI package: it cuts red tape for our chemical industry while our red line on essential safety warnings on physical labels is preserved — deliver our 185 votes.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the compromise package: it preserves nanomaterial notifications and CMR protections in cosmetics, and includes a review clause on digital labelling for vulnerable consumers — a balanced simplification we can support.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: ABSTAIN. \"Our two amendments were ignored; we refuse to endorse a Brussels deregulation package that abandons our farmers and weakens national oversight — abstain.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"ECR abstains: we support real simplification for industry and farmers, but this text fails to secure our red lines on fair competition and exposure-based CMR exemptions, and we will not endorse a Brussels-driven package that undermines national oversight.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Omnibus VI compromise: it delivers real simplification for industry while our red lines on accessible digital labelling and worker safety are preserved in the final text.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this deregulation package: it fails to protect health by omitting our amendments on endocrine disruptors, CMRs, and nanomaterial notifications.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this deregulation package: it guts health protections, weakens cosmetics safety, and ignores our demands for PFAS and endocrine disruptor bans.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 7,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: ABSTAIN. \"Our conditions on proportionate labelling (Am 109) and exposure-based CMR assessments (Am 112) were not met; we cannot endorse a package that fails to protect our industry from disproportionate burdens and unscientific restrictions.\"",
+   "stance_claim": "ABSTAIN"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Omnibus VI package: it cuts red tape for our chemical industry while our red line on essential safety warnings on physical labels is preserved — deliver our 185 votes.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise package: it preserves nanomaterial notifications and CMR protections in cosmetics, and includes a review clause on digital labelling for vulnerable consumers — a balanced simplification we can support.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "ABSTAIN",
+   "whip": "Our two amendments were ignored; we refuse to endorse a Brussels deregulation package that abandons our farmers and weakens national oversight — abstain.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "ECR abstains: we support real simplification for industry and farmers, but this text fails to secure our red lines on fair competition and exposure-based CMR exemptions, and we will not endorse a Brussels-driven package that undermines national oversight.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Omnibus VI compromise: it delivers real simplification for industry while our red lines on accessible digital labelling and worker safety are preserved in the final text.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation package: it fails to protect health by omitting our amendments on endocrine disruptors, CMRs, and nanomaterial notifications.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation package: it guts health protections, weakens cosmetics safety, and ignores our demands for PFAS and endocrine disruptor bans.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "ABSTAIN",
+   "whip": "Our conditions on proportionate labelling (Am 109) and exposure-based CMR assessments (Am 112) were not met; we cannot endorse a package that fails to protect our industry from disproportionate burdens and unscientific restrictions.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 369,
+   "AGAINST": 75,
+   "ABSTENTION": 179
+  },
+  "counts_before_noise": {
+   "FOR": 374,
+   "AGAINST": 92,
+   "ABSTENTION": 157
+  },
+  "seats": 719,
+  "cast": 623,
+  "votes_cast": 444,
+  "uncounted": 96,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 3,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTENTION",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "ABSTENTION"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 15,
+     "AGAINST": 5,
+     "ABSTENTION": 47
+    },
+    "did_not_vote": 14,
+    "line": "ABSTENTION",
+    "off_line_share": 0.29850746268656714,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 156,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 25,
+    "line": "FOR",
+    "off_line_share": 0.025,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 6,
+     "AGAINST": 1,
+     "ABSTENTION": 14
+    },
+    "did_not_vote": 6,
+    "line": "ABSTENTION",
+    "off_line_share": 0.3333333333333333,
+    "big_split": true
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 49,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 13,
+     "AGAINST": 9,
+     "ABSTENTION": 16
+    },
+    "did_not_vote": 8,
+    "line": "ABSTENTION",
+    "off_line_share": 0.5789473684210527,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 15,
+     "AGAINST": 2,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.4,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 1,
+     "ABSTENTION": 74
+    },
+    "did_not_vote": 10,
+    "line": "ABSTENTION",
+    "off_line_share": 0.013333333333333334,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 0,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.029850746268656716,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 99,
+     "AGAINST": 7,
+     "ABSTENTION": 15
+    },
+    "did_not_vote": 14,
+    "line": "FOR",
+    "off_line_share": 0.18181818181818182,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 8,
+   "pre_noise_margin": 13,
+   "for": 369,
+   "for_before_noise": 374
+  },
+  "objectives": [
+   {
+    "id": "no-new-endocrine-ban",
+    "text": "This stays a simplification file: endocrine disruptors keep being handled case by case under the existing restriction procedure, and no automatic ban on them in cosmetics gets written in.",
+    "survives": true
+   },
+   {
+    "id": "nothing-on-pfas",
+    "text": "No PFAS use ban and no CLP-style labelling or declaration duty enters the file; a Commission report on intentionally added PFAS is tolerable.",
+    "survives": true
+   },
+   {
+    "id": "hold-the-derogation-gate",
+    "text": "The committee's rebuilt derogation gate holds: the Commission may grant a derogation case by case, consults stakeholders, and tests alternatives for safety and economic feasibility — the gate is not softened back into a near-automatic pass.",
+    "survives": true
+   },
+   {
+    "id": "keep-tiered-sell-through",
+    "text": "The tiered sell-through clock survives as the committee built it — not cut to a flat three or six months, not stretched to a flat 24/48 months, and no front-of-pack warning duty for products sold during the transition.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "EPP",
+     "round": 6,
+     "commitment": {
+      "condition": "If the final text keeps essential safety warnings on physical labels",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 5,
+     "commitment": {
+      "condition": "If Am 109 and Am 112 are adopted",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 6,
+     "commitment": {
+      "condition": "If amendments 102–105 are included in the final package",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 6,
+     "commitment": {
+      "condition": "If our amendments are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 6,
+     "commitment": {
+      "condition": "If both amendments are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 6,
+     "commitment": {
+      "condition": "If the final text includes explicit guarantees on accessible digital labelling and unchanged worker safety protections.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 6,
+     "commitment": {
+      "condition": "If those three safeguards are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "GUE_NGL"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+GUE_NGL",
+     "exchanges_before": 3
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ESN",
+     "round": 7,
+     "from": "FOR",
+     "to": "ABSTAIN",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTAIN",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "ABSTAIN"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:59:09+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

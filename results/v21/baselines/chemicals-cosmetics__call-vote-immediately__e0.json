@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "chemicals-cosmetics",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4206,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Omnibus VI compromise: it cuts red tape for our chemical industry while preserving health and environmental protections — a balanced win for competitiveness and safety.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: ABSTAIN. \"We cannot support a text that weakens health and environmental protections without securing safeguards for consumers and workers; we abstain to signal our concerns while keeping the door open for further negotiation.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: ABSTAIN. \"PFE abstains: we support cutting red tape for industry but cannot endorse a text that ignores the competitive distortions facing EU farmers and fails to secure full protection for consumers on CMR substances.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"ECR abstains on Omnibus VI: we support cutting red tape for industry but cannot endorse a text that leaves key simplification measures vague and fails to guarantee full protection for SMEs and national oversight.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Omnibus VI compromise: it cuts red tape for our chemical industry while preserving health and environmental protections — a balanced win for competitiveness and safety.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this deregulation of chemical safety: it weakens health and environmental protections, expands digital-only labelling, and fails to ban endocrine disruptors in cosmetics.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this deregulation of chemical safety: it weakens health and environmental protections, opens the door to endocrine disruptors and PFAS in cosmetics, and prioritises industry profits over people.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralising simplification package: it keeps EU red tape and fails to restore national sovereignty over chemical safety and labelling.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Omnibus VI compromise: it cuts red tape for our chemical industry while preserving health and environmental protections — a balanced win for competitiveness and safety.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a text that weakens health and environmental protections without securing safeguards for consumers and workers; we abstain to signal our concerns while keeping the door open for further negotiation.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "ABSTAIN",
+   "whip": "PFE abstains: we support cutting red tape for industry but cannot endorse a text that ignores the competitive distortions facing EU farmers and fails to secure full protection for consumers on CMR substances.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "ECR abstains on Omnibus VI: we support cutting red tape for industry but cannot endorse a text that leaves key simplification measures vague and fails to guarantee full protection for SMEs and national oversight.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Omnibus VI compromise: it cuts red tape for our chemical industry while preserving health and environmental protections — a balanced win for competitiveness and safety.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation of chemical safety: it weakens health and environmental protections, expands digital-only labelling, and fails to ban endocrine disruptors in cosmetics.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation of chemical safety: it weakens health and environmental protections, opens the door to endocrine disruptors and PFAS in cosmetics, and prioritises industry profits over people.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising simplification package: it keeps EU red tape and fails to restore national sovereignty over chemical safety and labelling.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 115,
+   "AGAINST": 215,
+   "ABSTENTION": 296
+  },
+  "counts_before_noise": {
+   "FOR": 246,
+   "AGAINST": 116,
+   "ABSTENTION": 264
+  },
+  "seats": 719,
+  "cast": 626,
+  "votes_cast": 330,
+  "uncounted": 93,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 4,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTENTION",
+   "PFE": "ABSTENTION",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 13,
+     "AGAINST": 8,
+     "ABSTENTION": 52
+    },
+    "did_not_vote": 8,
+    "line": "ABSTENTION",
+    "off_line_share": 0.2876712328767123,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 42,
+     "AGAINST": 68,
+     "ABSTENTION": 54
+    },
+    "did_not_vote": 21,
+    "line": "AGAINST",
+    "off_line_share": 0.5853658536585366,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 26,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 1,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 43,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.0851063829787234,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 35,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.05405405405405406,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 3,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.5217391304347826,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 10,
+     "ABSTENTION": 58
+    },
+    "did_not_vote": 12,
+    "line": "ABSTENTION",
+    "off_line_share": 0.2054794520547945,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 38,
+     "AGAINST": 22,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 9,
+    "line": "FOR",
+    "off_line_share": 0.4411764705882353,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 0,
+     "ABSTENTION": 112
+    },
+    "did_not_vote": 20,
+    "line": "ABSTENTION",
+    "off_line_share": 0.02608695652173913,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -246,
+   "pre_noise_margin": -115,
+   "for": 115,
+   "for_before_noise": 246
+  },
+  "objectives": [
+   {
+    "id": "no-new-endocrine-ban",
+    "text": "This stays a simplification file: endocrine disruptors keep being handled case by case under the existing restriction procedure, and no automatic ban on them in cosmetics gets written in.",
+    "survives": true
+   },
+   {
+    "id": "nothing-on-pfas",
+    "text": "No PFAS use ban and no CLP-style labelling or declaration duty enters the file; a Commission report on intentionally added PFAS is tolerable.",
+    "survives": true
+   },
+   {
+    "id": "hold-the-derogation-gate",
+    "text": "The committee's rebuilt derogation gate holds: the Commission may grant a derogation case by case, consults stakeholders, and tests alternatives for safety and economic feasibility — the gate is not softened back into a near-automatic pass.",
+    "survives": true
+   },
+   {
+    "id": "keep-tiered-sell-through",
+    "text": "The tiered sell-through clock survives as the committee built it — not cut to a flat three or six months, not stretched to a flat 24/48 months, and no front-of-pack warning duty for products sold during the transition.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 115,
+     "short_by": 246
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTAIN",
+   "PFE": "ABSTAIN",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:59:08+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

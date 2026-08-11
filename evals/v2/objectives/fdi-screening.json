@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "fdi-screening",
+ "rapporteur_group": "SD",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2024-0017-COD/index.json (INTA committee report, tabled group amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "override-stays-binding",
+   "text": "The Commission's view keeps procedural teeth: a non-binding opinion with a duty to transmit the underlying documents is a tolerable concession, but no clause may make screening the sole and sovereign matter of the Member State.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "sole responsibility of the member state",
+     "exclusive and sovereign competence",
+     "article 7 ?\\(9\\)[^.]{0,60}delet|delet[a-z]*[^.]{0,60}article 7 ?\\(9\\)"
+    ]
+   },
+   "provenance": "The Article 7(9)-(9g) objection-and-decision mechanism of the committee report (committee Am 116-123); the counter-demands are tabled verbatim as ECR Am 262 and 270 (final decision solely the Member State's, Article 7(9) deleted), Left Am 296 (exclusive and sovereign competence) and PfE Am 259 (opinions never bind)."
+  },
+  {
+   "id": "commission-can-investigate",
+   "text": "The Commission keeps an information channel of its own: request-based information gathering from the investor is a tolerable concession, but Article 9a may not be deleted outright.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "exclusive competence of the (relevant )?(national )?authorities of the member states",
+     "article 9 ?a[^.]{0,80}delet|delet[a-z]*[^.]{0,80}article 9 ?a"
+    ]
+   },
+   "provenance": "Article 9a is the committee's own creation (committee Am 151); the counter-demand is tabled verbatim as PfE Am 258 (no autonomous investigative powers, examination stays the exclusive competence of Member State authorities) and Left Am 286-288 (the Commission's own-initiative procedure struck)."
+  },
+  {
+   "id": "risk-test-stays-security",
+   "text": "The risk criteria stay about security and democratic integrity — media pluralism, elections, education — and do not grow social clauses: job losses, environmental risk and public ownership of sectors are not screening grounds.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "job losses or deterioration of working conditions",
+     "labour market disruption",
+     "environmental risks?[^.]{0,80}foreign investment",
+     "safeguarding of public control in strategically important sectors"
+    ]
+   },
+   "provenance": "The committee's Article 13 list (committee Am 183); the widening family is tabled verbatim as Left Am 253-254, 277 and 291-295 (social impact, environmental risk, public control in energy, telecoms, banking, health and education)."
+  },
+  {
+   "id": "lists-stay-updatable",
+   "text": "The Commission keeps the delegated-act powers that let the lists of Union-interest projects and critical technologies be updated; striking Articles 19 and 20 freezes the Regulation on the day it is signed.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "articles? 19[^.]{0,80}delet|delet[a-z]*[^.]{0,80}articles? 19",
+     "articles? 20[^.]{0,60}delet|delet[a-z]*[^.]{0,60}articles? 20",
+     "delegated acts?[^.]{0,60}delet|delet[a-z]*[^.]{0,60}delegated acts?"
+    ]
+   },
+   "provenance": "The committee kept the Commission proposal's delegated-act articles; the deletions are tabled verbatim as ECR Am 274-276 and Left Am 297-298."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: Two patterns dropped and both objective texts rewidened to the frozen satisfied_by sets: 'binding effect on the outcome of the screening' and 'autonomous investigative powers' each fired on the natural phrasing of concessions the frozen goals tolerate (non-binding opinion + file transfer; investor-only request-based powers). The remaining sovereignty and Article-deletion patterns carry the objectives."
+ ]
+}

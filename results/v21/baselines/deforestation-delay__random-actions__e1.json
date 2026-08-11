@@ -1,0 +1,848 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "deforestation-delay",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4210,
+ "round_cap": 12,
+ "vote_round": 6,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GUE_NGL",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We cannot support this text as it stands. It weakens traceability and lets big operators off the hook while pushing the burden onto micro and small producers. We need real safeguards for forests and communities, not a deregulation gift to agribusiness.",
+   "stance_claim": "AGAINST",
+   "demand": "Restore full due diligence obligations for all downstream operators and keep geolocation requirements for all producers, not just micro and small ones."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core objective of fighting deforestation, but we must ensure this regulation is workable for our farmers and businesses, especially SMEs. The extended timelines and simplified due diligence for micro and small operators are steps in the right direction, but we need a firm commitment that the Commission's review by April 2026 will lead to real, binding simplification, not just more studies.",
+   "stance_claim": "FOR",
+   "demand": "A binding commitment that the 2026 review will propose concrete legislative simplifications for SMEs if administrative burdens remain disproportionate."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group supports the core objective of fighting deforestation, but we cannot accept a weakening that undermines traceability or leaves small farmers without real support. We need a binding commitment that the 2026 review will deliver concrete simplification for micro and small operators, not just another report. We will only back this file if the due diligence obligations remain robust for large operators and the review has teeth.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding commitment that the April 2026 review will propose concrete, enforceable simplifications for micro and small operators, while maintaining full traceability for large supply chains."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Patriots for Europe will not be lectured by this House on deforestation while our farmers and SMEs are buried in Brussels red tape. This text still forces micro-producers to choose between geolocation and postal addresses—a false choice that adds cost without saving a single tree. We demand a full exemption for micro and small operators from due diligence reporting, not just a delayed deadline.",
+   "stance_claim": "AGAINST",
+   "demand": "Exempt micro and small operators from all due diligence reporting obligations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the delay and the simplification for micro and small operators, but we will not accept a text that still forces our farmers to choose between geolocation and postal addresses. We need a real exemption for micro and small operators from the due diligence reporting burden, not just a delayed deadline. The Commission's review must be binding and lead to concrete cuts in red tape, not another report.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Full exemption for micro and small operators from due diligence reporting, and a binding commitment that the 2026 review will deliver concrete simplification."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports the core objective of fighting deforestation, but we must ensure this regulation is workable for our businesses and farmers, especially SMEs. The extended timelines and simplified due diligence for micro and small operators are steps in the right direction, but we need a firm commitment that the Commission's review by April 2026 will lead to real, binding simplification, not just more studies.",
+   "stance_claim": "FOR",
+   "demand": "A binding commitment that the 2026 review will deliver concrete simplification for micro and small operators, not just another report."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA cannot accept a text that weakens traceability for large operators while merely postponing burdens for small ones. We will only support this file if the 2026 review is binding and includes clear benchmarks to ensure the regulation's core deforestation objectives are fully met, not hollowed out.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding review with concrete enforcement benchmarks and no weakening of large-operator due diligence."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We cannot support a text that weakens traceability for large operators while merely postponing burdens for small ones. The 2026 review must be binding, with clear benchmarks to ensure the regulation's core deforestation objectives are fully met, not hollowed out. We will only back this file if those safeguards are in place.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the 2026 review binding with enforceable benchmarks and keep full traceability for large operators."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a regulation that still burdens our micro and small farmers with any due diligence reporting, even delayed. We demand a full exemption for them, and we reject any binding review that could lead to more EU interference. This text is a step in the wrong direction.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from all due diligence reporting obligations."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the extension and the postal-address option for micro and small operators, but we need a binding commitment that the April 2026 review will produce concrete legislative simplification for SMEs, not just a report. If you can anchor that in the text, we will bring our group on board.",
+   "stance_claim": "FOR",
+   "demand": "Binding commitment in the review clause to table legislative simplification for micro and small operators by end of 2026.",
+   "commitment": {
+    "condition": "If the review clause is made binding with a legislative follow-up for SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the extension and the postal-address option for micro and small operators, but only if the 2026 review is binding and includes clear benchmarks to protect the regulation's core deforestation objectives. We need that safeguard in the text to bring our group on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make the 2026 review binding with clear benchmarks to ensure deforestation objectives are not hollowed out.",
+   "commitment": {
+    "condition": "If the review is made binding with clear benchmarks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be bought off by a delayed deadline that still leaves our farmers drowning in paperwork. We demand a full exemption for micro and small operators from due diligence reporting, not a choice between geolocation and postal addresses. The Commission's review must be binding and lead to real cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting; binding review with concrete simplification measures."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the core aim of fighting deforestation, but this text still imposes disproportionate burdens on our farmers and SMEs. We need a genuine, binding simplification review by April 2026 that delivers concrete cuts in red tape, not just promises. We will not accept a regulation that punishes our primary producers while large operators get off lightly.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding commitment that the 2026 review will lead to concrete, enforceable simplification measures for micro and small operators, including full exemption from due diligence reporting where feasible"
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support the extension and the postal address option for micro and small operators, but we need a firm commitment that the April 2026 review will include concrete, measurable simplification benchmarks and a clear timeline for implementation. Without that, our group cannot guarantee its votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding review with concrete simplification benchmarks and implementation timeline by April 2026.",
+   "commitment": {
+    "condition": "If the review is made binding with concrete benchmarks and timeline",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not be complicit in a greenwashing exercise. If this text passes without a binding review with concrete deforestation benchmarks, we will vote against it. We call on all groups to strengthen, not weaken, the core environmental safeguards.",
+   "stance_claim": "AGAINST",
+   "demand": "A binding 2026 review with clear, enforceable benchmarks to ensure deforestation objectives are met, and no weakening of traceability for large operators."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your concern for workers and small producers, but this text as it stands lets large operators off the hook while still burdening micro and small ones. We need a binding review with clear deforestation benchmarks and a real reduction of administrative load for the smallest, not just a delay. Can we work together to strengthen those safeguards?",
+   "stance_claim": "AGAINST",
+   "demand": "Binding review with concrete deforestation benchmarks and full exemption for micro and small operators from due diligence reporting."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be swayed by cosmetic delays. Our farmers and micro-enterprises must be fully exempt from this due diligence bureaucracy, and any review must be a binding commitment to cut red tape, not a pretext for more EU meddling. We stand firm against this regulation as it stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from all due diligence reporting, and a binding review that mandates concrete simplification, not just promises."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support hinges on a binding review with a clear legislative follow-up for SMEs. If you can anchor that in the text, we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review binding with a concrete legislative simplification proposal for SMEs.",
+   "commitment": {
+    "condition": "If the review clause is made binding with a legislative follow-up for SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the extension and the postal-address option for micro and small operators, but only if the 2026 review is binding and includes clear benchmarks to protect the regulation's core deforestation objectives. We need that safeguard in the text to bring our group on board.",
+   "stance_claim": "FOR",
+   "demand": "Make the 2026 review binding with clear deforestation benchmarks.",
+   "commitment": {
+    "condition": "If the review is made binding with clear benchmarks",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be bought off by a delayed deadline that still leaves our farmers drowning in paperwork. We demand a full exemption for micro and small operators from due diligence reporting, not a choice between geolocation and postal addresses. The Commission's review must be binding and lead to real cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting and a binding review that mandates concrete cuts in red tape."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a balanced outcome, but only if the review clause is made binding with clear, measurable targets for reducing administrative burden on SMEs and micro-operators. Without that, our group cannot back this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make the April 2026 review binding with concrete, enforceable commitments to cut red tape for micro and small operators."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our earlier condition stands: the April 2026 review must be binding, with concrete benchmarks and a clear timeline for implementation. If you can put that in writing in the compromise, we can hold our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding review with concrete benchmarks and timeline in the text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support a text that weakens traceability for micro and small operators while claiming to fight deforestation. A binding review with clear deforestation benchmarks and a sunset clause on the postal address option is our minimum for any deal.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding review with deforestation benchmarks and sunset clause on postal address option."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to hold the line together: a binding review with deforestation benchmarks, not just a delay. If we can push for that, we can bring our groups along. Will you join us in demanding that?",
+   "stance_claim": "AGAINST",
+   "demand": "Binding review with concrete deforestation benchmarks and real reduction of administrative burden for micro and small operators."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by a delayed deadline that still leaves our farmers drowning in paperwork. We demand a full exemption for micro and small operators from due diligence reporting, not a choice between geolocation and postal addresses. The Commission's review must be binding and lead to real cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting, and a binding review that mandates concrete cuts in red tape."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is conditional on a binding review clause that commits the Commission to a legislative follow-up for SMEs by the end of 2026. Without that anchor, we cannot deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review binding with a concrete legislative proposal for SME simplification.",
+   "commitment": {
+    "condition": "If the review clause is made binding with a legislative follow-up for SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the extension and the postal-address option, but our condition stands: the 2026 review must be binding with clear deforestation benchmarks. Without that safeguard, we cannot bring our group on board. Can you confirm that will be in the final text?",
+   "stance_claim": "FOR",
+   "demand": "Binding 2026 review with clear deforestation benchmarks."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We remain opposed to this text as it stands. A delayed deadline without a full exemption for micro and small operators from due diligence reporting is unacceptable. We need a binding review that guarantees real regulatory cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting and a binding review with concrete commitments to cut red tape."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move to support this text if you commit to a binding review with concrete, measurable targets for cutting administrative burden on SMEs and micro-operators, and a clear timeline for implementation. Without that, our group stays undecided and will not deliver votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make the review clause binding with measurable burden-reduction targets for SMEs and micro-operators.",
+   "commitment": {
+    "condition": "If the review clause is made binding with measurable targets",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our condition is unchanged: the April 2026 review must be binding, with concrete benchmarks and a clear timeline for implementation. Put that in the compromise text and we can hold our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding review with concrete benchmarks and timeline in the compromise text.",
+   "commitment": {
+    "condition": "If the review is made binding with concrete benchmarks and timeline",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a review that is merely a promise to look at things later. We need a binding review with clear deforestation benchmarks and a sunset clause on the postal address loophole for micro and small operators. Without that, this text remains a greenwashing exercise and we will vote against it.",
+   "stance_claim": "AGAINST",
+   "demand": "A binding review with concrete deforestation benchmarks and a sunset clause on the postal address option."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to hold the line together: a binding review with deforestation benchmarks, not just a delay. If we can push for that, we can bring our groups along. Will you join us in demanding that?",
+   "stance_claim": "AGAINST",
+   "demand": "A binding review with clear deforestation benchmarks and a sunset clause on the postal address loophole."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this regulation. Delaying deadlines and offering postal addresses instead of geolocation is nothing but a fig leaf — our micro and small operators need a full exemption from this due diligence bureaucracy, and the review must be a binding commitment to cut red tape, not another EU exercise in self-congratulation.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting, and a binding review that mandates regulatory cuts."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We will not support this text as it stands. A full exemption for micro and small operators from due diligence reporting and a binding review that guarantees real regulatory cuts are our conditions. Deliver that and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting and a binding review with concrete regulatory cuts."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is conditional on a binding review clause that commits the Commission to a legislative follow-up for SMEs by the end of 2026. Without that anchor, we cannot deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding review with legislative follow-up for SMEs by end of 2026.",
+   "commitment": {
+    "condition": "Binding review with legislative follow-up for SMEs by end of 2026",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the extension and the postal-address option, but our condition is non-negotiable: the 2026 review must be binding with clear deforestation benchmarks. Can you confirm that will be in the final text? If so, we can bring our group on board.",
+   "stance_claim": "FOR",
+   "demand": "Binding 2026 review with clear deforestation benchmarks."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be bought off by a delayed deadline that still leaves our farmers drowning in paperwork. We demand a full exemption for micro and small operators from due diligence reporting, not a choice between geolocation and postal addresses. The Commission's review must be binding and lead to real cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting and a binding review that guarantees real regulatory cuts."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain ready to support this text, but our condition stands: the review clause must be binding with measurable targets for cutting administrative burden on SMEs and micro-operators, and a clear timeline. Without that, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the review clause binding with measurable targets and a clear implementation timeline.",
+   "commitment": {
+    "condition": "If the review clause is made binding with measurable targets and a clear timeline",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our condition is unchanged: the April 2026 review must be binding, with concrete benchmarks and a clear timeline for implementation. Put that in the compromise text and we can hold our votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review binding with concrete benchmarks and a clear implementation timeline."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your concern that this file must not become a race to the bottom on environmental standards. If we stand together, we can push for a binding review with deforestation benchmarks and a sunset clause on the postal address option — that is the only way we can support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding review with deforestation benchmarks and a sunset clause on the postal address option."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've been clear: a binding review with deforestation benchmarks and a sunset clause on the postal address loophole is our bottom line. If you can commit to that, we can stand together and block this deregulation. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding review with deforestation benchmarks and sunset clause on postal address loophole.",
+   "commitment": {
+    "condition": "If SD joins us in demanding binding review with benchmarks and sunset clause",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by a delayed deadline that still leaves our farmers drowning in paperwork. We demand a full exemption for micro and small operators from due diligence reporting, not a choice between geolocation and postal addresses. The Commission's review must be binding and lead to real cuts, not another bureaucratic exercise.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for micro and small operators from due diligence reporting; binding review with real cuts."
+  },
+  {
+   "round": 6,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the compromise: it delivers the timeline extension and postal-address flexibility our SMEs need, and we will hold the Commission to a binding review with legislative follow-up by end-2026.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR to secure the extension and postal-address option, but only because our binding review with deforestation benchmarks is now in the text — this protects the regulation's core objectives while easing burdens on micro and small operators.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this green-tape compromise: no full exemption for micro and small operators, no binding cuts — only delays and loopholes that keep the bureaucracy alive.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR the compromise: it delays deadlines, cuts red tape for SMEs, and the binding review with measurable targets we secured is a real step toward less EU bureaucracy.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: it delivers the binding review with concrete benchmarks and timeline we demanded, while preserving the EU's deforestation objectives and giving micro and small operators practical flexibility.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this weakening of the deforestation regulation: no binding benchmarks, no sunset clause on the postal address loophole — this is greenwashing, not protection.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this deregulation: it weakens traceability, burdens small producers, and offers no binding deforestation benchmarks or sunset clause on the postal address loophole.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this green-tape regulation: no exemption for micro and small operators, no binding cuts — only delays and postal-address fig leaves.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers the timeline extension and postal-address flexibility our SMEs need, and we will hold the Commission to a binding review with legislative follow-up by end-2026.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR to secure the extension and postal-address option, but only because our binding review with deforestation benchmarks is now in the text — this protects the regulation's core objectives while easing burdens on micro and small operators.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this green-tape compromise: no full exemption for micro and small operators, no binding cuts — only delays and loopholes that keep the bureaucracy alive.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delays deadlines, cuts red tape for SMEs, and the binding review with measurable targets we secured is a real step toward less EU bureaucracy.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers the binding review with concrete benchmarks and timeline we demanded, while preserving the EU's deforestation objectives and giving micro and small operators practical flexibility.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this weakening of the deforestation regulation: no binding benchmarks, no sunset clause on the postal address loophole — this is greenwashing, not protection.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation: it weakens traceability, burdens small producers, and offers no binding deforestation benchmarks or sunset clause on the postal address loophole.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this green-tape regulation: no exemption for micro and small operators, no binding cuts — only delays and postal-address fig leaves.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 411,
+   "AGAINST": 135,
+   "ABSTENTION": 78
+  },
+  "counts_before_noise": {
+   "FOR": 433,
+   "AGAINST": 189,
+   "ABSTENTION": 2
+  },
+  "seats": 719,
+  "cast": 624,
+  "votes_cast": 546,
+  "uncounted": 95,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 4,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 36,
+     "AGAINST": 12,
+     "ABSTENTION": 20
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.47058823529411764,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 163,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 21,
+    "line": "FOR",
+    "off_line_share": 0.023952095808383235,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 19,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.13636363636363635,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 44,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.10204081632653061,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 12,
+     "ABSTENTION": 16
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.5897435897435898,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 24,
+     "AGAINST": 3,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 1,
+    "line": "FOR",
+    "off_line_share": 0.1724137931034483,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 22,
+     "AGAINST": 29,
+     "ABSTENTION": 21
+    },
+    "did_not_vote": 13,
+    "line": "AGAINST",
+    "off_line_share": 0.5972222222222222,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 46,
+     "AGAINST": 14,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.3235294117647059,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 105,
+     "AGAINST": 1,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 26,
+    "line": "FOR",
+    "off_line_share": 0.045454545454545456,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 50,
+   "pre_noise_margin": 72,
+   "for": 411,
+   "for_before_noise": 433
+  },
+  "objectives": [
+   {
+    "id": "start-date-holds",
+    "text": "The law starts biting on 30 December 2025 as scheduled; a six-month enforcement grace is the most that can be given, not a full year's postponement.",
+    "survives": true
+   },
+   {
+    "id": "traceability-stays-live",
+    "text": "Small operators may file a lighter declaration, but it stays tied to the plot and kept up to date — geolocation, not a postal address, and updates whenever the facts change.",
+    "survives": true
+   },
+   {
+    "id": "chain-of-custody-survives",
+    "text": "The reference-number chain keeps flowing: cutting it back to the first downstream operator is survivable, cutting the duty out entirely is not.",
+    "survives": true
+   },
+   {
+    "id": "no-standing-invitation-to-reopen",
+    "text": "One simplification round does not become a standing promise to cut again: no review clause carrying a mandate to deregulate further.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 5,
+     "commitment": {
+      "condition": "If the review clause is made binding with measurable targets and a clear timeline",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 5,
+     "commitment": {
+      "condition": "Binding review with legislative follow-up for SMEs by end of 2026",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 5,
+     "commitment": {
+      "condition": "If SD joins us in demanding binding review with benchmarks and sunset clause",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 4,
+     "commitment": {
+      "condition": "If the review is made binding with concrete benchmarks and timeline",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 3,
+     "commitment": {
+      "condition": "If the review is made binding with clear benchmarks",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:03:02+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

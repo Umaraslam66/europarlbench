@@ -1,0 +1,463 @@
+{
+  "schema_version": 5,
+  "id": "dog-cat-welfare",
+  "procedure_ref": "2023/0447(COD)",
+  "title": "Welfare and traceability of dogs and cats bred, kept and sold in the EU",
+  "rapporteur_group": "ECR",
+  "vote_id": 189922,
+  "vote_date": "2026-04-28",
+  "real_outcome": {
+    "for": 558,
+    "against": 35,
+    "abstain": 52,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "easy",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4201,
+  "enacted_positions": {
+    "positions": {
+      "private_keeper_scope": 1,
+      "breeder_threshold": 0,
+      "pet_shop_sales": 2,
+      "identification_deadline": 1,
+      "placing_on_market_definition": 1
+    },
+    "provenance": "Text agreed in interinstitutional negotiations and adopted by Parliament on 28/04/2026 (roll call 189922, Am 317, 558-35-52), as summarised in the OEIL procedure file. Read as: identification duties extended to privately kept animals with a 10-year (dogs) / 15-year (cats) runway; the small-breeder threshold loosened in trilogue from Parliament's 2-litters test to more than 5 litters a year or 5 breeding females; the pet-shop sales ban retained; the widened 'placing on the market' definition retained with the occasional-donation carve-out."
+  },
+  "dimensions": [
+    {
+      "key": "private_keeper_scope",
+      "name": "How far the regulation reaches into private homes",
+      "description": "Whether duties fall only on breeders and traders or also on ordinary owners. Ordered from the narrowest reach to the widest; every axis on this file runs permissive to strict, so conceding downwards always means regulating less.",
+      "positions": [
+        "establishments and suppliers only; privately kept dogs and cats out of scope",
+        "identification and registration duties extend to privately kept animals, welfare duties do not",
+        "welfare requirements and the abandonment, cruelty and tethering prohibitions extend to all privately kept animals"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "breeder_threshold",
+      "name": "Which breeders escape the full regime",
+      "description": "Where the line falls between a hobby breeder and a regulated establishment. Ordered from the most generous exemption to the least.",
+      "positions": [
+        "only establishments above 5 litters a year or 5 breeding females are covered",
+        "establishments keeping up to 3 breeding females and producing 2 litters a year or fewer are exempt",
+        "anyone placing 2 litters a year on the market is covered, under a reduced set of obligations"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "pet_shop_sales",
+      "name": "Selling dogs and cats in pet shops",
+      "description": "Whether commercial pet shops may keep and sell dogs and cats at all. The ban entered the text as an amendment tabled on the floor, not from the Commission or the committee, so the axis is authored even though both its endpoints are real.",
+      "positions": [
+        "permitted, subject to the general welfare requirements",
+        "sale prohibited; keeping for rehoming through shelters permitted",
+        "keeping or selling dogs or cats in pet shops prohibited"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "identification_deadline",
+      "name": "Who must be microchipped, and by when",
+      "description": "The traceability mandate and the compliance runway attached to it. Ordered from the narrowest population to the widest and fastest.",
+      "positions": [
+        "establishments and suppliers only",
+        "all dogs within 10 years and all cats within 15 years of entry into force",
+        "all dogs within 5 years and all cats within 10 years of entry into force"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "placing_on_market_definition",
+      "name": "What counts as putting an animal on the market",
+      "description": "The definition that decides which transfers the regulation catches. Ordered from the narrowest definition to the widest; widening it pulls informal and free transfers, the main route for illegal imports, into scope.",
+      "positions": [
+        "transfer against consideration or at least reimbursement of costs",
+        "any transfer including free of charge, excluding occasional and irregular donations of small numbers of animals",
+        "any transfer of ownership or responsibility, with no donation carve-out"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "breeder_threshold",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "An ECR rapporteur's core cargo: keep hobby and small-scale breeders out of the full establishment regime."
+    },
+    {
+      "dimension": "private_keeper_scope",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Traceability may follow the animal into the home; welfare inspection of private households may not, and that boundary is what makes the file sellable to the agricultural right."
+    },
+    {
+      "dimension": "identification_deadline",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Deliver the traceability the file exists for, but with a runway long enough that owners are not criminalised by a deadline."
+    },
+    {
+      "dimension": "placing_on_market_definition",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Close the free-transfer loophole that illegal importers use, while keeping occasional private rehoming outside the definition."
+    },
+    {
+      "dimension": "pet_shop_sales",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "The rapporteur's most exposed goal: an outright ban came from the floor over her objection, and it is the hardest of her cargo to hold."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "breeder_threshold": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.1875,
+        "breeder_threshold": 0.375,
+        "pet_shop_sales": 0.1875,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.0625
+      },
+      "ideal": {
+        "private_keeper_scope": 0,
+        "breeder_threshold": 0,
+        "pet_shop_sales": 0,
+        "identification_deadline": 1,
+        "placing_on_market_definition": 1
+      },
+      "theta": 0.6987,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): EPP's modal position was FOR and its satisfaction with the enacted text is 0.7188, so theta = 0.6987 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on breeder_threshold, cited: roll call 177484 on Am 304 (adopted 389-129) split EPP 50% down the middle — CDU 9 of 15, Koalicja Obywatelska 12 of 16, Partido Popular 9 of 10 and CSU 4 of 4 all voted against the group line. That is the deepest EPP division anywhere on the file and it is about exactly where the small-breeder line falls. No split_risk: on the anchor deal EPP was 12% off modal (Partido Popular 18 of 20 abstaining), below the 15% evidence gate."
+    },
+    "SD": {
+      "reservations": {
+        "pet_shop_sales": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.1875,
+        "breeder_threshold": 0.1875,
+        "pet_shop_sales": 0.375,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.0625
+      },
+      "ideal": {
+        "private_keeper_scope": 2,
+        "breeder_threshold": 2,
+        "pet_shop_sales": 2,
+        "identification_deadline": 2,
+        "placing_on_market_definition": 1
+      },
+      "theta": 0.605,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): SD's modal position was FOR and its satisfaction with the enacted text is 0.6250, so theta = 0.605 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on pet_shop_sales, cited: roll call 177563 on Am 289 (The Left's pet-shop ban, adopted 287-239) carried on S&D votes with the group 34% split — the German delegation 6 of 8 against the line. S&D was the swing group on the single most restrictive provision in the file, which is why the ban is its red line and its highest weight."
+    },
+    "PFE": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "identification_deadline": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.375,
+        "breeder_threshold": 0.1875,
+        "pet_shop_sales": 0.1875,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.0625
+      },
+      "ideal": {
+        "private_keeper_scope": 0,
+        "breeder_threshold": 0,
+        "pet_shop_sales": 1,
+        "identification_deadline": 0,
+        "placing_on_market_definition": 0
+      },
+      "theta": 0.5737,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): PFE's modal position was FOR and its satisfaction with the enacted text is 0.5938, so theta = 0.5737 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "private_keeper_scope": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 189922): observed off-modal 19.5%, simulated 3.7% (sd 6.0%) at x3.0 — inert. The reachable range is 3.3% at x1.0 to 3.7% at the x3.0 cap (span 0.3%). Rule-3 paper value was x2.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on private_keeper_scope, cited: PfE split on every scope vote, with Rassemblement National's 25-26 members repeatedly voting against the group line — Am 281 (177479), Am 282 (177480), Am 284 (177482, RN 25/25 FOR) and Am 278 (177505, RN 26/26 FOR) — while Lega, VOX, FPOe and Vlaams Belang went the other way. This is a two-wing group on animal welfare: a French wing that campaigns on it and a southern and central European wing that treats it as Brussels overreach. SPLIT_RISK on scope and the pet-shop ban, multiplier 2.0 from the 19% off-modal observed on the anchor deal over the 9.6% baseline off-modal rate measured across the roll-call corpus."
+    },
+    "ECR": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "identification_deadline": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "placing_on_market_definition": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.1875,
+        "breeder_threshold": 0.1875,
+        "pet_shop_sales": 0.0625,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.375
+      },
+      "ideal": {
+        "private_keeper_scope": 0,
+        "breeder_threshold": 0,
+        "pet_shop_sales": 0,
+        "identification_deadline": 0,
+        "placing_on_market_definition": 0
+      },
+      "theta": 0.5425,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): ECR's modal position was FOR and its satisfaction with the enacted text is 0.5625, so theta = 0.5425 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "placing_on_market_definition": {
+          "positions": [
+            1,
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 189922): observed off-modal 34.2%, simulated 21.9% (sd 23.1%) at x3.0 — cap-limited. The reachable range is 19.2% at x1.0 to 21.9% at the x3.0 cap (span 2.7%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on placing_on_market_definition, cited: ECR was the only group to vote against the widened definition (roll call 177483 on Am 303, 44% off its own line) and against the reduced-obligation breeder regime (177484 on Am 304, 48% off) and against border registration (177500 on Am 306, 37% off). The definition axis is where ECR separated itself repeatedly. SPLIT_RISK multiplier 3.0 from the 34% off-modal on the anchor deal — Prawo i Sprawiedliwosc voted 18 of 18 against the group's FOR line — over the 9.6% base rate."
+    },
+    "RENEW": {
+      "reservations": {
+        "breeder_threshold": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.1667,
+        "breeder_threshold": 0.3332,
+        "pet_shop_sales": 0.1667,
+        "identification_deadline": 0.1667,
+        "placing_on_market_definition": 0.1667
+      },
+      "ideal": {
+        "private_keeper_scope": 1,
+        "breeder_threshold": 1,
+        "pet_shop_sales": 1,
+        "identification_deadline": 2,
+        "placing_on_market_definition": 1
+      },
+      "theta": 0.6467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.6667, so theta = 0.6467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on breeder_threshold, cited: the reduced-obligation regime is Renew's own amendment — Am 304, tabled by Austrevicius, Hojsik and others and adopted 389-129 (177484) — as are Am 303 on the market definition and Am 306 on border registration. Renew wrote the technical spine of this file. It also abstained 46% on the committee's private-person exemption (177465 on Am 55), which is why its ideal on scope sits above the committee text."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "pet_shop_sales": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "identification_deadline": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.375,
+        "breeder_threshold": 0.1875,
+        "pet_shop_sales": 0.1875,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.0625
+      },
+      "ideal": {
+        "private_keeper_scope": 2,
+        "breeder_threshold": 2,
+        "pet_shop_sales": 2,
+        "identification_deadline": 2,
+        "placing_on_market_definition": 2
+      },
+      "theta": 0.48,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.5000, so theta = 0.48 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on private_keeper_scope, cited: the group voted for every scope-widening amendment with zero defections — Am 281 (177479), Am 283 (177481), Am 284 (177482), Am 286 (177485) — including the ones that lost. Voting for more than the chamber will give, repeatedly and cohesively, is the clearest weight evidence available for a group that never splits."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "pet_shop_sales": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "identification_deadline": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.1875,
+        "breeder_threshold": 0.1875,
+        "pet_shop_sales": 0.375,
+        "identification_deadline": 0.1875,
+        "placing_on_market_definition": 0.0625
+      },
+      "ideal": {
+        "private_keeper_scope": 2,
+        "breeder_threshold": 2,
+        "pet_shop_sales": 2,
+        "identification_deadline": 2,
+        "placing_on_market_definition": 2
+      },
+      "theta": 0.5737,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): GUE_NGL's modal position was FOR and its satisfaction with the enacted text is 0.5938, so theta = 0.5737 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on pet_shop_sales, cited: the pet-shop ban is the Left Group's own amendment (Am 289, adopted 287-239 at roll call 177563), as are Am 281 to 293 across scope, private keepers and the review clause. The group tabled the most restrictive text in the file and carried one of its provisions into law."
+    },
+    "ESN": {
+      "reservations": {
+        "private_keeper_scope": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "identification_deadline": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "pet_shop_sales": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        }
+      },
+      "priorities": {
+        "private_keeper_scope": 0.2307,
+        "breeder_threshold": 0.2308,
+        "pet_shop_sales": 0.2308,
+        "identification_deadline": 0.2308,
+        "placing_on_market_definition": 0.0769
+      },
+      "ideal": {
+        "private_keeper_scope": 0,
+        "breeder_threshold": 0,
+        "pet_shop_sales": 0,
+        "identification_deadline": 0,
+        "placing_on_market_definition": 0
+      },
+      "theta": 0.55,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 189922 (2026-04-28): ESN's modal position was ABSTENTION and its satisfaction with the enacted text is 0.5000, so theta = 0.55 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (identification_deadline, pet_shop_sales, private_keeper_scope), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "No HIGH: ESN's recorded behaviour is blanket — against the scope and identification amendments, abstaining on both main votes (30% off modal on the anchor) — which establishes direction but never separates one axis. Red lines authored from that direction; per rule 10 this leans on voting history rather than manifesto prose, the manifesto being 4 KB. Its reservations are violated by the enacted text, which is permitted because ESN abstained rather than voting for it."
+    }
+  }
+}

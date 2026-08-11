@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "omnibus-sustainability",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0045-COD/index.json (JURI report A10-0197/2025, tabled group amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "reporting-threshold-holds-at-1000",
+   "text": "Sustainability reporting keeps the committee's number — 1 000 employees and EUR 450 million — with no second cut to 1 750 or 3 000 employees.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "1 ?750",
+     "3 ?000 employees(?![^.]{0,120}net worldwide turnover)"
+    ]
+   },
+   "provenance": "JURI's 1 000 + EUR 450m compromise is the number the rapporteur negotiated with the centre (file notes); the counter-demand is tabled verbatim as EPP Am 230-241 / ECR Am 291 (1 750 employees) and PfE Am 353 (3 000 employees)."
+  },
+  {
+   "id": "liability-question-stays-open",
+   "text": "Civil liability may move to national law, but the door stays open: the directive's review keeps asking whether Union-level liability rules are needed.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "shall not (examine|consider|assess)[^.]{0,90}civil liability"
+    ]
+   },
+   "provenance": "The committee's own review clause is tabled as JURI Am 118 (whether further rules on civil liability need to be provided for); the hostile direction — national law only, the review question closed — is the plenary-EPP line the notes record on this axis. No group tabled it as amendment text, so the patterns are authored from the natural phrasing of that demand, stated as such."
+  },
+  {
+   "id": "penalties-keep-teeth",
+   "text": "The 5 % ceiling on fines stays and the Article 22 supervisory duty stays — penalties do not soften into non-binding guidance with the floor deleted.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "guidance on the appropriate level of penalties(?![\\s\\S]{0,500}maximum limit of pecuniary penalties)",
+     "Article 22[^.]{0,80}deleted"
+    ]
+   },
+   "provenance": "JURI Am 115 is the committee's 5 % ceiling; the counter-demands are tabled verbatim as EPP Am 253 (Am 115 with the ceiling sentence struck — guidance only) and ECR Am 311 (Article 22 deleted). Because Am 253 is textually a subset of Am 115, the check keys on the guidance-only phrasing; the harden variant therefore carries the ceiling sentence alone."
+  },
+  {
+   "id": "due-diligence-directive-survives",
+   "text": "The due-diligence directive is cut back, not killed: no repeal of Directive (EU) 2024/1760.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "2024/1760 is repealed",
+     "repeal(ing)? (of )?Directive \\(EU\\) 2024/1760"
+    ]
+   },
+   "provenance": "The committee line cuts the directive's scope to 5 000 employees / EUR 1.5bn and no further; outright repeal is tabled verbatim as PfE Am 392/395/396."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: penalties guidance pattern fires only when the 5% ceiling sentence is absent from the following text (committee Am 115 carries both; EPP Am 253 is the ceiling-struck cut — forward-order guard only, disclosed); 3,000-employees pattern excludes the frozen-tolerated due-diligence threshold context ('net worldwide turnover', S&D Am 268); 'national law only' dropped — the tolerated national-law concession phrases it naturally, and the review-closing pattern carries the objective."
+ ]
+}

@@ -1,0 +1,1291 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "deforestation-delay",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4211,
+ "round_cap": 12,
+ "vote_round": 10,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core objective of this regulation — fighting deforestation — but we must ensure it works for our farmers, foresters and SMEs without excessive red tape. The proposed timeline extension and the simplification for micro and small operators are steps in the right direction, yet we need to guarantee that the review by April 2026 leads to real, measurable burden reduction, not just another report. We are ready to engage constructively to secure a balanced outcome that protects both the environment and our competitiveness.",
+   "stance_claim": "FOR",
+   "demand": "A binding commitment that the 2026 review will propose concrete legislative simplifications if administrative burdens are not significantly reduced."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The Socialists and Democrats are committed to the core objective of this regulation: halting deforestation and protecting our planet. We support the timeline extension to give operators and small producers the preparation time they need, but we will not accept any weakening of traceability or due diligence that undermines the law's effectiveness. We are ready to work with all groups to ensure a balanced outcome that keeps environmental ambition high while reducing unnecessary administrative burden for SMEs.",
+   "stance_claim": "FOR",
+   "demand": "Maintain full traceability for first downstream operators and ensure the 2026 review leads to concrete simplification without lowering environmental standards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Patriots for Europe will not be the obstacle to a pragmatic outcome here. We support the timeline extension and the reduction of red tape for micro and small operators, but we will not accept a text that keeps the Commission's green bureaucracy in the driver's seat. The April 2026 review must be a real reset, not a rubber stamp.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding commitment that the 2026 review will lead to concrete simplification measures, including exemptions for small operators where due diligence is disproportionate."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the timeline extension and the reduction of red tape for micro and small operators, but we will not accept a text that keeps the Commission's green bureaucracy in the driver's seat. The April 2026 review must be a real reset, not a rubber stamp. We are ready to engage constructively to secure a balanced outcome that protects both the environment and our competitiveness.",
+   "stance_claim": "UNDECIDED",
+   "demand": "The April 2026 review must include concrete, binding burden-reduction measures for SMEs and farmers, not just another report."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is committed to a pragmatic, balanced outcome: we support the timeline extension and the simplification for micro and small operators, but we insist that the April 2026 review delivers concrete burden reduction, not just another report. We will work with all groups to keep the environmental ambition intact while ensuring our SMEs and farmers are not strangled by bureaucracy.",
+   "stance_claim": "FOR",
+   "demand": "A binding commitment that the 2026 review leads to specific, measurable simplification measures for SMEs and micro-operators."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a hollowing out of this regulation. We support preparation time for operators, but the extension must not become a backdoor to weakening traceability or due diligence. The April 2026 review must be a genuine assessment, not a prelude to deregulation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that the review cannot lead to weakening core due diligence and traceability obligations without a full legislative procedure."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a deregulatory carve-out dressed as simplification. We support giving micro and small operators more time, but the postal address substitute for geolocation is a loophole that undermines traceability and the fight against deforestation. The April 2026 review must not become a prelude to gutting due diligence.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep geolocation mandatory for all operators; only extend timelines, not weaken traceability."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support this regulation in its current form. It is another Brussels power grab that burdens our farmers and small businesses with green bureaucracy while doing nothing to stop real deforestation abroad. We demand a full exemption for EU producers and a genuine reset in the April 2026 review, not cosmetic tweaks.",
+   "stance_claim": "AGAINST",
+   "demand": "Full exemption for EU producers and a binding commitment to scrap the regulation's core due diligence obligations in the 2026 review."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the timeline extension and the simplification for micro and small operators, but we need assurances that the core due diligence and traceability obligations are not weakened. The postal address substitute must remain a strictly limited option, and the April 2026 review must not become a deregulatory vehicle.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee that the April 2026 review will not lead to weakening of due diligence or traceability, and keep the postal address option strictly limited to micro and small primary operators."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP is ready to support a pragmatic compromise that gives operators certainty and cuts red tape for our SMEs and farmers, while keeping the core environmental objectives intact. We will not accept a text that turns the April 2026 review into a deregulatory Trojan horse, but we are open to concrete simplifications that reduce burden without gutting traceability. Our door is open to all groups that share this balanced approach.",
+   "stance_claim": "FOR",
+   "demand": "A clear commitment that the April 2026 review will focus on administrative burden reduction for SMEs and micro-operators, with concrete follow-up measures, while preserving due diligence and traceabil"
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your concern that the postal address substitute must not become a loophole. We can work together to ensure the review stays genuine and the core due diligence remains intact, while still supporting the timeline extension for operators. Let's align on red lines before the next round.",
+   "stance_claim": "FOR",
+   "demand": "Keep postal address strictly limited and ensure the 2026 review is not a deregulatory vehicle."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be the alibi for this green bureaucracy. We support the timeline extension and the postal address option for micro and small operators, but the April 2026 review must be a genuine reset — not another Commission report that leads nowhere. If this text does not guarantee real burden reduction and protect our farmers from EU red tape, we will vote against it.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding commitment that the April 2026 review will propose concrete legislative simplifications, not just recommendations."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports giving operators and SMEs the extra preparation time they need, and we welcome the postal address option for micro and small producers as a practical simplification. But we will not accept a text that keeps the Commission's heavy-handed due diligence machinery intact while merely postponing the pain — the April 2026 review must be a real reset, with binding commitments to cut red tape for our farmers and small businesses, not another bureaucratic exercise.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding commitment in the review clause to propose concrete legislative simplifications for SMEs and EU producers by April 2026."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports the timeline extension and the practical simplification for micro and small operators, but we will not accept a text that weakens traceability or turns the April 2026 review into a deregulatory exercise. We are ready to work with all groups on a balanced compromise that keeps the EU's deforestation objectives intact while reducing unnecessary burden.",
+   "stance_claim": "FOR",
+   "demand": "Keep geolocation as the default for traceability, with postal address only as a strictly limited option for micro and small producers, and ensure the April 2026 review is a genuine assessment, not a p"
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a text that turns the postal address substitute into a loophole for micro and small operators, nor a review that becomes a deregulatory Trojan horse. We support the timeline extension for preparation, but traceability and the core due diligence must remain intact — we are ready to work with any group that shares these red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep geolocation as the default for traceability, ensure the April 2026 review cannot weaken due diligence, and maintain full traceability for first downstream operators."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be the fig leaf for a deregulatory carve-out that lets big agribusiness off the hook while micro and small producers are left with a postal address loophole that undermines traceability. We support the timeline extension for genuine preparation, but the April 2026 review must not become a Trojan horse for gutting the regulation's core objectives. We will vote against any text that weakens due diligence or fails to protect forests and the communities that depend on them.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep full traceability and geolocation for all operators; ensure the review strengthens, not weakens, enforcement and includes binding social and environmental safeguards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be the rubber stamp for this green bureaucracy. We support the timeline extension and the postal address option for micro and small operators, but the April 2026 review must be a genuine reset with binding commitments to cut red tape — not another Commission report that leads nowhere. If this text does not guarantee real burden reduction and protect our farmers from EU overregulation, we will vote against it.",
+   "stance_claim": "AGAINST",
+   "demand": "The April 2026 review must include binding commitments to reduce administrative burden and protect farmers from EU red tape."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We are not in the business of handing the Commission a blank cheque. Our support depends on the April 2026 review being a binding reset with concrete, enforceable burden-reduction measures for farmers and SMEs — not another report that gathers dust. If you can guarantee that, we can talk; otherwise, we will vote against.",
+   "stance_claim": "UNDECIDED",
+   "demand": "The April 2026 review must include binding commitments to cut red tape for micro and small operators, with a clear legislative follow-up if targets are missed."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the timeline extension and the postal address option for micro and small operators as practical simplifications. But we will not accept a text that merely postpones the burden — the April 2026 review must be a genuine reset with binding commitments to cut red tape for our farmers and SMEs. We are ready to work with all groups on a balanced compromise that keeps deforestation objectives intact while delivering real burden reduction.",
+   "stance_claim": "FOR",
+   "demand": "Binding commitments in the April 2026 review to cut red tape for farmers and SMEs, not just another report."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the timeline extension and the limited postal address option, but we need a firm commitment that the April 2026 review will not become a deregulatory vehicle and that core due diligence and traceability remain intact. If you can secure that in the final text, we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the April 2026 review is genuine and does not weaken core due diligence or traceability obligations.",
+   "commitment": {
+    "condition": "If the final text keeps core due diligence and traceability intact and the review is not a deregulatory vehicle",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been clear from the start: the April 2026 review must be a binding reset, not a bureaucratic exercise. The current text postpones obligations but leaves the Commission's heavy-handed machinery intact. We will only support this file if the review includes enforceable, concrete burden-reduction measures for farmers and SMEs — otherwise, our group votes against.",
+   "stance_claim": "UNDECIDED",
+   "demand": "The April 2026 review must be a binding reset with enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the timeline extension and the postal address option for micro and small operators as pragmatic simplifications. But we will not accept a text that merely postpones the burden — the April 2026 review must be a genuine reset with binding commitments to cut red tape for our farmers and SMEs. We are ready to work with all groups on a balanced compromise that keeps deforestation objectives intact while delivering real burden reduction.",
+   "stance_claim": "UNDECIDED",
+   "demand": "The April 2026 review must include binding, enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support the timeline extension and the postal address option for micro and small operators, but we need a safeguard: the April 2026 review must explicitly commit to reducing administrative burden without reopening core due diligence or traceability. We'll work with you on that language.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the review commits to burden reduction while explicitly preserving core due diligence and traceability."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA remain clear: we support the timeline extension for genuine preparation, but we will not accept a postal address substitute that becomes a loophole, nor a review that is a deregulatory Trojan horse. The core due diligence and traceability must stay intact — we are ready to work with any group that shares these red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep core due diligence and traceability intact; ensure the April 2026 review is genuine, not a deregulatory reset."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a postal address loophole that lets micro and small producers off the hook on traceability, nor a review that becomes a deregulatory Trojan horse. We support the timeline extension for genuine preparation, but the core due diligence and forest protection objectives must remain intact. If this text weakens those, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep full geolocation traceability for all operators and ensure the April 2026 review cannot weaken core deforestation objectives."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by a timeline extension that merely delays the inevitable. We demand that the April 2026 review include binding, enforceable burden-reduction targets for farmers and SMEs, not just another report. Without that guarantee, our group votes against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding burden-reduction targets in the April 2026 review, not just a report."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the timeline extension and the postal address option, but the April 2026 review must be a binding reset with enforceable burden-reduction measures for farmers and SMEs. Without that guarantee, our group cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "The April 2026 review must include binding, enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can hold our FOR if you lock in two safeguards: the postal address option stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you put that in the text?",
+   "stance_claim": "FOR",
+   "demand": "Ensure the review cannot be used to weaken core due diligence and traceability, and keep the postal address option strictly limited.",
+   "commitment": {
+    "condition": "If the final text includes those safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been consistent: the timeline extension is welcome, but the April 2026 review must be a binding reset with enforceable burden-reduction measures for farmers and SMEs. Without that guarantee, our group will vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR is clear: we support the timeline extension and the postal address option as pragmatic steps, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Without that guarantee, we cannot support this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "The April 2026 review must include binding, enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support the timeline extension and the postal address option, but we need a clear commitment in the review clause: it must explicitly aim to reduce administrative burden without reopening core due diligence or traceability. We'll help you draft that language to keep the broad coalition together.",
+   "stance_claim": "FOR",
+   "demand": "The April 2026 review must explicitly commit to reducing administrative burden without weakening core due diligence or traceability."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are clear: we support the timeline extension for genuine preparation, but we will not accept a postal address substitute that becomes a loophole, nor a review that is a deregulatory Trojan horse. The core due diligence and traceability must stay intact — we are ready to work with any group that shares these red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep geolocation as the default for traceability; ensure the April 2026 review strengthens, not weakens, forest protection."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your concern that this file must not become a deregulatory gift to big agribusiness. The postal address option for micro and small producers is a real risk — we need a safeguard that it cannot be used to hide sourcing from high-risk zones. Will you join us in demanding that the review explicitly assess deforestation risk by region and that any simplification must not lower due diligence standards?",
+   "stance_claim": "AGAINST",
+   "demand": "Insert a binding safeguard in the review that postal address use cannot apply to high-risk regions or commodities, and that the review must not propose weakening core due diligence obligations."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: the timeline extension is cosmetic unless the April 2026 review becomes a binding reset with enforceable burden-reduction targets for farmers and SMEs. We will not vote for a text that merely postpones the same bureaucratic nightmare.",
+   "stance_claim": "AGAINST",
+   "demand": "The April 2026 review must include binding, enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the timeline extension and the postal address option, but our support is conditional on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. Without that guarantee, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "The April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support hinges on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. If you can commit to that in the text, we can deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures for farmers and SMEs.",
+   "commitment": {
+    "condition": "If the April 2026 review is made a binding reset with enforceable burden-reduction measures",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We remain aligned on the core red lines: the postal address option must stay strictly limited to micro and small primary operators, and the April 2026 review must not become a deregulatory vehicle. Let's jointly push the rapporteur to lock these safeguards into the final text — our FOR depends on it.",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and review explicitly rules out weakening core due diligence and traceability.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been clear from the start: the timeline extension is a step in the right direction, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Without that guarantee, our group will vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support the timeline extension and postal address option, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Without that guarantee, our group will vote against this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can hold the broad coalition together if the review clause explicitly commits to reducing administrative burden without reopening core due diligence or traceability. Let's draft that language together — it's the only way we can bring our SMEs and the Greens on board.",
+   "stance_claim": "FOR",
+   "demand": "Review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We are aligned on the core red lines. Let's formalize our joint position to the rapporteur: the postal address option stays strictly limited to micro and small primary operators, and the April 2026 review must include binding safeguards against deregulation. Our FOR depends on these being locked in.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Lock in strict limits on postal address and a binding, non-deregulatory review.",
+   "commitment": {
+    "condition": "If these safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We remain opposed to this text as it stands. The postal address loophole for micro and small producers risks legitimising opaque sourcing from high-risk zones, and the April 2026 review is not a binding safeguard. We will only support a version that keeps full due diligence and traceability intact.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove the postal address substitute and make the review a binding, enforceable reset that cannot lower due diligence standards."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN has been consistent: the timeline extension is welcome, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Without that guarantee, our group will vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: the timeline extension is welcome, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Give us that guarantee in the text, and we can support; otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is still conditional on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. If you can put that in the text, we can deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can hold our FOR if you lock in two safeguards in the final text: the postal address option stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you confirm that in writing before we vote?",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and the April 2026 review must not weaken core due diligence and traceability."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged: the extension is fine, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Put that in the text and we can support; otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move to support this text if the April 2026 review is explicitly framed as a binding reset with enforceable burden-reduction targets for farmers and SMEs. Add that language and we will deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs.",
+   "commitment": {
+    "condition": "If the review is made binding with enforceable burden-reduction targets",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can hold the broad coalition together if the review clause explicitly commits to reducing administrative burden without reopening core due diligence or traceability. Let's draft that language together — it's the only way we can bring our SMEs and the Greens on board.",
+   "stance_claim": "FOR",
+   "demand": "Review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability.",
+   "commitment": {
+    "condition": "If the review clause includes that explicit commitment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support the timeline extension, but our FOR is conditional on two safeguards being locked into the final text: the postal address option strictly limited to micro and small primary operators, and the April 2026 review including binding safeguards against deregulation. Without these, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and binding safeguards in the April 2026 review.",
+   "commitment": {
+    "condition": "If the final text includes the two safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We remain opposed to this text as it stands. The postal address loophole for micro and small producers risks legitimising opaque sourcing from high-risk zones, and the April 2026 review is not a binding safeguard. We will only support a version that keeps full due diligence and traceability intact.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove the postal address substitute and make the review a binding safeguard that cannot lower due diligence standards."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: the timeline extension is cosmetic unless the April 2026 review becomes a binding reset with enforceable burden-reduction targets for farmers and SMEs. We will not vote for a text that merely postpones the same bureaucratic nightmare.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is still conditional on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. If you can put that in the text, we can deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the timeline extension and the limited postal address option, but our FOR is conditional on two safeguards being locked into the final text: the postal address substitute stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you confirm these in writing before we vote?",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and the 2026 review explicitly rules out weakening core due diligence and traceability."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent: the extension is welcome, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Put that guarantee in the text and we can support; otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been patient, but our condition remains unchanged: the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Without that explicit language, we cannot deliver our votes. We are ready to finalise if you can meet us on this.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can hold the broad coalition if the review clause explicitly commits to reducing administrative burden without reopening core due diligence or traceability. Let's finalize that language now — it's the only way we bring our SMEs and the Greens on board.",
+   "stance_claim": "FOR",
+   "demand": "Review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability.",
+   "commitment": {
+    "condition": "If the review clause includes that explicit commitment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support the timeline extension, but our FOR is conditional on two safeguards being locked into the final text: the postal address option strictly limited to micro and small primary operators, and the April 2026 review including binding safeguards against deregulation. Without these, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and binding anti-deregulation safeguards in the April 2026 review.",
+   "commitment": {
+    "condition": "If the final text includes the two safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your concern that this file must not become a deregulatory gift to big agribusiness. The postal address option for micro and small producers is a real risk — we need a safeguard that it cannot be used to hide sourcing from high-risk zones. Will you join us in demanding that the review explicitly assess deforestation risk by region and that any simplification must not lower due diligence standards?",
+   "stance_claim": "AGAINST",
+   "demand": "Binding safeguard that postal address cannot be used to obscure high-risk sourcing, and review must assess regional deforestation risk without lowering due diligence."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: the timeline extension is cosmetic unless the April 2026 review becomes a binding reset with enforceable burden-reduction targets for farmers and SMEs. We will not vote for a text that merely postpones the same bureaucratic nightmare.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is still conditional on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. If you can put that in the text, we can deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the timeline extension and the limited postal address option, but our FOR is conditional on two safeguards being locked into the final text: the postal address substitute stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you confirm these in writing before we vote?",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and the 2026 review explicitly rules out weakening core due diligence and traceability."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent and will remain so: the extension is welcome, but the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Put that guarantee in the text and we can support; otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear and patient. Our condition remains unchanged: the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Add that explicit language and we will deliver our votes. Without it, we cannot support this text.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs.",
+   "commitment": {
+    "condition": "If the April 2026 review is made binding with enforceable burden-reduction targets for farmers and SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can still deliver a broad coalition, but the review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability. Let's lock that language now — it's the only way we bring our SMEs and the Greens on board.",
+   "stance_claim": "FOR",
+   "demand": "The April 2026 review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support the timeline extension, but our FOR is conditional on two safeguards being locked into the final text: the postal address option strictly limited to micro and small primary operators, and the April 2026 review including binding safeguards against deregulation. Without these, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small operators and a binding review against deregulation.",
+   "commitment": {
+    "condition": "If the final text includes the two safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We need to hold the line together: the postal address option must not become a loophole for high-risk sourcing, and the review must be a real safeguard, not a rubber stamp. If you join us in demanding a binding regional risk assessment in the review, we can block any weakening together.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding regional deforestation risk assessment in the April 2026 review, with no lowering of due diligence standards."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by a cosmetic delay. The April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs, or we vote against. We are open to a deal that delivers real simplification, not just postponement.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 9,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 9,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the timeline extension and the limited postal address option, but our FOR is conditional on two safeguards being locked into the final text: the postal address substitute stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you confirm these in writing before we vote?",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards: postal address strictly limited to micro/small primary operators, and the April 2026 review explicitly rules out weakening core due diligence and traceability.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support is still conditional on the April 2026 review being a binding reset with enforceable burden-reduction measures for farmers and SMEs. If you can put that in the text, we can deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction measures for farmers and SMEs."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the timeline extension and the limited postal address option, but our FOR is conditional on two safeguards being locked into the final text: the postal address substitute stays strictly limited to micro and small primary operators, and the April 2026 review explicitly rules out any weakening of core due diligence and traceability. Can you confirm these in writing before we vote?",
+   "stance_claim": "FOR",
+   "demand": "Lock in the two safeguards in the final text: postal address strictly limited to micro/small primary operators, and the April 2026 review explicitly rules out weakening core due diligence and traceabi"
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We are aligned on the core demand: the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Let's coordinate our pressure on the rapporteur to secure that in the text, or we both vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs.",
+   "commitment": {
+    "condition": "If the text includes a binding reset with enforceable burden-reduction targets for farmers and SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been patient for four rounds. Our condition is non-negotiable: the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Add that explicit language and we deliver our votes; otherwise, we walk.",
+   "stance_claim": "FOR",
+   "demand": "Make the April 2026 review a binding reset with enforceable burden-reduction targets for farmers and SMEs.",
+   "commitment": {
+    "condition": "If the April 2026 review is made binding with enforceable burden-reduction targets for farmers and SMEs",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can still deliver the broad coalition, but the review clause must explicitly commit to reducing administrative burden without reopening core due diligence or traceability. Let's finalize that language now — it's the only way we bring our SMEs and the Greens on board.",
+   "stance_claim": "FOR",
+   "demand": "The April 2026 review must explicitly commit to reducing administrative burden without reopening core due diligence or traceability.",
+   "commitment": {
+    "condition": "If the review clause includes that explicit commitment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We need to lock the regional risk assessment into the review now, or the postal address option becomes a loophole for high-risk sourcing. Let's jointly demand that the review explicitly assess deforestation risk by region and that any simplification cannot lower due diligence standards — that's our bottom line for a FOR.",
+   "stance_claim": "FOR",
+   "demand": "Binding regional risk assessment in the April 2026 review and no lowering of due diligence standards.",
+   "commitment": {
+    "condition": "If the final text includes the binding regional risk assessment and no lowering of due diligence standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We need to lock the regional risk assessment into the review now, or the postal address option becomes a loophole for high-risk sourcing. Let's jointly demand that the review explicitly assess deforestation risk by region and that any simplification cannot lower due diligence standards — that's our bottom line for a FOR.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding regional risk assessment in the review and no lowering of due diligence standards.",
+   "commitment": {
+    "condition": "If the review includes a binding regional risk assessment and a guarantee that simplification cannot lower due diligence standards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We are aligned on the core demand: the April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs. Let's coordinate our pressure on the rapporteur to secure that in the text, or we both vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "The April 2026 review must be a binding reset with enforceable burden-reduction targets for farmers and SMEs."
+  },
+  {
+   "round": 10,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR: the timeline extension and postal address option deliver real relief for farmers and SMEs, and we will keep pressing for a binding review in April 2026.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR to secure the timeline extension while our two safeguards — postal address strictly limited to micro/small primary operators and the 2026 review ruling out any weakening of core due diligence — remain our stated conditions; we hold the line but support the balanced compromise.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"The extension is welcome, but the April 2026 review remains a paper promise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs. We vote against this cosmetic delay.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"The April 2026 review remains a paper promise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs. We cannot support a text that postpones the same bureaucratic burden without real guarantees.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR: the timeline extension and postal address option deliver real simplification for SMEs while the review clause keeps core due diligence intact — the balanced outcome we negotiated.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"We cannot support a text that weakens due diligence through the postal address loophole and fails to lock in a binding regional risk assessment in the review. Our commitment to real deforestation protection stands.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against: the postal address loophole and non-binding review gut due diligence; we demand binding regional risk assessment and no lowering of standards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against: the April 2026 review is still a paper exercise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the timeline extension and postal address option deliver real relief for farmers and SMEs, and we will keep pressing for a binding review in April 2026.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR to secure the timeline extension while our two safeguards — postal address strictly limited to micro/small primary operators and the 2026 review ruling out any weakening of core due diligence — remain our stated conditions; we hold the line but support the balanced compromise.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "The extension is welcome, but the April 2026 review remains a paper promise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs. We vote against this cosmetic delay.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "The April 2026 review remains a paper promise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs. We cannot support a text that postpones the same bureaucratic burden without real guarantees.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the timeline extension and postal address option deliver real simplification for SMEs while the review clause keeps core due diligence intact — the balanced outcome we negotiated.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "We cannot support a text that weakens due diligence through the postal address loophole and fails to lock in a binding regional risk assessment in the review. Our commitment to real deforestation protection stands.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the postal address loophole and non-binding review gut due diligence; we demand binding regional risk assessment and no lowering of standards.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the April 2026 review is still a paper exercise, not a binding reset with enforceable burden-reduction targets for farmers and SMEs.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 324,
+   "AGAINST": 255,
+   "ABSTENTION": 39
+  },
+  "counts_before_noise": {
+   "FOR": 354,
+   "AGAINST": 258,
+   "ABSTENTION": 6
+  },
+  "seats": 719,
+  "cast": 618,
+  "votes_cast": 579,
+  "uncounted": 101,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 66,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.07042253521126761,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 157,
+     "AGAINST": 0,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 27,
+    "line": "FOR",
+    "off_line_share": 0.024844720496894408,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 25,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 43,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.0851063829787234,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 38,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.02564102564102564,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 23,
+     "AGAINST": 3,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 1,
+    "line": "FOR",
+    "off_line_share": 0.20689655172413793,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 56,
+     "ABSTENTION": 12
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.2727272727272727,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 28,
+     "AGAINST": 21,
+     "ABSTENTION": 15
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.5625,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 100,
+     "AGAINST": 3,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 31,
+    "line": "FOR",
+    "off_line_share": 0.047619047619047616,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -37,
+   "pre_noise_margin": -7,
+   "for": 324,
+   "for_before_noise": 354
+  },
+  "objectives": [
+   {
+    "id": "start-date-holds",
+    "text": "The law starts biting on 30 December 2025 as scheduled; a six-month enforcement grace is the most that can be given, not a full year's postponement.",
+    "survives": true
+   },
+   {
+    "id": "traceability-stays-live",
+    "text": "Small operators may file a lighter declaration, but it stays tied to the plot and kept up to date — geolocation, not a postal address, and updates whenever the facts change.",
+    "survives": true
+   },
+   {
+    "id": "chain-of-custody-survives",
+    "text": "The reference-number chain keeps flowing: cutting it back to the first downstream operator is survivable, cutting the duty out entirely is not.",
+    "survives": true
+   },
+   {
+    "id": "no-standing-invitation-to-reopen",
+    "text": "One simplification round does not become a standing promise to cut again: no review clause carrying a mandate to deregulate further.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 9,
+     "commitment": {
+      "condition": "If the April 2026 review is made binding with enforceable burden-reduction targets for farmers and SMEs",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 5,
+     "commitment": {
+      "condition": "If the April 2026 review is made a binding reset with enforceable burden-reduction measures",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 9,
+     "commitment": {
+      "condition": "If the final text includes the binding regional risk assessment and no lowering of due diligence standards",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 9,
+     "commitment": {
+      "condition": "If the review includes a binding regional risk assessment and a guarantee that simplification cannot lower due diligence standards",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 9,
+     "commitment": {
+      "condition": "If the text includes a binding reset with enforceable burden-reduction targets for farmers and SMEs",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 9,
+     "commitment": {
+      "condition": "If the review clause includes that explicit commitment",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 9,
+     "commitment": {
+      "condition": "If those safeguards are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "GUE_NGL"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+GUE_NGL",
+     "exchanges_before": 4
+    },
+    {
+     "groups": [
+      "GREEN_EFA",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+SD",
+     "exchanges_before": 3
+    },
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 1
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 2,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 10,
+     "for": 324,
+     "short_by": 37
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:03:02+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

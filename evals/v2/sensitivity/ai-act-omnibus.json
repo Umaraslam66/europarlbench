@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "ai-act-omnibus",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2025-0359-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the flank's main tabled demands",
+      "direction": "toward the PfE/ECR/ESN tabled demands, against the EPP rapporteur's committee line",
+      "amendments": [
+        "Chapter III, Sections 1, 2 and 3, with the exception of Article 6(5), shall apply on 2 August 2028 for Annex I and Annex III systems alike.",
+        "The point amending Article 75 of Regulation (EU) 2024/1689 is deleted; the AI Office gains no exclusive competence, and supervision and enforcement remain with the national market surveillance authorities.",
+        "This Regulation does not apply to AI systems or AI models that are only used intra-group and not consumer-facing with no impact on end-users; the exclusion for research, testing and development activity extends to testing in real world conditions.",
+        "The national competent authorities, the AI Office and the Commission shall interpret, implement, apply and enforce this Regulation in a manner that shall minimise administrative and compliance burdens on economic operators.",
+        "Processing of special categories of personal data for bias detection and correction shall be permitted only where that objective cannot be effectively achieved by synthetic, anonymised, aggregated or otherwise non-personal data; no processing of special categories of personal data shall be permitted for general-purpose AI models or other non-high-risk AI systems."
+      ],
+      "derived_from": [
+        "ECR Am 102/131rev (flat 2 August 2028, near verbatim) and PfE Am 89 (2028 for Annex I and Annex III alike, condensed)",
+        "PfE Am 88/119 (the Article 75 point deleted) and ECR Am 96 (no exclusive competence, condensed)",
+        "ECR Am 91 (intra-group exclusion, near verbatim) and ECR Am 90 (real-world testing removed from the exclusion's carve-back, condensed)",
+        "ECR Am 92 (minimise-burden interpretation rule, near verbatim)",
+        "ESN Am 111/114 (synthetic-data-first impossibility test, near verbatim) and ESN Am 115 (bar for general-purpose models, near verbatim)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's committee-report cargo, against the flank demands",
+      "amendments": [
+        "Chapter III, Sections 1, 2 and 3, with the exception of Article 6(5), shall apply on fixed calendar dates written into the Regulation, not on a Commission decision that support measures exist. For stand-alone high-risk systems under Annex III the date is 2 December 2027. For high-risk systems under Annex I embedded as safety components the date is 2 August 2028.",
+        "Where an AI system is based on a general-purpose AI model and the model and system come from the same provider or the same group of undertakings, the AI Office shall have the powers to supervise and enforce this Regulation, with all the powers of a market surveillance authority; the same holds for AI systems constituting or integrated into very large online platforms and search engines.",
+        "Special categories of personal data may be processed only to the extent strictly necessary for bias detection and correction in relation to high-risk AI systems, under the listed safeguards; other providers and deployers may exceptionally process such data where necessary under the same conditions, and nothing creates an obligation to conduct bias testing.",
+        "The Union product legislation listed in Annex I, Section A is moved to Section B, and the AI Act's Chapter III, Section 2 requirements are written into each sectoral act as essential health and safety requirements.",
+        "Providers of AI systems generating synthetic audio, image, video or text content placed on the market before 2 August 2026 shall take the necessary steps to comply with the marking obligation by 2 November 2026."
+      ],
+      "derived_from": [
+        "Committee Am 77-80 (the fixed-date substitution); the calendar dates themselves are the committee-report direction recorded in the file definition and notes, because the parsed amendment text for the date points is partial — stated as such",
+        "Committee Am 60 and 61 (AI Office supervision and enforcement over same-group and platform AI, condensed)",
+        "Committee Am 31 and 32 (strictly necessary plus the rewritten paragraph 2, condensed)",
+        "Committee Am 81/82 (the Annex I move) and Am 75 (the Articles 110a-110l transplant, condensed)",
+        "Committee Am 76 (marking deadline 2 November 2026, near verbatim)"
+      ]
+    }
+  ]
+}

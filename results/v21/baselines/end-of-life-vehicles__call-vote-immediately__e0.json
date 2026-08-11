@@ -1,0 +1,340 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "end-of-life-vehicles",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4204,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the circularity regulation to strengthen EU competitiveness, secure critical raw materials, and protect the single market — with safeguards for industry feasibility and national flexibility.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Support the circular economy regulation to protect jobs, reduce raw material dependencies, and ensure a just transition for workers in the automotive and recycling sectors.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralising regulation that burdens our automotive industry and national sovereignty with Brussels-imposed recycling quotas and red tape.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this centralising regulation that burdens national industries and undermines Member State sovereignty over waste and vehicle policy.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Support the circular economy regulation to boost innovation, reduce dependencies, and protect the single market — a balanced, pragmatic step for Europe's competitiveness and sustainability.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR the circularity regulation to advance the Green Deal, secure critical raw materials, and strengthen EU recycling — despite gaps, it is a decisive step forward.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR the circularity regulation to advance ecological transition and reduce resource dependency, while pushing for stronger recycled content targets in future reviews.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"This regulation imposes binding circularity quotas and bureaucratic reporting that undermine national sovereignty and burden our automotive industry; vote against.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the circularity regulation to strengthen EU competitiveness, secure critical raw materials, and protect the single market — with safeguards for industry feasibility and national flexibility.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Support the circular economy regulation to protect jobs, reduce raw material dependencies, and ensure a just transition for workers in the automotive and recycling sectors.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising regulation that burdens our automotive industry and national sovereignty with Brussels-imposed recycling quotas and red tape.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising regulation that burdens national industries and undermines Member State sovereignty over waste and vehicle policy.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Support the circular economy regulation to boost innovation, reduce dependencies, and protect the single market — a balanced, pragmatic step for Europe's competitiveness and sustainability.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR the circularity regulation to advance the Green Deal, secure critical raw materials, and strengthen EU recycling — despite gaps, it is a decisive step forward.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR the circularity regulation to advance ecological transition and reduce resource dependency, while pushing for stronger recycled content targets in future reviews.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "This regulation imposes binding circularity quotas and bureaucratic reporting that undermine national sovereignty and burden our automotive industry; vote against.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 442,
+   "AGAINST": 180,
+   "ABSTENTION": 17
+  },
+  "counts_before_noise": {
+   "FOR": 449,
+   "AGAINST": 184,
+   "ABSTENTION": 6
+  },
+  "seats": 719,
+  "cast": 639,
+  "votes_cast": 622,
+  "uncounted": 80,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 0,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 82,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 73,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.013513513513513514,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 150,
+     "AGAINST": 6,
+     "ABSTENTION": 7
+    },
+    "did_not_vote": 22,
+    "line": "FOR",
+    "off_line_share": 0.07975460122699386,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.04,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 45,
+     "AGAINST": 2,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.0625,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 37,
+     "AGAINST": 0,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 29,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 7,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.5416666666666666,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 66,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.14285714285714285,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 78,
+    "counts": {
+     "FOR": 69,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.014285714285714285,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 120,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 14,
+    "line": "FOR",
+    "off_line_share": 0.008264462809917356,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 81,
+   "pre_noise_margin": 88,
+   "for": 442,
+   "for_before_noise": 449
+  },
+  "objectives": [
+   {
+    "id": "plastic-target-holds",
+    "text": "Hold the committee's 20 percent recycled-plastic target: a binding minimum with a chain of custody, not a declaration-only regime and not a number cut in half.",
+    "survives": true
+   },
+   {
+    "id": "closed-loop-survives",
+    "text": "A slice of the plastic target must come from end-of-life vehicles themselves — the car-to-car loop stays, and the subparagraph creating it is not struck.",
+    "survives": true
+   },
+   {
+    "id": "no-escape-valve",
+    "text": "No off-switch: Member States cannot suspend the targets, manufacturers cannot buy out on price grounds, and the numbers are binding rather than indicative.",
+    "survives": true
+   },
+   {
+    "id": "removal-list-intact",
+    "text": "Engines, gear boxes and heat exchangers stay on the mandatory-removal list, and removal duties do not become optional wherever a facility pleads no market for the part.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:04+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

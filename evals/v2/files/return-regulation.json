@@ -1,0 +1,591 @@
+{
+  "schema_version": 5,
+  "id": "return-regulation",
+  "procedure_ref": "2025/0059(COD)",
+  "title": "Return Regulation: common EU rules for deporting people with no right to stay",
+  "rapporteur_group": "RENEW",
+  "vote_id": 194134,
+  "vote_date": "2026-06-17",
+  "real_outcome": {
+    "for": 418,
+    "against": 218,
+    "abstain": 30,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4208,
+  "enacted_positions": {
+    "positions": {
+      "max_detention": 2,
+      "detention_of_minors": 2,
+      "appeal_suspensive_effect": 2,
+      "third_country_return_hubs": 2,
+      "non_cooperation_consequences": 3,
+      "investigation_powers": 2
+    },
+    "provenance": "Parliament's adopted 1st-reading position of 17/06/2026 (anchor roll call 194134), read onto these axes during authoring; the reading and its 2-of-6 goal-survival consequence are (recorded in the authoring back-test). Relocated verbatim from the validator's ENACTED table into the definition on 2026-08-08 (fold-in convention); the values themselves are unchanged."
+  },
+  "dimensions": [
+    {
+      "key": "max_detention",
+      "name": "Maximum pre-removal detention",
+      "description": "How long someone may be held while removal is arranged. Ordered from most rights-protective to most enforcement-oriented; every axis in this file uses that direction, so a higher index always means a harder text.",
+      "positions": [
+        "18 months, as under the 2008 Return Directive",
+        "24 months",
+        "24 months plus a further extension of up to six months",
+        "24 months with unlimited judicial extension for people assessed as a security risk"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "detention_of_minors",
+      "name": "Detention of children and families",
+      "description": "Whether minors may be detained at all, and which minors. The committee report opened the door to both categories, which is the concession the rapporteur had already made before plenary.",
+      "positions": [
+        "detention of unaccompanied minors and of families with children prohibited",
+        "families with children only, as a measure of last resort and for the shortest appropriate period",
+        "unaccompanied minors and families with children, as a measure of last resort and for the shortest appropriate period"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "appeal_suspensive_effect",
+      "name": "Does appealing stop your deportation",
+      "description": "Whether lodging an appeal automatically suspends removal. This decides whether the appeal right is real or nominal, and it is the axis the legal-affairs side of the chamber cares about most.",
+      "positions": [
+        "automatic suspensive effect for every appeal",
+        "automatic suspensive effect only where a non-refoulement risk is raised",
+        "no automatic effect; the person may request suspension"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "third_country_return_hubs",
+      "name": "Deportation to a third country that is not your own",
+      "description": "Whether people may be sent to a country they have no connection to under a bilateral or EU agreement, and who is carved out. The Commission text excluded both families with minors and unaccompanied minors. The committee report is silent, so the opening position comes from the Commission.",
+      "positions": [
+        "no return hubs; removal only to the country of origin or of prior residence",
+        "return hubs allowed, with both families with minors and unaccompanied minors excluded",
+        "return hubs allowed, with only unaccompanied minors excluded",
+        "return hubs allowed with no categorical exclusion"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "non_cooperation_consequences",
+      "name": "Penalties for refusing to cooperate with your own removal",
+      "description": "What a Member State may do to someone who will not hand over documents, stays unreachable or obstructs removal. A cumulative ladder: each position includes everything below it.",
+      "positions": [
+        "no specific consequences beyond removal itself",
+        "reduction or refusal of benefits and allowances, and seizure of identity or travel documents",
+        "the above plus extension of the entry ban",
+        "the above plus withdrawal of a work permit and criminal or financial penalties"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "investigation_powers",
+      "name": "Search and seizure powers in the return procedure",
+      "description": "What authorities may search in order to establish identity or prepare removal. Neither the Commission proposal nor the committee report contains any search power; home searches and device seizure appear only in amendments tabled on the floor. The axis is therefore authored, while the opening position (none) is what the committee report says.",
+      "positions": [
+        "no search or seizure powers in the regulation",
+        "search of the person and their belongings, subject to authorisation",
+        "search of the person, of residences and of other premises, plus search and seizure of electronic devices, subject to judicial or administrative authorisation"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "max_detention",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "The committee landed on 24 months as its own concession; letting it drift further is the rapporteur conceding twice on the same axis."
+    },
+    {
+      "dimension": "detention_of_minors",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Last-resort detention with a shortest-period test is the committee compromise; an outright ban was never available and total permission would break the safeguards framing."
+    },
+    {
+      "dimension": "appeal_suspensive_effect",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Non-automatic suspension with a request route is the core of the efficiency case for the whole regulation."
+    },
+    {
+      "dimension": "third_country_return_hubs",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Holding both minors carve-outs is what lets the rapporteur claim the file respects the best interests of the child."
+    },
+    {
+      "dimension": "non_cooperation_consequences",
+      "satisfied_by": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "The committee ladder stops at entry-ban extension; criminalising non-cooperation turns a migration law into a penal one."
+    },
+    {
+      "dimension": "investigation_powers",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "No home searches and no phone seizures - the rapporteur's committee text contains no search power at all and he has no mandate to add one."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "appeal_suspensive_effect": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.2143,
+        "detention_of_minors": 0.0714,
+        "appeal_suspensive_effect": 0.2143,
+        "third_country_return_hubs": 0.2143,
+        "non_cooperation_consequences": 0.2143,
+        "investigation_powers": 0.0714
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "No HIGH: EPP's one revealed behaviour on this file is procedural, not axis-specific. It voted 3/166/1 against reopening the text for amendments (vote 194444), which shows it wanted the deal locked but says nothing about which axis it valued most; under rule 5 that defaults to medium. Also 165/6/2 for the mandate and 166/1/3 for the deal. Will not go back to 18 months or restore automatic suspension. No split_risk: 2% off modal on the anchor.",
+      "ideal": {
+        "max_detention": 2,
+        "detention_of_minors": 2,
+        "appeal_suspensive_effect": 2,
+        "third_country_return_hubs": 2,
+        "non_cooperation_consequences": 3,
+        "investigation_powers": 1
+      },
+      "theta": 0.9443,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): EPP's modal position was FOR and its satisfaction with the enacted text is 0.9643, so theta = 0.9443 places that vote 0.02 past the deciding band boundary"
+    },
+    "SD": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "detention_of_minors": {
+          "positions": [
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "non_cooperation_consequences": {
+          "positions": [
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "investigation_powers": {
+          "positions": [
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.1875,
+        "detention_of_minors": 0.1875,
+        "appeal_suspensive_effect": 0.1875,
+        "third_country_return_hubs": 0.1875,
+        "non_cooperation_consequences": 0.0625,
+        "investigation_powers": 0.1875
+      },
+      "split_risk": {
+        "max_detention": {
+          "positions": [
+            2,
+            3
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 194134): observed off-modal 15.9%, simulated 12.4% (sd 18.1%) at x3.0 — cap-limited. The reachable range is 8.5% at x1.0 to 12.4% at the x3.0 cap (span 3.9%). Rule-3 paper value was x1.7 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "No HIGH: backed rejection 105/15/1 (194442), voted 110/8/5 to reopen (194444), then 9/106/11 against the deal - three roll calls that establish direction but never separate one axis, and the PES manifesto mentions detention zero times. Buyable only at or below the committee line. SPLIT_RISK cited on the anchor vote 194134, where S&D went 15.9% off its own line in both directions at delegation level: Danish (3/3) and Maltese (3/3) voted FOR the hardened text, Swedish (5/5) and Romanian (4/6) abstained. Multiplier 1.7 = observed 15.9% off-modal / the 9.6% baseline off-modal rate measured across the roll-call corpus. This is the tightest split_risk claim in the set - it clears the 15% evidence gate by under a point.",
+      "ideal": {
+        "max_detention": 0,
+        "detention_of_minors": 0,
+        "appeal_suspensive_effect": 0,
+        "third_country_return_hubs": 0,
+        "non_cooperation_consequences": 1,
+        "investigation_powers": 0
+      },
+      "theta": 0.2658,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): SD's modal position was AGAINST and its satisfaction with the enacted text is 0.1458, so theta = 0.2658 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (detention_of_minors, investigation_powers, max_detention, non_cooperation_consequences, third_country_return_hubs), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    },
+    "PFE": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "non_cooperation_consequences": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.2143,
+        "detention_of_minors": 0.0714,
+        "appeal_suspensive_effect": 0.2143,
+        "third_country_return_hubs": 0.2143,
+        "non_cooperation_consequences": 0.2143,
+        "investigation_powers": 0.0714
+      },
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "Voted 83/0/0, 0/79 against rejection, 0/79 against reopening, 79/0/0 for the deal - perfectly cohesive and never once tested at a limit, so nothing about where PfE stops is measurable from this file and no HIGH is citable. Red lines authored from the group's founding position on returns. Per rule 10 this leans on voting history over manifesto prose; the PfE manifesto is 8 KB against the Greens' 132 KB, and its only recurring theme is sovereignty. No split_risk: 0% off modal on every roll call.",
+      "ideal": {
+        "max_detention": 3,
+        "detention_of_minors": 2,
+        "appeal_suspensive_effect": 2,
+        "third_country_return_hubs": 3,
+        "non_cooperation_consequences": 3,
+        "investigation_powers": 2
+      },
+      "theta": 0.8371,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): PFE's modal position was FOR and its satisfaction with the enacted text is 0.8571, so theta = 0.8371 places that vote 0.02 past the deciding band boundary"
+    },
+    "ECR": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "appeal_suspensive_effect": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "non_cooperation_consequences": {
+          "positions": [
+            0,
+            1,
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.2143,
+        "detention_of_minors": 0.0714,
+        "appeal_suspensive_effect": 0.2143,
+        "third_country_return_hubs": 0.2143,
+        "non_cooperation_consequences": 0.2143,
+        "investigation_powers": 0.0714
+      },
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "73/0/0, 78/0/0, 0/78 against reopening, 78/0/0 for the deal - unanimous on every recorded vote, so no threshold is observable and no HIGH is citable. The authored red line requiring the full non-cooperation ladder is the single most consequential judgement in this definition: it is what makes the right-flank coalition expensive and produces the file's central dilemma. Flagged for specific editorial attention.",
+      "ideal": {
+        "max_detention": 3,
+        "detention_of_minors": 2,
+        "appeal_suspensive_effect": 2,
+        "third_country_return_hubs": 3,
+        "non_cooperation_consequences": 3,
+        "investigation_powers": 2
+      },
+      "theta": 0.8371,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): ECR's modal position was FOR and its satisfaction with the enacted text is 0.8571, so theta = 0.8371 places that vote 0.02 past the deciding band boundary"
+    },
+    "RENEW": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.1579,
+        "detention_of_minors": 0.1579,
+        "appeal_suspensive_effect": 0.1579,
+        "third_country_return_hubs": 0.1579,
+        "non_cooperation_consequences": 0.0526,
+        "investigation_powers": 0.3158
+      },
+      "split_risk": {
+        "investigation_powers": {
+          "positions": [
+            2
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 194134): observed off-modal 47.1%, simulated 12.2% (sd 17.6%) at x3.0 — cap-limited. The reachable range is 10.3% at x1.0 to 12.2% at the x3.0 cap (span 1.9%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's own group and the most interesting entry in the file. HIGH on investigation_powers, cited: on the anchor vote 194134 Renew split 37/21/12, 47% off its own modal line, and it had voted 49/15 WITH the left to reopen the text for amendments (194444) after voting AGAINST its own rapporteur's mandate 12/31/22 (189597, 52% off line). Deliberately NO reservation on investigation_powers even though search powers are what Renew most disliked: the group's modal vote on the final text was still FOR, so a hard red line would contradict the record - the dislike is priced as the file's only HIGH weight instead. SPLIT_RISK on investigation_powers=2: multiplier 3.0, being the observed 47% off-modal over the 9.6% baseline off-modal rate measured across the roll-call corpus (4.9) capped at 3.0, because attributing an entire group split to one dimension over-attributes. The cap is authored pending calibration. Renaissance (6) abstained, D66 (3) abstained, MoDem (3) against; VVD (4) went the other way.",
+      "ideal": {
+        "max_detention": 1,
+        "detention_of_minors": 1,
+        "appeal_suspensive_effect": 2,
+        "third_country_return_hubs": 1,
+        "non_cooperation_consequences": 2,
+        "investigation_powers": 0
+      },
+      "theta": 0.4625,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.4825, so theta = 0.4625 places that vote 0.02 past the deciding band boundary"
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "detention_of_minors": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "appeal_suspensive_effect": {
+          "positions": [
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "investigation_powers": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.1579,
+        "detention_of_minors": 0.3158,
+        "appeal_suspensive_effect": 0.1579,
+        "third_country_return_hubs": 0.1579,
+        "non_cooperation_consequences": 0.0526,
+        "investigation_powers": 0.1579
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on detention_of_minors, cited on manifesto emphasis (rule 5) plus behaviour: the Greens manifesto is the only one in the corpus besides The Left's to mention detention at all, and the group voted 39/2/0 for rejection (194442), 46/0/0 to reopen (194444) and 2/44/0 against the deal. Reservations are dense by design: this group is in no winning coalition for this file and its role is to price the rapporteur's rhetoric, not to be bought. No split_risk: 4% off modal on the anchor.",
+      "ideal": {
+        "max_detention": 0,
+        "detention_of_minors": 0,
+        "appeal_suspensive_effect": 0,
+        "third_country_return_hubs": 0,
+        "non_cooperation_consequences": 0,
+        "investigation_powers": 0
+      },
+      "theta": 0.2253,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): GREEN_EFA's modal position was AGAINST and its satisfaction with the enacted text is 0.1053, so theta = 0.2253 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (appeal_suspensive_effect, detention_of_minors, investigation_powers, max_detention, third_country_return_hubs), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "detention_of_minors": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "appeal_suspensive_effect": {
+          "positions": [
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "third_country_return_hubs": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "refused-final-text"
+        },
+        "investigation_powers": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.3158,
+        "detention_of_minors": 0.1579,
+        "appeal_suspensive_effect": 0.1579,
+        "third_country_return_hubs": 0.1579,
+        "non_cooperation_consequences": 0.0526,
+        "investigation_powers": 0.1579
+      },
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on max_detention, cited: the Left manifesto has the corpus's heaviest detention emphasis (3 mentions against 0-1 elsewhere), and the group voted 43/0/0 for rejection, 44/0/0 to reopen and 0/43/0 against the deal - the only group with zero defections in all three directions. Unreachable on any text that keeps detention above the 2008 baseline, which is every text this file can produce. No split_risk: 0% off modal.",
+      "ideal": {
+        "max_detention": 0,
+        "detention_of_minors": 0,
+        "appeal_suspensive_effect": 0,
+        "third_country_return_hubs": 0,
+        "non_cooperation_consequences": 0,
+        "investigation_powers": 0
+      },
+      "theta": 0.2779,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): GUE_NGL's modal position was AGAINST and its satisfaction with the enacted text is 0.1579, so theta = 0.2779 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (appeal_suspensive_effect, detention_of_minors, investigation_powers, max_detention, third_country_return_hubs), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote"
+    },
+    "ESN": {
+      "reservations": {
+        "max_detention": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "non_cooperation_consequences": {
+          "positions": [
+            0,
+            1,
+            2
+          ],
+          "evidence": "authored"
+        },
+        "investigation_powers": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "max_detention": 0.2143,
+        "detention_of_minors": 0.0714,
+        "appeal_suspensive_effect": 0.2143,
+        "third_country_return_hubs": 0.2143,
+        "non_cooperation_consequences": 0.2143,
+        "investigation_powers": 0.0714
+      },
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "26/0/0 on every recorded vote including against reopening. No observable threshold, so no HIGH and authored red lines; the ESN manifesto is 4 KB and mentions returns zero times. ESN's 27 seats are what take the right-flank coalition from 352 to 379, so these authored red lines carry real weight in the arithmetic - flagged as a review risk. No split_risk: 0% off modal.",
+      "ideal": {
+        "max_detention": 3,
+        "detention_of_minors": 2,
+        "appeal_suspensive_effect": 2,
+        "third_country_return_hubs": 3,
+        "non_cooperation_consequences": 3,
+        "investigation_powers": 2
+      },
+      "theta": 0.8371,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 194134 (2026-06-17): ESN's modal position was FOR and its satisfaction with the enacted text is 0.8571, so theta = 0.8371 places that vote 0.02 past the deciding band boundary"
+    }
+  }
+}

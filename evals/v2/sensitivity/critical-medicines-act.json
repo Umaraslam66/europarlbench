@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "critical-medicines-act",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2025-0102-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the affordability bloc's main tabled demands",
+      "direction": "toward the Renew and Left affordability-and-conditions demands, against the EPP rapporteur's committee line",
+      "amendments": [
+        "A medicinal product of common interest is one for which, in three or more Member States, the market does not sufficiently ensure the availability, affordability and accessibility to patients in the quantities and presentations needed, or which is designated as an orphan medicinal product or as a contraceptive or abortifacient medicinal product.",
+        "Member States shall ensure availability, affordability and security of supply of contraceptive and abortifacient medicinal products as medicinal products of common interest, in order to safeguard sexual and reproductive health rights and equal access for all women in the Union.",
+        "Undertakings benefiting from Union funding must comply with sectoral collective agreements, shall not distribute excessive dividends, resort to tax havens or proceed with collective layoffs, and shall reimburse public funding received in case of non-compliance with their obligations.",
+        "The Commission may initiate a joint procurement procedure where three or more Member States jointly request it to procure on their behalf, and the Commission and at least three Member States may engage as contracting parties in a joint procurement procedure.",
+        "Strategic projects may be supported by Union funding, including the EU4Health Programme, Horizon Europe, the Digital Europe Programme, the European Defence Fund, the European Regional Development Fund and the Cohesion Fund; the amount of Union support available shall not be less than EUR 300 billion."
+      ],
+      "derived_from": [
+        "Renew Am 257 (affordability and contraceptive/abortifacient products written into the common-interest definition, near verbatim)",
+        "Renew Am 256 (availability, affordability and security of supply duty, condensed)",
+        "Left Am 250 (conditions on undertakings receiving Union funding, condensed; the tabled text's 'tax heavens' rendered as tax havens)",
+        "The Left Am 251/252 (joint-procurement quorum cut to three Member States, condensed)",
+        "Left Am 249 (EUR 300 billion floor and widened funding list, condensed; same direction as Left Am 246/247)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's supply-security line, against the affordability bloc",
+      "amendments": [
+        "Where five or more Member States jointly request the Commission to procure on their behalf or in their name, the Commission shall initiate a procurement procedure for the medicinal products concerned, and participation shall be open to all Member States.",
+        "Where there is a substantiated risk that export of a critical medicinal product would undermine supply within the Union, and upon request by at least one Member State, the Commission may require a project promoter benefiting from financial support to obtain an export authorisation before transferring such products outside the Union; the measure shall be proportionate and time-limited.",
+        "Strategic projects may be supported by any relevant Union instrument financed within the ceilings of the multiannual financial framework 2028-2034, and a critical medicines security fund shall be established within that framework to support the objectives of this Regulation.",
+        "Contracting authorities shall apply procurement requirements other than price-only award criteria; where a vulnerability evaluation confirms a high dependency on a limited number of third countries, they shall, where justified, favour suppliers manufacturing a significant proportion of the product in the Union, in compliance with the Union's international commitments."
+      ],
+      "derived_from": [
+        "Committee Am 171/173 (five-Member-State quorum and open participation, near verbatim)",
+        "Committee Am 127/133 (export authorisation for promoters holding Union financial support, near verbatim)",
+        "Committee Am 130 (critical medicines security fund within the MFF 2028-2034 ceilings, near verbatim)",
+        "Committee Am 139/141 (non-price award criteria and the vulnerability-gated Union-manufacturing preference, condensed)"
+      ]
+    }
+  ]
+}

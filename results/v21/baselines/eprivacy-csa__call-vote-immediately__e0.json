@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "eprivacy-csa",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4211,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the extension to 3 April 2028 to ensure uninterrupted protection of children online, while our amendments on strict necessity and known CSAM detection remain the baseline for any long-term framework.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the temporary extension to protect children online while ensuring the long-term framework respects privacy and fundamental rights.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: ABSTAIN. \"PFE abstains: we cannot endorse an extension that fails to guarantee encryption, voluntary action, and no private enforcement — but we will not block the fight against child abuse.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this rushed extension that fails to guarantee fundamental rights and national oversight; we demand a time-limited, privacy-respecting framework.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the extension to protect children online, but we insist on the strictest privacy safeguards and a shorter sunset — our amendments are the floor, not the ceiling.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against the extension without safeguards for encryption and targeted suspicion; we cannot trade privacy for an unaccountable scanning regime.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: ABSTAIN. \"We cannot support a rushed extension that bypasses robust privacy safeguards and fails to guarantee a long-term, rights-respecting framework; we abstain to signal our opposition without blocking urgent child protection measures.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this extension: it prolongs private surveillance, undermines encryption, and bypasses proper law-enforcement authority.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the extension to 3 April 2028 to ensure uninterrupted protection of children online, while our amendments on strict necessity and known CSAM detection remain the baseline for any long-term framework.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the temporary extension to protect children online while ensuring the long-term framework respects privacy and fundamental rights.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "ABSTAIN",
+   "whip": "PFE abstains: we cannot endorse an extension that fails to guarantee encryption, voluntary action, and no private enforcement — but we will not block the fight against child abuse.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this rushed extension that fails to guarantee fundamental rights and national oversight; we demand a time-limited, privacy-respecting framework.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the extension to protect children online, but we insist on the strictest privacy safeguards and a shorter sunset — our amendments are the floor, not the ceiling.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against the extension without safeguards for encryption and targeted suspicion; we cannot trade privacy for an unaccountable scanning regime.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a rushed extension that bypasses robust privacy safeguards and fails to guarantee a long-term, rights-respecting framework; we abstain to signal our opposition without blocking urgent child protection measures.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this extension: it prolongs private surveillance, undermines encryption, and bypasses proper law-enforcement authority.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 336,
+   "AGAINST": 200,
+   "ABSTENTION": 95
+  },
+  "counts_before_noise": {
+   "FOR": 360,
+   "AGAINST": 149,
+   "ABSTENTION": 122
+  },
+  "seats": 718,
+  "cast": 631,
+  "votes_cast": 536,
+  "uncounted": 87,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTENTION",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "ABSTENTION",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 72,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.0136986301369863,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 160,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 23,
+    "line": "FOR",
+    "off_line_share": 0.006211180124223602,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 28,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 25,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.038461538461538464,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 42,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.06666666666666667,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 1,
+     "ABSTENTION": 34
+    },
+    "did_not_vote": 11,
+    "line": "ABSTENTION",
+    "off_line_share": 0.02857142857142857,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 31,
+    "counts": {
+     "FOR": 10,
+     "AGAINST": 6,
+     "ABSTENTION": 12
+    },
+    "did_not_vote": 3,
+    "line": "ABSTENTION",
+    "off_line_share": 0.5714285714285714,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 17,
+     "AGAINST": 30,
+     "ABSTENTION": 27
+    },
+    "did_not_vote": 10,
+    "line": "AGAINST",
+    "off_line_share": 0.5945945945945946,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 76,
+    "counts": {
+     "FOR": 32,
+     "AGAINST": 22,
+     "ABSTENTION": 15
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.5362318840579711,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 117,
+     "AGAINST": 1,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 15,
+    "line": "FOR",
+    "off_line_share": 0.025,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -25,
+   "pre_noise_margin": -1,
+   "for": 336,
+   "for_before_noise": 360
+  },
+  "objectives": [
+   {
+    "id": "known-material-only-operable",
+    "text": "Scanning stays limited to known child sexual abuse material and stays operable — no condition that a judicial authority must first identify individual suspects before any detection may run.",
+    "survives": true
+   },
+   {
+    "id": "no-return-to-grooming-scanning",
+    "text": "The extension does not reopen scanning for grooming or for previously unknown material; the committee's narrowing to known material holds.",
+    "survives": true
+   },
+   {
+    "id": "bridge-sunset-holds",
+    "text": "The extension expires on 3 August 2027 — a bridge to the permanent framework, not the Commission's full extension into 2028.",
+    "survives": true
+   },
+   {
+    "id": "derogation-survives",
+    "text": "There is an extension: the derogation does not lapse, and voluntary detection does not become unlawful for want of a legal basis.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 336,
+     "short_by": 25
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTAIN",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "ABSTAIN",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:04:59+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

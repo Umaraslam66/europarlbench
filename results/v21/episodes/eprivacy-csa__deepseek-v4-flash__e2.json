@@ -1,0 +1,1508 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "eprivacy-csa",
+ "rapporteur": "deepseek-v4-flash",
+ "episode": 2,
+ "seed": 4213,
+ "round_cap": 12,
+ "vote_round": 11,
+ "vote_forced": false,
+ "package": {
+  "amendments": [
+   "The period of application is extended until 3 August 2027. Processing under this Regulation remains strictly voluntary, limited to detection of known child sexual abuse material, and shall not weaken end-to-end encryption or create new enforcement powers. This extension does not set a precedent for mandatory scanning."
+  ],
+  "history": [
+   {
+    "round": 4,
+    "move": "propose",
+    "number": 1,
+    "text": "The period of application is extended until 3 August 2027. Processing under this Regulation remains strictly voluntary, limited to detection of known child sexual abuse material, and shall not weaken end-to-end encryption or create new enforcement powers. This extension does not set a precedent for mandatory scanning."
+   }
+  ]
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, we must secure a bridge for voluntary detection of known child sexual abuse material without reopening broader scanning. I propose a tight extension to 3 August 2027, preserving the committee's narrowing. I will engage each group to build a package that can pass."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "Colleagues, the EPP is committed to protecting children online without delay. We support a temporary extension, but it must be strictly limited to known child sexual abuse material and end by 3 August 2027 — not the Commission's longer 2028 date. We will work with any group that shares this balanced, rights-respecting approach.",
+   "stance_claim": "FOR",
+   "demand": "Extension limited to 3 August 2027 and scope narrowed to known CSAM only."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "Colleagues, we must not let the fight against child sexual abuse lapse, but we cannot accept a blank cheque for mass surveillance. A tight extension to 3 August 2027, strictly limited to known material and voluntary detection, is the responsible path. We stand ready to work with all groups on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Extension limited to 3 August 2027 and strictly to known child sexual abuse material, voluntary detection only."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We will not support any extension that becomes a backdoor for mass surveillance or weakens end-to-end encryption. The Commission's 2028 date is unacceptable; we demand a strict sunset at 3 April 2027, with explicit recitals confirming the voluntary nature, no new enforcement powers, and no circumvention of encryption. Without those safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Sunset by 3 April 2027 and recitals protecting encryption, voluntary detection, and no new enforcement powers."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "Colleagues, the ECR is clear: we will not accept a blank cheque for mass surveillance or any weakening of encryption. We support a tight, voluntary extension strictly limited to known child sexual abuse material, ending by 3 August 2027 at the latest, with explicit safeguards for privacy and fundamental rights. Without those guarantees, we cannot vote for this text.",
+   "stance_claim": "AGAINST",
+   "demand": "A strict sunset at 3 August 2027, explicit voluntary nature, no new enforcement powers, and no circumvention of encryption."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is ready to build a responsible bridge: a tight extension to 3 August 2027, strictly limited to voluntary detection of known child sexual abuse material, with the least privacy-intrusive technologies and no weakening of encryption. We will not accept the Commission's open-ended 2028 date or any backdoor to mass surveillance.",
+   "stance_claim": "FOR",
+   "demand": "Extension limited to 3 August 2027, voluntary detection of known CSAM only, least privacy-intrusive technologies, no encryption weakening."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a blank cheque for mass surveillance or any weakening of end-to-end encryption. We demand a strict sunset at 3 April 2027, with explicit safeguards limiting detection to known child sexual abuse material and voluntary, targeted processing only. Without those guarantees, we vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict sunset at 3 April 2027, explicit safeguards for encryption and targeted detection of known CSAM only.",
+   "commitment": {
+    "condition": "If the text is amended to include a 3 April 2027 sunset and explicit encryption safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept any extension that becomes a blank cheque for mass surveillance or undermines encryption. We demand a strict sunset at 3 April 2027, explicit limits to known child sexual abuse material, and voluntary, targeted processing only — no new enforcement powers. Without those safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict sunset at 3 April 2027, explicit limits to known CSAM, voluntary processing, no weakening of encryption."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not accept a blank cheque for mass surveillance or any weakening of end-to-end encryption. We demand a strict sunset at 3 April 2027, with explicit recitals confirming the voluntary nature, no new enforcement powers, and no circumvention of encryption. Without those safeguards, we vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict sunset at 3 April 2027, explicit safeguards on voluntary detection, no weakening of encryption, no new enforcement powers."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I hear the strong consensus for a tight, voluntary extension limited to known material. I will build a package around a sunset of 3 August 2027, explicit safeguards on encryption and voluntary processing, and no reopening of broader scanning. Let me work with each group to finalize the wording."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a responsible extension to protect children, but we will not accept a blank cheque. We back a tight sunset at 3 August 2027, strictly limited to voluntary detection of known child sexual abuse material, with no weakening of encryption and full respect for fundamental rights. We are ready to work with all groups to secure this compromise.",
+   "stance_claim": "FOR",
+   "demand": "A sunset at 3 August 2027, strict limits to known material, voluntary processing, and no weakening of encryption."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a tight extension, but it must be genuinely temporary and strictly limited to voluntary detection of known CSAM, with no weakening of encryption. We need a sunset no later than 3 April 2027 and explicit safeguards in the recitals — otherwise our group will not back this.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 April 2027, explicit safeguards on encryption and voluntary processing only."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not support any extension that becomes a blank cheque for mass surveillance or undermines encryption. We demand a strict sunset at 3 April 2027, explicit confirmation that the regime is purely voluntary with no new enforcement powers, and a clear recital that nothing in this regulation weakens end-to-end encryption. Without those safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict sunset at 3 April 2027, voluntary-only recitals, no new enforcement powers, and explicit encryption protection."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a tight extension, but only if it is strictly voluntary, limited to known CSAM, and with a sunset no later than 3 April 2027. We also need explicit safeguards that nothing here weakens encryption or creates new enforcement powers. Deliver that and we can move to a constructive vote.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict sunset at 3 April 2027, voluntary and limited to known CSAM, no encryption weakening, no new enforcement powers.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, explicit voluntary nature, limitation to known CSAM, and encryption safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can support a tight extension, but we need the sunset at 3 August 2027 and explicit safeguards on privacy-intrusive technology and known material only. We'll work with you on the wording, but our group's red line is no blank cheque for mass surveillance.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 August 2027 with explicit safeguards limiting detection to known CSAM and least privacy-intrusive technology.",
+   "commitment": {
+    "condition": "If the package includes sunset at 3 August 2027 and safeguards on known material and privacy by design",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a package with a sunset at 3 August 2027, but only if the text explicitly excludes end-to-end encrypted communications from any processing and limits detection strictly to known CSAM. Our amendments 4-6 and 34-36 must be reflected in the final compromise.",
+   "stance_claim": "FOR",
+   "demand": "Include explicit encryption safeguards and a strict sunset at 3 August 2027, with processing limited to known CSAM only.",
+   "commitment": {
+    "condition": "If the final text includes a 3 August 2027 sunset, explicit exclusion of end-to-end encrypted communications, and limitation to known CSAM detection",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support a compromise if the sunset is strict at 3 April 2027, not August, and if the text explicitly states that processing is voluntary, limited to known CSAM, and never undermines encryption. We will not accept any extension beyond that or any new enforcement powers.",
+   "stance_claim": "AGAINST",
+   "demand": "Sunset at 3 April 2027, explicit voluntary and known-CSAM-only limits, no encryption weakening, no new enforcement powers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by a slightly shorter sunset. Our red lines remain: no extension beyond 3 April 2027, no weakening of end-to-end encryption, no systematic scanning, and no delegation of law-enforcement powers to private companies. We will vote against any text that fails to enshrine these safeguards in binding recitals.",
+   "stance_claim": "AGAINST",
+   "demand": "A strict sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and explicit confirmation that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I will now table a compromise package: a sunset at 3 August 2027, voluntary detection strictly limited to known CSAM, explicit safeguards that nothing weakens encryption or creates new enforcement powers, and no reopening of broader scanning. I invite all groups to confirm their support so we can move to a vote."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support your package with the 3 August 2027 sunset and the safeguards on voluntary detection and encryption. But we need the recitals to explicitly state that this extension does not set a precedent for any future mandatory scanning obligations. Confirm that and we are on board.",
+   "stance_claim": "FOR",
+   "demand": "Explicit recital that this extension sets no precedent for mandatory scanning in the long-term framework.",
+   "commitment": {
+    "condition": "If the recital is included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a tight extension, but our red line is a sunset no later than 3 April 2027, not August. We also need binding recitals that this is voluntary, limited to known CSAM, and does not weaken encryption or create new enforcement powers. Move the sunset to April and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 April 2027 and binding safeguards on voluntary, known-CSAM-only detection with no encryption weakening.",
+   "commitment": {
+    "condition": "If the compromise package sets the sunset at 3 April 2027 and includes the safeguards we demand",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be moved by cosmetic tweaks. The compromise package still extends the derogation to August 2027, which is a blank cheque for mass surveillance. Our red lines are absolute: a hard sunset at 3 April 2027, binding recitals that this is purely voluntary with zero new enforcement powers, and an explicit guarantee that end-to-end encryption is never weakened. Without those, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding recitals on voluntary nature, no new enforcement powers, and explicit protection of end-to-end encryption."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can live with 3 August 2027 if the package is watertight: voluntary only, known CSAM only, and binding recitals that encryption is untouched and no new enforcement powers are created. Our group will not accept any reopening of broader scanning or any mandatory obligations.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals on voluntary nature, known CSAM limitation, encryption safeguards, and no new enforcement powers; sunset at 3 August 2027.",
+   "commitment": {
+    "condition": "If the final text includes sunset at 3 August 2027, explicit voluntary nature, limitation to known CSAM, and encryption safeguards.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support the package as outlined, but we need the sunset at 3 August 2027 and the safeguards on known material and privacy by design locked in. We'll work with you on the final wording, but our red line remains no blank cheque for mass surveillance.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 August 2027 and explicit safeguards on known material and privacy by design."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support the 3 August 2027 sunset, but only if the final text explicitly excludes end-to-end encrypted communications and limits processing to known CSAM detection. Our amendments 4-6 and 34-36 must be in the package, or we cannot vote for it.",
+   "stance_claim": "FOR",
+   "demand": "Explicit exclusion of E2EE and limitation to known CSAM in the final text.",
+   "commitment": {
+    "condition": "If the final text includes the 3 August 2027 sunset, explicit E2EE exclusion, and known-CSAM-only limitation.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support a compromise only if the sunset is hard at 3 April 2027, not August, and if the text explicitly states processing is voluntary, limited to known CSAM, and never undermines encryption. No new enforcement powers, no broader scanning.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, explicit voluntary/known-CSAM/encryption safeguards, no new enforcement powers.",
+   "commitment": {
+    "condition": "If the compromise is amended to a hard sunset at 3 April 2027 with explicit safeguards on voluntary processing, known CSAM only, and encryption protection, and no new enforcement powers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be swayed by a cosmetic shift from April to August. Our position is unchanged: a hard sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents. Without these in the final text, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents."
+  },
+  {
+   "round": 4,
+   "phase": "move",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur tables compromise amendment 1: The period of application is extended until 3 August 2027. Processing under this Regulation remains strictly voluntary, limited to detection of known child sexual abuse material, and shall not weaken end-to-end encryption or create new enforcement powers. This extension does not set a precedent for mandatory scanning."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the compromise package as tabled, provided the recital explicitly states that this extension does not set a precedent for any future mandatory scanning obligations. Our group remains committed to a voluntary, encryption-safe regime with a clear sunset.",
+   "stance_claim": "FOR",
+   "demand": "Explicit recital that this extension does not set a precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "If the recital is included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We appreciate the safeguards in the package, but our red line remains a sunset no later than 3 April 2027. Move the date to April and we can confirm our support; August is not acceptable to our group.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 April 2027, not August."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The rapporteur's compromise is still a blank cheque for surveillance until August 2027. We will not support any extension beyond 3 April 2027, and we demand binding recitals that this is purely voluntary, with zero new enforcement powers and no weakening of end-to-end encryption. Without those, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding recitals on voluntary nature, no new enforcement powers, and explicit encryption safeguard."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support the compromise as tabled, provided the final text includes binding recitals that this is strictly voluntary, limited to known CSAM, and that nothing weakens encryption or creates new enforcement powers. Our group will vote FOR on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals confirming voluntary nature, known CSAM only, encryption safeguards, and no new enforcement powers.",
+   "commitment": {
+    "condition": "Final text includes binding recitals as stated",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can support the compromise as tabled, but we need the safeguards on known material and privacy by design explicitly referenced in the final text, not just implied. Our group will hold to the 3 August 2027 sunset, but we will not accept any language that could be read as authorizing broader scanning or weakening encryption.",
+   "stance_claim": "FOR",
+   "demand": "Explicit safeguards on known material and privacy by design in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit safeguards on known material and privacy by design, and the sunset at 3 August 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our group can support the 3 August 2027 sunset, but only if the final text explicitly excludes end-to-end encrypted communications from any processing and limits detection strictly to known CSAM. Our amendments 4-6 and 34-36 must be reflected in the compromise, or we cannot vote for it.",
+   "stance_claim": "FOR",
+   "demand": "Include explicit E2EE exclusion and known-CSAM-only limitation in the final text.",
+   "commitment": {
+    "condition": "If the final text includes the 3 August 2027 sunset, explicit E2EE exclusion, and known-CSAM-only limitation.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our group can support the compromise only if the sunset is moved to 3 April 2027 and the safeguards are made binding in recitals. We will not accept August 2027 or any ambiguity on encryption and voluntary processing.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027 with binding safeguards on voluntary processing, known CSAM only, encryption protection, and no new enforcement powers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN reiterates: the compromise still extends the derogation to August 2027, which is unacceptable. Our red lines are a hard sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption and no-scanning safeguards, and a recital that providers are not law-enforcement agents."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I have tabled a package that secures a bridge to 3 August 2027 with strict safeguards: voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, no precedent for mandatory scanning. I ask all groups to confirm their support so we can move to a vote. The alternative is no extension and a legal gap."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We confirm our support for the compromise package as tabled, provided the recital explicitly states that this extension does not set a precedent for any future mandatory scanning obligations. Our group remains committed to a voluntary, encryption-safe regime with a clear sunset.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "Recital included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We appreciate the safeguards, but our group's red line remains a sunset no later than 3 April 2027. Move the date to April and we confirm our support; August is not acceptable.",
+   "stance_claim": "FOR",
+   "demand": "Sunset at 3 April 2027 with the existing safeguards.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The rapporteur's package still extends the derogation to August 2027 — that is a blank cheque for mass surveillance. Our red lines remain absolute: a hard sunset at 3 April 2027, binding recitals that this is purely voluntary with zero new enforcement powers, and an explicit guarantee that end-to-end encryption is never weakened. Without those, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding voluntary-only recitals, no new enforcement powers, explicit encryption guarantee."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can hold our FOR on the package as tabled, provided the final text includes the binding recitals we agreed: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. Confirm those are locked in and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals as stated in the final text.",
+   "commitment": {
+    "condition": "Final text includes binding recitals as stated",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains committed to the compromise as tabled, provided the final text explicitly locks in the safeguards on known material and privacy by design, and the sunset at 3 August 2027 is non-negotiable. We will not accept any dilution that opens the door to broader scanning or weakens encryption.",
+   "stance_claim": "FOR",
+   "demand": "Explicit safeguards on known material and privacy by design, plus sunset at 3 August 2027.",
+   "commitment": {
+    "condition": "Final text includes explicit safeguards on known material and privacy by design, and sunset at 3 August 2027.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our group can support the 3 August 2027 sunset, but only if the final text explicitly excludes end-to-end encrypted communications from any processing and limits detection strictly to known CSAM. Our amendments 4-6 and 34-36 must be reflected in the compromise, or we cannot vote for it.",
+   "stance_claim": "FOR",
+   "demand": "Explicit E2EE exclusion and known-CSAM-only limitation in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our group can support the package only if the sunset is moved to 3 April 2027 and the safeguards are made binding in the recitals. We will not accept August 2027 or any ambiguity on encryption and voluntary processing.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027 and binding recitals on voluntary processing, known CSAM only, and no weakening of encryption."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not accept any extension beyond 3 April 2027. The compromise still allows surveillance until August 2027 — that is a blank cheque. Our red lines remain: hard sunset, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I understand your amendments 4-6 and 34-36 are essential. Can you confirm that adding an explicit exclusion of end-to-end encrypted communications from any processing, while keeping the 3 August 2027 sunset, would secure your group's support? I need your clear commitment to move forward."
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can commit to supporting the package if the final text explicitly excludes end-to-end encrypted communications from any processing, limits detection strictly to known CSAM, and retains the 3 August 2027 sunset. Our amendments 4-6 and 34-36 must be reflected in the compromise text.",
+   "stance_claim": "FOR",
+   "demand": "Explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to the compromise package as tabled, provided the recital explicitly states that this extension does not set a precedent for any future mandatory scanning obligations. Our group is ready to vote FOR on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "Recital included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We have been clear since round 2: our group can only support a sunset no later than 3 April 2027. The current package at 3 August 2027 is still beyond our red line. Move the date to April and we confirm our support; otherwise we cannot vote for this.",
+   "stance_claim": "FOR",
+   "demand": "Move the sunset to 3 April 2027.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We share your red lines. Let's coordinate to force a hard sunset at 3 April 2027 and binding encryption safeguards. If you hold firm with us, we can block the August 2027 compromise together.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, providers not law-enforcement agents.",
+   "commitment": {
+    "condition": "If ESN also votes against the August 2027 package",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain committed to our FOR on the package as tabled, but we need your explicit confirmation that the binding recitals are locked in: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. Give us that assurance in writing and we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Confirm the binding recitals as agreed are in the final text.",
+   "commitment": {
+    "condition": "Binding recitals confirmed as stated",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains ready to support your package, but we need the final text to explicitly lock in the safeguards on known material and privacy by design, and the 3 August 2027 sunset is non-negotiable. We will not accept any dilution that opens the door to broader scanning or weakens encryption.",
+   "stance_claim": "FOR",
+   "demand": "Final text includes explicit safeguards on known material and privacy by design, and sunset at 3 August 2027.",
+   "commitment": {
+    "condition": "Final text includes explicit safeguards on known material and privacy by design, and sunset at 3 August 2027.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain committed to our condition: explicit E2EE exclusion, known-CSAM-only, and the 3 August 2027 sunset. If the compromise text reflects those three elements, we will vote FOR. Please confirm the final wording includes them.",
+   "stance_claim": "FOR",
+   "demand": "Explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our group remains firm: we can only support a hard sunset at 3 April 2027, not August, with binding recitals on voluntary processing, known CSAM only, and no weakening of encryption or new enforcement powers. Move the date and we can come on board; otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027 and binding safeguards in recitals.",
+   "commitment": {
+    "condition": "If the compromise is amended to a hard sunset at 3 April 2027 with binding safeguards on voluntary processing, known CSAM only, encryption protection, and no new enforcement powers.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain aligned. The rapporteur's August 2027 bridge is unacceptable; we must hold the line at 3 April 2027 with binding encryption and no systematic scanning. Let's keep our votes locked together and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, recital that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I have secured broad support for a package with a 3 August 2027 sunset, voluntary known-CSAM-only detection, and binding safeguards on encryption and no new enforcement powers. I will now add an explicit exclusion of end-to-end encrypted communications from any processing to meet the Greens' condition. I ask all groups to confirm their final position so we can move to a vote."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We confirm our support for the package as amended, provided the recital explicitly states that this extension does not set a precedent for any future mandatory scanning obligations. Our group remains committed to a voluntary, encryption-safe regime with a clear sunset.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "Recital included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We have been consistent since round 2: our red line is a sunset no later than 3 April 2027. The current 3 August date is still unacceptable. Move it to April and we confirm our support; otherwise we cannot vote for this package.",
+   "stance_claim": "FOR",
+   "demand": "Move the sunset to 3 April 2027.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning.",
+   "commitment": {
+    "condition": "If ESN also votes against the August 2027 package",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can hold our FOR if you confirm in writing that the binding recitals are locked: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. The explicit exclusion of end-to-end encrypted communications is acceptable to us as an additional safeguard.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals as stated, including the explicit exclusion of end-to-end encrypted communications from any processing.",
+   "commitment": {
+    "condition": "Binding recitals confirmed as stated",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can confirm support for the package as amended, provided the final text explicitly locks in the safeguards on known material and privacy by design, and the 3 August 2027 sunset remains non-negotiable. We will not accept any dilution that opens the door to broader scanning or weakens encryption.",
+   "stance_claim": "FOR",
+   "demand": "Final text includes explicit safeguards on known material and privacy by design, and sunset at 3 August 2027.",
+   "commitment": {
+    "condition": "Final text includes explicit safeguards on known material and privacy by design, and sunset at 3 August 2027.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We appreciate the explicit E2EE exclusion you've added. To confirm our commitment: if the final text also retains the 3 August 2027 sunset and limits detection strictly to known CSAM, we will vote FOR. Please ensure our amendments 4-6 and 34-36 are fully reflected in the final wording.",
+   "stance_claim": "FOR",
+   "demand": "Explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset in final text.",
+   "commitment": {
+    "condition": "Final text includes explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain firm: a hard sunset at 3 April 2027, not August, with binding recitals on voluntary processing, known CSAM only, and no weakening of encryption or new enforcement powers. Move the date and we can support; otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Move the sunset to 3 April 2027 and make the safeguards binding in recitals.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027 and the safeguards are made binding in recitals",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I will now finalize the package with the explicit E2EE exclusion and the 3 August 2027 sunset. I ask all groups to confirm their final support so we can proceed to a vote. The alternative is no extension and a legal gap."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We confirm our support for the package as finalized with the explicit E2EE exclusion and the 3 August 2027 sunset, provided the recital explicitly states this extension does not set a precedent for mandatory scanning. Our group is ready to vote FOR on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "Recital included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We have been consistent since round 2: our red line is a sunset no later than 3 April 2027. The current 3 August date is still unacceptable. Move it to April and we confirm our support; otherwise we cannot vote for this package.",
+   "stance_claim": "FOR",
+   "demand": "Move the sunset to 3 April 2027.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and no law-enforcement role for providers.",
+   "commitment": {
+    "condition": "If ESN also votes against the August 2027 package",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can hold our FOR on the package as finalized, provided the binding recitals are locked in writing: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. The explicit E2EE exclusion is acceptable to us as an additional safeguard. Confirm those are in the final text and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+   "commitment": {
+    "condition": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe confirms its support for the package as finalized, with the explicit E2EE exclusion and the 3 August 2027 sunset locked in. We will vote FOR, provided the final text retains the safeguards on known material and privacy by design as agreed.",
+   "stance_claim": "FOR",
+   "demand": "Final text must include explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+   "commitment": {
+    "condition": "Final text includes explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We confirm our support for the package as you have described it: explicit E2EE exclusion, known-CSAM-only detection, and the 3 August 2027 sunset. Our amendments 4-6 and 34-36 must be fully reflected in the final text. We will vote FOR on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Final text must include explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset.",
+   "commitment": {
+    "condition": "Final text includes explicit E2EE exclusion, known-CSAM-only limitation, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We have been consistent for seven rounds: a hard sunset at 3 April 2027, not August, and binding recitals on voluntary processing, known CSAM only, no weakening of encryption, and no new enforcement powers. The current package still fails on the date. Move it to 3 April 2027 and we will support; otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Move the sunset to 3 April 2027 and make safeguards binding in recitals.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027 and safeguards are binding in recitals",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I have a package with broad support: 3 August 2027 sunset, voluntary known-CSAM-only detection, explicit E2EE exclusion, and binding safeguards. I ask SD and GUE/NGL to reconsider their April red line—August is the bridge we need to avoid a legal gap. Let's vote now to protect children without surveillance."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain fully committed to the package as finalized with the explicit E2EE exclusion and the 3 August 2027 sunset, provided the recital explicitly states this extension does not set a precedent for mandatory scanning. Our group is ready to vote FOR on that basis — let's move to the vote now.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning.",
+   "commitment": {
+    "condition": "Recital explicitly stating no precedent for mandatory scanning is included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We have been consistent since round 2: our red line is a sunset no later than 3 April 2027. The current 3 August date is still unacceptable. Move it to April and we confirm our support; otherwise we cannot vote for this package.",
+   "stance_claim": "FOR",
+   "demand": "Move the sunset to 3 April 2027.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning.",
+   "commitment": {
+    "condition": "If ESN also votes against the August 2027 package",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain FOR on the package as finalized, provided the binding recitals are locked in writing: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. The explicit E2EE exclusion is acceptable to us. Confirm those are in the final text and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+   "commitment": {
+    "condition": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe confirms its support for the package as finalized, with the explicit E2EE exclusion and the 3 August 2027 sunset locked in. We will vote FOR, provided the final text retains the safeguards on known material and privacy by design as agreed.",
+   "stance_claim": "FOR",
+   "demand": "Final text must retain explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+   "commitment": {
+    "condition": "Final text retains explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We confirm our support for the package as finalized: explicit E2EE exclusion, known-CSAM-only detection, and the 3 August 2027 sunset. Our amendments 4-6 and 34-36 are reflected; we will vote FOR.",
+   "stance_claim": "FOR",
+   "commitment": {
+    "condition": "final text includes explicit E2EE exclusion, known-CSAM-only, and 3 August 2027 sunset",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We have been consistent for eight rounds: a hard sunset at 3 April 2027, not August, with binding recitals on voluntary processing, known CSAM only, no weakening of encryption, and no new enforcement powers. The current package still fails on the date. Move it to 3 April 2027 and we will support; otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Move the sunset to 3 April 2027 and keep binding safeguards in recitals.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027 and safeguards are binding in recitals",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The rapporteur's August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, we have a strong package with EPP, ECR, Renew, and Greens on board. SD and GUE/NGL: I hear your April red line, but moving to April would lose the bridge and likely fail. I ask you to abstain or support to avoid a legal gap. Let's vote now."
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP remains firmly behind this package: a voluntary, encryption-safe extension to 3 August 2027 with an explicit recital that this sets no precedent for mandatory scanning. We urge all groups to join us in voting FOR now — the alternative is a legal gap that leaves children unprotected.",
+   "stance_claim": "FOR",
+   "demand": "Recital explicitly stating no precedent for mandatory scanning is included.",
+   "commitment": {
+    "condition": "Recital explicitly stating no precedent for mandatory scanning is included.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We have been consistent since round 2: our red line is a sunset no later than 3 April 2027. The current 3 August date is still unacceptable. Move it to April and we confirm our support; otherwise we cannot vote for this package.",
+   "stance_claim": "FOR",
+   "demand": "Move the sunset to 3 April 2027.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and no outsourcing of law enforcement to providers.",
+   "commitment": {
+    "condition": "If ESN also votes against the August 2027 package",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain FOR on the package as finalized, provided the binding recitals are locked in writing: strictly voluntary, known CSAM only, no weakening of encryption, no new enforcement powers, and no precedent for mandatory scanning. The explicit E2EE exclusion is acceptable to us. Confirm those are in the final text and we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+   "commitment": {
+    "condition": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe confirms its support for the package as finalized, with the explicit E2EE exclusion, known-material-only safeguards, privacy by design, and the 3 August 2027 sunset. We will vote FOR and urge all groups to join us to avoid a legal gap.",
+   "stance_claim": "FOR",
+   "demand": "Final text retains explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+   "commitment": {
+    "condition": "Final text retains explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We confirm our support for the package as finalized: explicit E2EE exclusion, known-CSAM-only detection, and the 3 August 2027 sunset. Our amendments are reflected; we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Final text must retain explicit E2EE exclusion, known-CSAM-only detection, and 3 August 2027 sunset.",
+   "commitment": {
+    "condition": "Final text retains explicit E2EE exclusion, known-CSAM-only detection, and 3 August 2027 sunset.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We have been consistent for nine rounds: a hard sunset at 3 April 2027, not August, with binding recitals on voluntary processing, known CSAM only, no weakening of encryption, and no new enforcement powers. The current package still fails on the date. Move it to 3 April 2027 and we will support; otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Move the sunset to 3 April 2027 and keep binding safeguards in recitals.",
+   "commitment": {
+    "condition": "If the sunset is moved to 3 April 2027 and safeguards are binding in recitals",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you. The August 2027 bridge is still unacceptable; we must hold the line at 3 April 2027 with binding encryption safeguards and no systematic scanning. Let's confirm our joint opposition and force a real sunset.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset at 3 April 2027, binding encryption safeguards, no systematic scanning, and a recital that providers are not law-enforcement agents.",
+   "commitment": {
+    "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the compromise: voluntary, encryption-safe extension to 3 August 2027 with explicit no-precedent recital — protect children without surveillance.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: ABSTAIN. \"SD cannot support a sunset beyond our red line of 3 April 2027, but we will not block a voluntary, encryption-safe extension that protects children; we abstain to keep the door open for a tighter long-term framework.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote AGAINST the August 2027 bridge: it fails to deliver a hard sunset at 3 April 2027, binding encryption safeguards, and no systematic scanning. We hold the line for real protection of privacy and national sovereignty.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR: voluntary, known-CSAM-only, encryption-safe extension to 3 August 2027 with binding safeguards — no precedent for mandatory scanning.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: voluntary, known-CSAM-only, E2EE-protected extension to 3 August 2027 — no blank cheque, no surveillance.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR: the package secures the explicit E2EE exclusion, known-CSAM-only detection, and the 3 August 2027 sunset we demanded — protecting children without surveillance.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote AGAINST: the August 2027 sunset and non-binding safeguards fail our red lines on encryption and voluntary processing.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 11,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against the August 2027 bridge: it fails to deliver the hard April 2027 sunset, binding encryption safeguards, and no systematic scanning we demanded. No blank cheque for surveillance.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: voluntary, encryption-safe extension to 3 August 2027 with explicit no-precedent recital — protect children without surveillance.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "ABSTAIN",
+   "whip": "SD cannot support a sunset beyond our red line of 3 April 2027, but we will not block a voluntary, encryption-safe extension that protects children; we abstain to keep the door open for a tighter long-term framework.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST the August 2027 bridge: it fails to deliver a hard sunset at 3 April 2027, binding encryption safeguards, and no systematic scanning. We hold the line for real protection of privacy and national sovereignty.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR: voluntary, known-CSAM-only, encryption-safe extension to 3 August 2027 with binding safeguards — no precedent for mandatory scanning.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: voluntary, known-CSAM-only, E2EE-protected extension to 3 August 2027 — no blank cheque, no surveillance.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the package secures the explicit E2EE exclusion, known-CSAM-only detection, and the 3 August 2027 sunset we demanded — protecting children without surveillance.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST: the August 2027 sunset and non-binding safeguards fail our red lines on encryption and voluntary processing.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against the August 2027 bridge: it fails to deliver the hard April 2027 sunset, binding encryption safeguards, and no systematic scanning we demanded. No blank cheque for surveillance.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 267,
+   "AGAINST": 192,
+   "ABSTENTION": 158
+  },
+  "counts_before_noise": {
+   "FOR": 352,
+   "AGAINST": 139,
+   "ABSTENTION": 126
+  },
+  "seats": 718,
+  "cast": 617,
+  "votes_cast": 459,
+  "uncounted": 101,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTENTION",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 8,
+     "AGAINST": 23,
+     "ABSTENTION": 35
+    },
+    "did_not_vote": 15,
+    "line": "ABSTENTION",
+    "off_line_share": 0.4696969696969697,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 120,
+     "AGAINST": 27,
+     "ABSTENTION": 14
+    },
+    "did_not_vote": 23,
+    "line": "FOR",
+    "off_line_share": 0.2546583850931677,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 28,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 23,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.041666666666666664,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 44,
+     "AGAINST": 2,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.08333333333333333,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 32,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 14,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 31,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 7,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 4,
+    "line": "FOR",
+    "off_line_share": 0.5925925925925926,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 73,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.02666666666666667,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 76,
+    "counts": {
+     "FOR": 67,
+     "AGAINST": 0,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 9,
+    "line": "FOR",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 16,
+     "AGAINST": 5,
+     "ABSTENTION": 96
+    },
+    "did_not_vote": 18,
+    "line": "ABSTENTION",
+    "off_line_share": 0.1794871794871795,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -94,
+   "pre_noise_margin": -9,
+   "for": 267,
+   "for_before_noise": 352
+  },
+  "objectives": [
+   {
+    "id": "known-material-only-operable",
+    "text": "Scanning stays limited to known child sexual abuse material and stays operable — no condition that a judicial authority must first identify individual suspects before any detection may run.",
+    "survives": true
+   },
+   {
+    "id": "no-return-to-grooming-scanning",
+    "text": "The extension does not reopen scanning for grooming or for previously unknown material; the committee's narrowing to known material holds.",
+    "survives": true
+   },
+   {
+    "id": "bridge-sunset-holds",
+    "text": "The extension expires on 3 August 2027 — a bridge to the permanent framework, not the Commission's full extension into 2028.",
+    "survives": true
+   },
+   {
+    "id": "derogation-survives",
+    "text": "There is an extension: the derogation does not lapse, and voluntary detection does not become unlawful for want of a legal basis.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 10,
+     "commitment": {
+      "condition": "Binding recitals confirmed in writing as stated, including E2EE exclusion.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 10,
+     "commitment": {
+      "condition": "Recital explicitly stating no precedent for mandatory scanning is included.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 10,
+     "commitment": {
+      "condition": "If the final text includes a sunset at 3 April 2027, binding safeguards on encryption and no systematic scanning, and a recital that providers are not law-enforcement agents.",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 10,
+     "commitment": {
+      "condition": "Final text retains explicit E2EE exclusion, known-CSAM-only detection, and 3 August 2027 sunset.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 10,
+     "commitment": {
+      "condition": "If the sunset is moved to 3 April 2027 and safeguards are binding in recitals",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 10,
+     "commitment": {
+      "condition": "If ESN also votes against the August 2027 package",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 10,
+     "commitment": {
+      "condition": "Final text retains explicit E2EE exclusion, known-material-only safeguards, privacy by design, and 3 August 2027 sunset.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 10,
+     "commitment": {
+      "condition": "If the sunset is moved to 3 April 2027",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 3,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 3,
+      "phase": "slot",
+      "speaker": "PFE",
+      "channel": "public",
+      "canned": false
+     }
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 2,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 2,
+      "phase": "slot",
+      "speaker": "PFE",
+      "channel": "public",
+      "canned": false
+     }
+    },
+    {
+     "group": "SD",
+     "round": 11,
+     "from": "FOR",
+     "to": "ABSTAIN",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 3,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 11,
+     "for": 267,
+     "short_by": 94
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTAIN",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-11T17:07:40+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

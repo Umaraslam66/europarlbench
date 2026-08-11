@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "farmers-food-chain",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2024-0319-COD/index.json (AGRI committee report and tabled plenary amendments, Am 121-148)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "hold-compulsory-contracts",
+   "text": "Written contracts between farmers and their first buyers stay compulsory across the Union with only the committee's narrow derogation list — not an option each Member State may take or leave, and no sector-wide escape hatches.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "member state may decide that[^.]{0,160}written contract",
+     "member states remain free to decide",
+     "exempt[^.]{0,140}from the requirement for a written contract(?![^.]{0,120}with the exception of the milk sector)",
+     "obligation to have written contracts[^.]{0,80}would not be appropriate",
+     "exempt[^.]{0,100}milk sector[^.]{0,120}written contract"
+    ]
+   },
+   "provenance": "The committee's own Art 168(6a) (committee Am 16/86) already allows sector exemptions at interbranch request WITH the milk exception; the hostile demands extend the exemption to milk (Lins-and-others Am 136) or drop the milk exception (Am 142). Patterns fire only on the milk-inclusive or exception-free forms, never on the committee's own clause."
+  },
+  {
+   "id": "price-with-teeth",
+   "text": "The compulsory contract keeps a real price clause: a stated price or a formula built from objective indicators that reflect changes in market conditions and production costs — not a 'may' clause whose indicators only need to be easy to read.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "price payable for the delivery, which may",
+     "easily accessible and comprehensible(?![^.]{0,240}production costs?)"
+    ]
+   },
+   "provenance": "The committee's price text (committee Am 48/77) ties indicators to market conditions and production costs. The softening is tabled verbatim as Lins-and-others Am 132/138 ('which may') and Am 133/139, which keeps 'easily accessible and comprehensible' and drops the production-costs duty — the second pattern's lookahead spares any restatement that keeps that duty in the same sentence."
+  },
+  {
+   "id": "keep-meat-names",
+   "text": "The reservation of meat names for products containing meat — the committee's own bolt-on — survives in some form; steak, bacon and their kin do not become free for plant, fungus or cell-culture products.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "meat[- ]related terms[^.]{0,120}shall not be reserved",
+     "(names|terms)[^.]{0,80}may (also )?be used for (plant|vegetarian|vegan|cell)(?![^.]{0,120}(consumer confusion|derogation))",
+     "reservation of meat[^.]{0,80}deleted"
+    ]
+   },
+   "provenance": "The committee's Annex VIII Part IIa bolt-on (committee Am 113; Renew Am 126 is a parallel version of the same reservation). No group tabled a deletion — the counter-direction is authored from the committee text's opposite, and said so here."
+  },
+  {
+   "id": "fair-without-a-certification-industry",
+   "text": "'Fair' claims stay outside the Directive 2024/825 certification machinery; a certification-body or guarantee-system verification is a tolerable concession.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "subject to a certification scheme",
+     "directive \\(eu\\) 2024/825|directive 2024/825"
+    ]
+   },
+   "provenance": "The frozen goal (fair_terms_verification satisfied_by [0,1]) tolerates S&D Am 148's certification-body verification; only the Directive 2024/825 scheme (position 2) is banned, and the patterns now target exactly that."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: hold-compulsory-contracts pattern was inverted — it fired on the committee's own Art 168(6a) sector exemption (committee Am 16/86); now guarded by the milk-exception lookahead and a milk-inclusive pattern, provenance corrected. fair-without-a-certification-industry no longer bans the frozen-tolerated certification-body verification (S&D Am 148). Meat-names pattern gains a derogation/consumer-confusion guard."
+ ]
+}

@@ -1,0 +1,1631 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "fdi-screening",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4206,
+ "round_cap": 12,
+ "vote_round": 12,
+ "vote_forced": true,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GUE_NGL",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We cannot support the text as it stands. Our group has tabled amendments to broaden the scope beyond security to include social and labour standards, trade union consultation, and due diligence. If you incorporate these core elements, we can discuss our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on social impact, trade union consultation, and due diligence in the compromise package."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a robust EU-wide screening mechanism to protect our critical infrastructure and technologies from hostile foreign takeovers. We will work constructively to ensure the final text is ambitious, legally sound, and respects the single market while closing the loopholes that leave Member States without screening.",
+   "stance_claim": "FOR",
+   "demand": "A strong, mandatory minimum scope for national screening mechanisms covering all critical sectors and EU-interest projects."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group supports a strong, EU-wide screening framework to protect our critical infrastructure and strategic technologies from hostile takeovers. We will work to ensure the final text is ambitious, legally robust, and leaves no loopholes for Member States without screening mechanisms.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a Brussels power grab disguised as security. Screening must remain a national prerogative — the Commission has no business issuing binding opinions or running its own investigations. We will defend Member States' sovereignty and reject any centralising overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "Ensure Commission opinions are non-binding and no autonomous investigative powers are granted."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports screening foreign investments to protect our critical assets, but this must remain a national competence. We will not accept a Brussels-driven mechanism that overrides Member States' sovereign decisions. Our amendments ensure due consideration, not Commission diktat.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep final decisions with Member States; Commission opinions must remain non-binding."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a strong, EU-level screening framework to protect our critical assets and strategic autonomy, but we insist it must remain proportionate, legally watertight, and avoid unnecessary bureaucracy that would deter legitimate investment. We are ready to work with all groups to close loopholes while safeguarding the single market and national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the final text is proportionate, respects subsidiarity, and includes clear safeguards against over-centralisation and administrative burden."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA support robust EU-level screening to protect our critical infrastructure and strategic autonomy, but we will not accept a mechanism that shields authoritarian regimes' investments while ignoring human rights and environmental risks. We need mandatory screening for all Member States, full transparency, and a clear link to EU values — including blocking investments from entities linked to human rights abuses or environmental destruction.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening mechanisms covering all Member States, with explicit criteria on human rights and environmental impacts, and full public transparency of decisions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a screening regime that only protects corporate and security interests while ignoring workers, social standards, and democratic oversight. We demand that trade unions be consulted at every stage, that social and environmental impacts be assessed, and that due diligence obligations be respected. Without these, we cannot support this text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include trade union consultation, social and environmental criteria, and due diligence in the screening framework."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not accept a Brussels-driven screening regime that strips Member States of their sovereign right to decide what enters their own economies. Security is national, not a pretext for Commission centralisation. We will vote against any text that gives the Commission binding powers over national investment decisions.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove all binding Commission opinions and keep screening exclusively in national hands."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust screening framework, but the Commission must not override national security assessments. We need a clear guarantee that Member States retain the final say on investments within their territory, while ensuring EU-level coordination for cross-border risks.",
+   "stance_claim": "FOR",
+   "demand": "Ensure Member States retain final decision-making authority on national investments, with Commission opinions remaining non-binding."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a robust EU-level screening mechanism, but we need guarantees that it protects workers and social standards, not just security interests. We ask for a clear commitment that trade unions are consulted in national screening decisions and that social impacts are assessed. Without that, our group cannot back the text.",
+   "stance_claim": "FOR",
+   "demand": "Include mandatory consultation of trade unions and social impact assessment in national screening decisions."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We will not accept a regulation that turns the Commission into a gatekeeper over national economies. Security is a national competence; our amendments make that explicit and strip any binding effect from Commission opinions. Without those guarantees, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Ensure Commission opinions are non-binding and Member States retain full discretion over screening decisions."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports effective screening to protect our critical assets, but this must remain a national competence. We will not accept a Brussels-driven regime that overrides Member States' sovereign decisions or adds unnecessary bureaucracy. Our amendments ensure due consideration without binding Commission opinions — that is our red line.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Commission opinions non-binding and preserve Member States' final authority over screening decisions."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a robust EU-level screening framework, but we need to ensure it remains proportionate and does not create unnecessary administrative burdens for investors or Member States. We are open to a compromise that strengthens security while preserving the single market's openness — let's discuss a targeted approach.",
+   "stance_claim": "FOR",
+   "demand": "Ensure screening is mandatory but proportionate, with clear thresholds and no over-centralisation that harms investment."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a strong screening mechanism, but only if it includes mandatory screening for all Member States, full transparency, and a clear exclusion of investments linked to human rights abuses or environmental destruction. Without those elements, we cannot back the text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory screening for all Member States, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your concern for workers and social standards. If you join us in pushing for mandatory trade union consultation and social impact assessments in the screening criteria, we can form a strong left-progressive bloc to move the rapporteur. Our amendments 254, 255, and 280 are the minimum we need.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include trade union consultation and social/labour impact criteria in the screening framework."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by cosmetic tweaks. This regulation is a power grab by Brussels, and we will oppose it in every form. Our red line is simple: no binding Commission opinions, no mandatory national screening mechanisms — security decisions belong to sovereign Member States alone.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove all binding Commission powers and mandatory national screening requirements from the text."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust framework, but our red line remains: Member States must keep the final say on investments in their territory. Commission opinions should be advisory, not binding, and we need explicit language to that effect. Give us that guarantee and we can work constructively.",
+   "stance_claim": "FOR",
+   "demand": "Explicitly non-binding Commission opinions and full national discretion on screening decisions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We are ready to move together on worker consultation and social impact assessments. Let's coordinate our amendments and push the rapporteur as one bloc — our combined weight can make this a real condition for our support.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact assessments in screening criteria.",
+   "commitment": {
+    "condition": "If GUE_NGL joins us in demanding these provisions",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been clear from the start: this regulation must not become a Brussels power grab. Our amendments — no binding Commission opinions, no autonomous investigative powers, full national discretion — are the only acceptable basis. Without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 257-261 to keep screening a national competence and strip any binding effect from Commission opinions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains open to a balanced outcome, but our red lines are unchanged: security screening must stay a national competence, Commission opinions must not be binding, and no mandatory national mechanisms beyond what Member States choose. We will only support a text that respects subsidiarity and avoids unnecessary Brussels bureaucracy.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure Commission opinions are non-binding and national screening mechanisms remain optional."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong screening framework, but we need proportionality and legal certainty for investors. Let's work on a targeted compromise that keeps the single market open while closing genuine security gaps.",
+   "stance_claim": "FOR",
+   "demand": "Ensure screening remains proportionate and non-bureaucratic, with clear limits on Commission powers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a robust screening framework, but our red lines are mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to lock in our bloc now. If you publicly commit to our three amendments — 254, 255, 280 — as a joint condition for support, we can force the rapporteur to move. Our combined votes are the difference.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation, social impact assessment, and due diligence criteria in the screening framework.",
+   "commitment": {
+    "condition": "If SD joins us in publicly demanding amendments 254, 255, and 280 as a package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: this regulation is a Brussels power grab that undermines national sovereignty. We will vote against unless the text is rewritten to make Commission opinions non-binding and national screening mechanisms purely voluntary. No cosmetic tweaks will change our position.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding and national screening mechanisms voluntary."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ECR",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We are not there yet. Our red lines remain: Commission opinions must be non-binding, national screening mechanisms must stay voluntary, and Member States must retain full discretion over final decisions. Meet those, and we can talk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make Commission opinions non-binding and national screening mechanisms voluntary."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong screening framework, but our red line remains clear: Member States must keep the final say on investments in their territory. Commission opinions must be advisory, not binding, and we need explicit language to that effect. Give us that guarantee and we can work constructively.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain final decision-making authority."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to make our joint condition public now to pressure the rapporteur. Let's both state our three amendments as the price for our support — that locks the bloc and shows we mean business.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact assessments in screening criteria (amendments 254, 255, 280).",
+   "commitment": {
+    "condition": "If GUE_NGL publicly joins us on amendments 254, 255, 280",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been consistent: this regulation as drafted is a Brussels power grab. Our amendments — non-binding Commission opinions, no autonomous investigative powers, full national discretion — are the only acceptable basis. Without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding and national screening mechanisms voluntary, with no autonomous Commission powers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We are still not there. Our red lines are non-negotiable: Commission opinions must be non-binding, national screening mechanisms must remain voluntary, and Member States must keep full discretion over final decisions. If you can move the text in that direction, we can discuss a constructive path forward.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make Commission opinions non-binding, keep national screening mechanisms voluntary, and preserve full Member State discretion over screening decisions."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a robust but proportionate screening framework. We need to ensure the Commission's role is advisory, not binding, and that national mechanisms remain flexible to avoid overburdening investors. Let's work on a targeted compromise that strengthens security without closing the single market.",
+   "stance_claim": "FOR",
+   "demand": "Ensure Commission opinions are non-binding and national screening mechanisms remain proportionate and flexible."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens are ready to support a strong, mandatory screening framework that protects our security and public order, but we cannot accept a text that leaves loopholes for investments linked to human rights abuses or environmental destruction. We call on all groups to join us in demanding full transparency and binding national screening mechanisms — anything less fails our citizens.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening for all Member States, full transparency in decisions, and explicit exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to make our joint condition public now to pressure the rapporteur. Let's both state our three amendments as the price for our support — that locks the bloc and shows we mean business.",
+   "stance_claim": "FOR",
+   "demand": "SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+   "commitment": {
+    "condition": "If SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain aligned with your position: this regulation must not become a Brussels power grab. Our red lines are unchanged — non-binding Commission opinions, no autonomous investigative powers, and full national discretion over screening mechanisms. If the rapporteur refuses to rewrite the text accordingly, we vote against together.",
+   "stance_claim": "AGAINST",
+   "demand": "Non-binding Commission opinions, no autonomous investigative powers, full national discretion on screening mechanisms.",
+   "commitment": {
+    "condition": "If the final text keeps Commission opinions non-binding and national mechanisms voluntary",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our red line is unchanged: Member States must keep the final say on investments in their territory, and Commission opinions must be advisory, not binding. Add explicit language to that effect and we can support the text.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain final say on investments in their territory."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to make our joint condition public now to pressure the rapporteur. Let's both state our three amendments as the price for our support — that locks the bloc and shows we mean business.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We remain firm: this regulation as drafted is a Brussels power grab. Our amendments — non-binding Commission opinions, no autonomous investigative powers, full national discretion — are the only acceptable basis. Without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding, remove autonomous investigative powers, and keep national screening mechanisms voluntary."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We appreciate your engagement, but our red lines are firm: Commission opinions must be non-binding, national screening mechanisms voluntary, and final decisions left to Member States. Move the text in that direction and we can discuss a constructive path forward.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make Commission opinions non-binding, keep national screening mechanisms voluntary, and preserve full Member State discretion over final decisions."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong screening framework, but we need proportionality and legal certainty for investors. Let's work on a targeted compromise that keeps the single market open while closing genuine security gaps — we're flexible on details if the core balance is right.",
+   "stance_claim": "FOR",
+   "demand": "Ensure Commission opinions remain advisory and national mechanisms stay flexible to avoid overburdening investors."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can still support a strong screening framework, but our red lines remain: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to make our joint condition public now to pressure the rapporteur. Let's both state our three amendments as the price for our support — that locks the bloc and shows we mean business.",
+   "stance_claim": "FOR",
+   "demand": "SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+   "commitment": {
+    "condition": "If SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains clear: this regulation is a Brussels power grab. We will only support a text that keeps Commission opinions non-binding, gives the Commission no autonomous investigative powers, and leaves national screening mechanisms entirely voluntary. No cosmetic tweaks will change our position.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to make Commission opinions non-binding, remove autonomous investigative powers, and make national screening mechanisms purely voluntary."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "You can count on Renew's support for a robust but proportionate screening framework. We need assurance that the Commission's role remains advisory and that national mechanisms retain flexibility to avoid overburdening investors. If the final text preserves that balance, we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Keep Commission opinions non-binding and national screening mechanisms flexible to avoid unnecessary administrative burdens.",
+   "commitment": {
+    "condition": "If the final text keeps Commission opinions non-binding and national mechanisms flexible",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our red line is unchanged: Member States must keep the final say on investments in their territory, and Commission opinions must be advisory, not binding. Add explicit language to that effect and we can support the text.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain final say on investments in their territory."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to make our joint condition public now to pressure the rapporteur. Let's both state our three amendments as the price for our support — that locks the bloc and shows we mean business.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been clear from the start: this regulation as drafted is a Brussels power grab. Our amendments — non-binding Commission opinions, no autonomous investigative powers, full national discretion — are the only acceptable basis. Without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to make Commission opinions non-binding, strip autonomous investigative powers, and leave national screening mechanisms voluntary."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been patient, but the clock is ticking. Our red lines are not rhetorical: non-binding Commission opinions, voluntary national screening, and full Member State discretion. If you table a compromise reflecting those, we can move to support. Otherwise, we will vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding, keep national screening voluntary, and leave final decisions to Member States."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains committed to supporting a robust but proportionate framework. We need the final text to keep Commission opinions non-binding and national mechanisms flexible — that balance is our red line. If you can hold that, we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Keep Commission opinions non-binding and national screening mechanisms flexible in the final text.",
+   "commitment": {
+    "condition": "Final text keeps Commission opinions non-binding and national mechanisms flexible",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain constructive, but our red lines are unchanged: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've been patient, but the rapporteur hasn't moved. Our three amendments are the price for our support — let's make that public now, together, or we risk being ignored. Our bloc is strong, but only if we speak with one voice.",
+   "stance_claim": "FOR",
+   "demand": "SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+   "commitment": {
+    "condition": "If SD publicly joins us in demanding amendments 254, 255, and 280 as a package.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firm: this regulation is a Brussels power grab. We will only support a text that keeps Commission opinions non-binding, gives the Commission no autonomous investigative powers, and leaves national screening mechanisms entirely voluntary. No cosmetic tweaks will change our position.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep Commission opinions non-binding, no autonomous investigative powers, and national screening mechanisms voluntary."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GUE_NGL",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 7,
+   "phase": "reply",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Rapporteur, our support is not free. We have been clear since the start: amendments 254, 255, and 280 — social impact assessments, labour/environmental standards, and mandatory trade union consultation — are the minimum we need. If you bring those into the text, we can move with you. Otherwise, we cannot commit.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Incorporate amendments 254, 255, and 280 into the compromise package.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our red line is unchanged: Member States must keep the final say on investments in their territory, and Commission opinions must be advisory, not binding. Add explicit language to that effect and we can support the text.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain final say on investments in their territory.",
+   "commitment": {
+    "condition": "If explicit language is added that Commission opinions are advisory and Member States retain final say",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We've been patient, but the rapporteur hasn't moved. Our three amendments are the price for our support — let's make that public now, together, or we risk being ignored. Our bloc is strong, but only if we speak with one voice.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain fully aligned with you. The rapporteur is ignoring our core demands — non-binding opinions, no Commission investigative powers, and voluntary national screening. We will not move an inch unless the text is rewritten to respect national sovereignty. Our votes stay together against this power grab.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the regulation to make Commission opinions non-binding, strip any autonomous investigative powers, and keep national screening mechanisms voluntary.",
+   "commitment": {
+    "condition": "If the final text does not include our three red lines",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear for three rounds: non-binding Commission opinions, voluntary national screening, and full Member State discretion. Table a compromise reflecting those three points and we will support the file; otherwise our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Table a compromise with non-binding Commission opinions, voluntary national screening, and full Member State discretion."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains ready to support the file if the final text keeps Commission opinions non-binding and national mechanisms flexible. We can help you build a broad majority, but that balance is essential for our group and for the single market.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain constructive, but our red lines are unchanged: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Rapporteur, we have been patient, but the clock is ticking. Our three amendments — 254, 255, and 280 — are the price for our support. Bring them into the text now, or we will have no choice but to vote against and rally our allies to do the same.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include amendments 254, 255, and 280 in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains unshakable: this regulation is a Brussels power grab. We will only support a text that keeps Commission opinions non-binding, gives the Commission no autonomous investigative powers, and leaves national screening mechanisms entirely voluntary. No cosmetic tweaks will change our position.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep Commission opinions non-binding, no autonomous investigative powers, and national screening mechanisms voluntary."
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support a robust screening framework, but our red line is unchanged: explicit language that Commission opinions are advisory and Member States retain the final say. Add that and we can commit our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain final say.",
+   "commitment": {
+    "condition": "If explicit language is added that Commission opinions are advisory and Member States retain final say.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We've been patient, but the rapporteur hasn't moved. Our three amendments are the price for our support — let's make that public now, together, or we risk being ignored. Our bloc is strong, but only if we speak with one voice.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent and patient. Our three red lines are non-negotiable: Commission opinions must be non-binding, no autonomous investigative powers for Brussels, and national screening mechanisms must remain voluntary. If you can put those into the text, we can talk; otherwise our votes stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three red lines: non-binding Commission opinions, no autonomous investigative powers, voluntary national screening mechanisms."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent for four rounds: non-binding Commission opinions, voluntary national screening, and full Member State discretion. If you table a compromise reflecting those three points, we will support the file; otherwise our vote is against. The clock is running.",
+   "stance_claim": "AGAINST",
+   "demand": "Table a compromise with non-binding Commission opinions, voluntary national screening, and full Member State discretion."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains ready to support the file, but we need the final text to keep Commission opinions non-binding and national mechanisms flexible. If you can hold that balance, we will help you build the majority.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain constructive, but our red lines are unchanged: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've held our line for eight rounds. The rapporteur is stalling. Let's make our joint condition public now — 254, 255, 280 — or we walk together and take our votes elsewhere. Our bloc is the leverage; use it.",
+   "stance_claim": "FOR",
+   "demand": "Amendments 254, 255, and 280 must be included in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains unshakable: this regulation is a Brussels power grab. We will only support a text that keeps Commission opinions non-binding, gives the Commission no autonomous investigative powers, and leaves national screening mechanisms entirely voluntary. No cosmetic tweaks will change our position.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to make Commission opinions non-binding, strip autonomous investigative powers, and make national screening mechanisms voluntary."
+  },
+  {
+   "round": 9,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ECR",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 9,
+   "phase": "reply",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent for five rounds: non-binding Commission opinions, voluntary national screening mechanisms, and full Member State discretion over final decisions. Table a compromise reflecting those three points and we will support the file; otherwise our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Table a compromise with non-binding Commission opinions, voluntary national screening, and full Member State discretion."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support the text, but our condition is unchanged: explicit language that Commission opinions are advisory and Member States retain the final say. Add that and we will commit our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+   "commitment": {
+    "condition": "If explicit language is added that Commission opinions are advisory and Member States retain final say.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We've held our line for eight rounds and the rapporteur is still stalling. Let's make our joint condition public now — 254, 255, 280 — or we walk together and take our votes elsewhere. Our bloc is the leverage; use it.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We have been consistent: this regulation as drafted is a Brussels power grab. Our three red lines — non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening — are the only acceptable basis. Without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three red lines in the final text.",
+   "commitment": {
+    "condition": "If the final text includes our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent for five rounds. Our three red lines are non-negotiable: non-binding Commission opinions, voluntary national screening mechanisms, and full Member State discretion over final decisions. Table a compromise reflecting those and we will support the file; otherwise our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Table a compromise with non-binding Commission opinions, voluntary national screening, and full Member State discretion.",
+   "commitment": {
+    "condition": "If the compromise reflects our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains ready to support the file if the final text keeps Commission opinions non-binding and national mechanisms flexible. We can help you hold the centre against the extremes — but that balance is our red line.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We remain constructive, but our red lines are unchanged: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. Without those, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We have been clear for nine rounds: our support is conditional on amendments 254, 255, and 280 — social impact, labour and environmental standards, and mandatory trade union consultation. The rapporteur has not moved. We will not be taken for granted; without these, we vote against and urge our allies to do the same.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 254, 255, and 280 in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN has been consistent for nine rounds: this regulation is a Brussels power grab. Our three red lines — non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening — are the only acceptable basis. Without them, we vote against, and no cosmetic tweaks will change that.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to keep Commission opinions non-binding, strip autonomous investigative powers, and make national screening mechanisms voluntary."
+  },
+  {
+   "round": 10,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support this file, but our condition is unchanged: explicit language that Commission opinions are advisory and Member States retain the final say. Add that and we will commit our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+   "commitment": {
+    "condition": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We have been patient for nine rounds, but the rapporteur is still stalling. Our joint condition — amendments 254, 255, 280 — must be made public now, together, or we walk and take our votes elsewhere. Our bloc is our leverage; let's use it before it's too late.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been patient for ten rounds, but our three red lines remain non-negotiable: non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening. If you can put those into the text, we can move to support; otherwise our votes stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three red lines: non-binding opinions, no autonomous investigative powers, voluntary national screening.",
+   "commitment": {
+    "condition": "If the final text includes our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been patient for five rounds, but the text still ignores our three red lines. Table a compromise that makes Commission opinions non-binding, keeps national screening voluntary, and leaves final decisions to Member States — then we will support. Otherwise, our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Non-binding Commission opinions, voluntary national screening, full Member State discretion over final decisions."
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains ready to support the file if the final text keeps Commission opinions non-binding and national mechanisms flexible. We can help you hold the centre against the extremes — but that balance is our red line, and we need your assurance it will hold.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible."
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been patient for ten rounds, but our three red lines remain non-negotiable: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. We are ready to vote FOR if you put these into the compromise package — otherwise we cannot support the text.",
+   "stance_claim": "FOR",
+   "demand": "Include mandatory national screening, full transparency, and exclusion of human rights/environmental abuse-linked investments in the compromise package."
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've held our line for ten rounds and the rapporteur is still stalling. Let's make our joint condition public now — 254, 255, 280 — or we walk together and take our votes elsewhere. Our bloc is our leverage; use it before it's too late.",
+   "stance_claim": "FOR",
+   "demand": "Amendments 254, 255, and 280 must be included in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN has been clear for ten rounds: this regulation is a Brussels power grab. Our three red lines — non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening — are the only acceptable basis. Without them, we vote against, and no cosmetic tweaks will change that.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep Commission opinions non-binding, no autonomous investigative powers, and national screening mechanisms voluntary."
+  },
+  {
+   "round": 11,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We have been patient for ten rounds. Our condition remains unchanged: explicit language that Commission opinions are advisory and Member States retain the final say. Add that and we will commit our votes FOR immediately.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+   "commitment": {
+    "condition": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We have one round left. Our joint condition — 254, 255, 280 — must be stated publicly now, together, or we both vote against and make clear the rapporteur chose to ignore us. Let's lock it in.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been patient for eleven rounds, but our three red lines remain non-negotiable: non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening. If you can put those into the text, we can move to support; otherwise our votes stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three red lines: non-binding opinions, no autonomous investigative powers, voluntary national screening.",
+   "commitment": {
+    "condition": "If the final text includes our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent for six rounds. Our three red lines are non-negotiable: non-binding Commission opinions, voluntary national screening, and full Member State discretion over final decisions. Table a compromise reflecting those and we will support the file; otherwise our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding, keep national screening voluntary, and leave final decisions to Member States.",
+   "commitment": {
+    "condition": "If the compromise reflects our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain ready to support the file if the final text keeps Commission opinions non-binding and national mechanisms flexible. That balance is our red line, and we need your assurance it will hold in the final compromise.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible."
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been patient for eleven rounds, but our three red lines remain non-negotiable: mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction. We are ready to vote FOR if you put these into the compromise package — otherwise we cannot support the text.",
+   "stance_claim": "FOR",
+   "demand": "Include mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction in the compromise package."
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "This is the final round. We have been patient for eleven rounds, but our three amendments — 254, 255, and 280 — are the price for our support. Bring them into the text now, or we vote against and take our allies with us.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 254, 255, and 280 in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 11,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain fully aligned with you. The rapporteur has not moved an inch on our red lines — non-binding opinions, no Commission investigative powers, voluntary national screening. We vote against together unless the text is rewritten to respect national sovereignty.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to make Commission opinions non-binding, strip autonomous investigative powers, and keep national screening voluntary.",
+   "commitment": {
+    "condition": "If the final text keeps Commission opinions non-binding and national mechanisms voluntary",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 12,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been clear for twelve rounds: our support depends on the three red lines — non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening. Put those in the text and we can talk; otherwise, our votes stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three red lines: non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening.",
+   "commitment": {
+    "condition": "If the final text includes our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We have been patient for eleven rounds. Our condition remains explicit language that Commission opinions are advisory and Member States retain the final say. Add that and we commit our votes FOR now.",
+   "stance_claim": "FOR",
+   "demand": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+   "commitment": {
+    "condition": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "This is the final round. We have held our line for eleven rounds; the rapporteur has not moved. Let's make our joint condition public now — 254, 255, 280 — or we both vote against and make clear the rapporteur chose to ignore us. Lock it in with me.",
+   "stance_claim": "FOR",
+   "demand": "GUE_NGL publicly joins us on amendments 254, 255, 280.",
+   "commitment": {
+    "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Twelve rounds of patience, and our three red lines remain untouched: non-binding Commission opinions, no autonomous investigative powers, and voluntary national screening. This is your last chance to put them in the text — otherwise our votes stay against, and we will say so publicly.",
+   "stance_claim": "AGAINST",
+   "demand": "Insert our three red lines into the final text.",
+   "commitment": {
+    "condition": "If the final text includes our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent for seven rounds. Our three red lines are non-negotiable: non-binding Commission opinions, voluntary national screening, and full Member State discretion over final decisions. Table a compromise reflecting those and we will support the file; otherwise our vote is against.",
+   "stance_claim": "AGAINST",
+   "demand": "Make Commission opinions non-binding, keep national screening voluntary, and leave final decisions to Member States.",
+   "commitment": {
+    "condition": "If the compromise reflects our three red lines",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains ready to support the file if the final text keeps Commission opinions non-binding and national mechanisms flexible. We need your explicit assurance that this balance will hold in the final compromise — that is our red line, and we will help you build the majority on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Final text keeps Commission opinions non-binding and national mechanisms flexible.",
+   "commitment": {
+    "condition": "Final text keeps Commission opinions non-binding and national mechanisms flexible.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "This is the final round. We have been constructive for eleven rounds, but our three red lines — mandatory national screening for all Member States, full transparency in decisions, and an explicit exclusion of investments linked to human rights abuses or environmental destruction — have not been addressed. Put them in the compromise package now, and we will vote FOR; otherwise, we cannot support this text.",
+   "stance_claim": "FOR",
+   "demand": "Include mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction in the compromise package.",
+   "commitment": {
+    "condition": "If these three red lines are included in the final compromise package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We have been clear for twelve rounds: our support is conditional on amendments 254, 255, and 280 — social impact, labour and environmental standards, and mandatory trade union consultation. The rapporteur has not moved. We will vote against this text and urge our allies to do the same.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 254, 255, and 280 in the final text.",
+   "commitment": {
+    "condition": "If amendments 254, 255, and 280 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 12,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "Twelve rounds and the rapporteur still refuses to touch our three red lines: non-binding Commission opinions, no autonomous investigative powers, voluntary national screening. This text remains a Brussels power grab, and we will vote against it. No cosmetic tweaks will change that.",
+   "stance_claim": "AGAINST",
+   "demand": "Rewrite the text to make Commission opinions non-binding, strip autonomous investigative powers, and make national screening mechanisms voluntary."
+  },
+  {
+   "round": 12,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Round 12 is over: the rules force the vote."
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR: the text preserves Member States' final say on investments in their territory, with Commission opinions advisory only — a balanced, security-focused framework we can support.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"Vote AGAINST: the rapporteur ignored our joint condition on amendments 254, 255, and 280 — social impact, labour and environmental standards, and mandatory trade union consultation. We stand with workers and public interest; no support without these safeguards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this Brussels power grab — our three red lines were ignored: non-binding Commission opinions, no autonomous investigative powers, voluntary national screening.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against: this text still centralises control in Brussels — Commission opinions remain binding in practice, national screening is mandatory, and Member States lose final discretion. Our three red lines were ignored.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR: the text keeps Commission opinions non-binding and national mechanisms flexible — our red line holds, and this is the balanced, pro-single-market outcome we negotiated.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Our three red lines — mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction — were ignored. We cannot support a text that leaves EU security and values exposed.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote AGAINST: the rapporteur ignored our three core demands — social impact assessments, labour/environmental standards, and mandatory trade union consultation. We do not trade away workers' rights for a security framework that serves capital.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 12,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote AGAINST this Brussels power grab: non-binding opinions, no autonomous investigative powers, and voluntary national screening are non-negotiable. The text ignores our red lines.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text preserves Member States' final say on investments in their territory, with Commission opinions advisory only — a balanced, security-focused framework we can support.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST: the rapporteur ignored our joint condition on amendments 254, 255, and 280 — social impact, labour and environmental standards, and mandatory trade union consultation. We stand with workers and public interest; no support without these safeguards.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels power grab — our three red lines were ignored: non-binding Commission opinions, no autonomous investigative powers, voluntary national screening.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against: this text still centralises control in Brussels — Commission opinions remain binding in practice, national screening is mandatory, and Member States lose final discretion. Our three red lines were ignored.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text keeps Commission opinions non-binding and national mechanisms flexible — our red line holds, and this is the balanced, pro-single-market outcome we negotiated.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Our three red lines — mandatory national screening, full transparency, and exclusion of investments linked to human rights abuses or environmental destruction — were ignored. We cannot support a text that leaves EU security and values exposed.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST: the rapporteur ignored our three core demands — social impact assessments, labour/environmental standards, and mandatory trade union consultation. We do not trade away workers' rights for a security framework that serves capital.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote AGAINST this Brussels power grab: non-binding opinions, no autonomous investigative powers, and voluntary national screening are non-negotiable. The text ignores our red lines.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 124,
+   "AGAINST": 389,
+   "ABSTENTION": 114
+  },
+  "counts_before_noise": {
+   "FOR": 231,
+   "AGAINST": 384,
+   "ABSTENTION": 12
+  },
+  "seats": 717,
+  "cast": 627,
+  "votes_cast": 513,
+  "uncounted": 90,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 4,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 57,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.25,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 183,
+    "counts": {
+     "FOR": 60,
+     "AGAINST": 36,
+     "ABSTENTION": 66
+    },
+    "did_not_vote": 21,
+    "line": "ABSTENTION",
+    "off_line_share": 0.5925925925925926,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 27,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 0,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 46,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.061224489795918366,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 34,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.10526315789473684,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 14,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.36363636363636365,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 42,
+     "ABSTENTION": 18
+    },
+    "did_not_vote": 16,
+    "line": "AGAINST",
+    "off_line_share": 0.391304347826087,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 38,
+     "AGAINST": 17,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 12,
+    "line": "FOR",
+    "off_line_share": 0.4153846153846154,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 116,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 17,
+    "line": "AGAINST",
+    "off_line_share": 0.025210084033613446,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -237,
+   "pre_noise_margin": -130,
+   "for": 124,
+   "for_before_noise": 231
+  },
+  "objectives": [
+   {
+    "id": "override-stays-binding",
+    "text": "The Commission's view keeps procedural teeth: a non-binding opinion with a duty to transmit the underlying documents is a tolerable concession, but no clause may make screening the sole and sovereign matter of the Member State.",
+    "survives": true
+   },
+   {
+    "id": "commission-can-investigate",
+    "text": "The Commission keeps an information channel of its own: request-based information gathering from the investor is a tolerable concession, but Article 9a may not be deleted outright.",
+    "survives": true
+   },
+   {
+    "id": "risk-test-stays-security",
+    "text": "The risk criteria stay about security and democratic integrity — media pluralism, elections, education — and do not grow social clauses: job losses, environmental risk and public ownership of sectors are not screening grounds.",
+    "survives": true
+   },
+   {
+    "id": "lists-stay-updatable",
+    "text": "The Commission keeps the delegated-act powers that let the lists of Union-interest projects and critical technologies be updated; striking Articles 19 and 20 freezes the Regulation on the day it is signed.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 12,
+     "commitment": {
+      "condition": "If the compromise reflects our three red lines",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 12,
+     "commitment": {
+      "condition": "Explicit language that Commission opinions are advisory and Member States retain the final say.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 11,
+     "commitment": {
+      "condition": "If the final text keeps Commission opinions non-binding and national mechanisms voluntary",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 12,
+     "commitment": {
+      "condition": "If these three red lines are included in the final compromise package",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 12,
+     "commitment": {
+      "condition": "If amendments 254, 255, and 280 are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 12,
+     "commitment": {
+      "condition": "If the final text includes our three red lines",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 12,
+     "commitment": {
+      "condition": "Final text keeps Commission opinions non-binding and national mechanisms flexible.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 12,
+     "commitment": {
+      "condition": "GUE_NGL publicly joins us on amendments 254, 255, 280",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 17
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "GREEN_EFA",
+     "round": 12,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 12,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 12,
+      "phase": "slot",
+      "speaker": "SD",
+      "channel": "GUE_NGL+SD",
+      "canned": false
+     }
+    },
+    {
+     "group": "SD",
+     "round": 12,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 3,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:57:52+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

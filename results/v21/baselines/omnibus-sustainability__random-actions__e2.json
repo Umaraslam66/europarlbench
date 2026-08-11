@@ -1,0 +1,1101 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "omnibus-sustainability",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4212,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports cutting red tape for our businesses, especially SMEs, but we will not abandon the core goals of the Green Deal. We are ready to work with all groups on a balanced compromise that keeps sustainability reporting meaningful for the largest companies while protecting smaller ones from disproportionate burdens.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A clear commitment to maintain robust reporting for companies above 1,000 employees and a proportionate voluntary standard for others."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We cannot accept a proposal that guts the CSDDD and CSRD to the point where only a handful of giants remain covered. Our amendments keep the 3,000-employee threshold and protect stakeholder consultation and transition plans. We are open to reducing burdens for SMEs, but not at the cost of abandoning due diligence for the largest companies.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the CSDDD scope at 3,000+ employees and preserve transition plan and stakeholder consultation obligations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Commission's proposal is still far too heavy. We need to cut the burden to the bone: only companies above 3,000 employees and €900 million turnover should report, and value-chain demands must stop at that same line. Anything less is just green tape strangling our SMEs.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the reporting threshold to 3,000 employees and €900 million turnover, and cap value-chain obligations at that level."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR is clear: this omnibus is a step in the right direction but still leaves too much green tape on the backs of our SMEs and mid-caps. We will fight to raise the reporting threshold to 3,000 employees and €900 million turnover, and to scrap the transition plan and stakeholder engagement burdens entirely. Only the true giants should face these costs — everyone else should be free to grow.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the CSRD/CSDDD scope to companies with over 3,000 employees and €900 million turnover; delete transition plan and stakeholder engagement obligations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is committed to a simplification that genuinely helps SMEs and mid-caps without dismantling the EU's sustainability ambitions. We will not support a race to the bottom that leaves only a handful of giants covered; we need a balanced threshold and a workable value-chain approach that protects smaller companies while keeping the largest accountable.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A compromise that keeps meaningful due diligence for the largest companies while raising the threshold to around 1,000 employees and protecting SMEs from value-chain data requests."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Commission's proposal would gut the CSRD and CSDDD, leaving only a handful of giants covered and abandoning the vast majority of large companies to unchecked environmental and social harm. We will fight to keep the 1,000-employee threshold and preserve meaningful due diligence, transition plans, and stakeholder consultation for all companies that remain in scope. Simplification must not become deregulation.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold and retain core due diligence and reporting obligations for all companies above it."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "This omnibus is a deregulatory assault on the Green Deal and on workers' rights. We will not accept gutting due diligence to a 1,000-employee threshold while letting the biggest polluters off the hook. Our amendments keep the 3,000-employee line, protect transition plans and stakeholder consultation, and reject any weakening of value-chain responsibility.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 3,000-employee threshold and preserve transition plans and stakeholder consultation for all companies in scope."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's omnibus is still a bureaucratic monster. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this green tape. SMEs and mid-caps must be freed entirely, and value-chain demands must stop at that line.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the reporting threshold to 5,000 employees and €1 billion turnover, and exempt all companies below that from value-chain obligations."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced compromise that keeps the 1,000-employee threshold for the largest companies but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold but add a €50M turnover/€25M balance-sheet floor, and strengthen the value-chain cap to protect all companies up to 1,000 employees."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We cannot accept a text that guts the CSDDD to a 1,000-employee threshold while dropping transition plans and stakeholder consultation. Our red line is keeping meaningful due diligence for companies above 3,000 employees and preserving the core climate and stakeholder protections. We are ready to negotiate on the value-chain cap and voluntary standard, but not on the back of workers and the planet.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 3,000-employee threshold for due diligence and retain transition plans and stakeholder consultation for companies in scope."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Commission's omnibus is still a bureaucratic monster. We demand the threshold be raised to 3,000 employees and €900 million turnover — only the true giants should face this green tape. SMEs and mid-caps must be freed entirely, and value-chain demands must stop at that line.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the reporting threshold to 3,000 employees and €900 million turnover, and scrap transition plan and stakeholder engagement burdens."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification, but this Commission text still leaves too many companies trapped in green tape. We will only back a final deal that raises the threshold to at least 1,750 employees and €450 million turnover, scraps the transition plan and stakeholder overreach, and fully protects mid-caps from value-chain demands. Anything less keeps the bureaucratic monster alive.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 1,750 employees and €450 million turnover, repeal transition plan and stakeholder consultation obligations, and cap value-chain demands at 1,000 employees."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a genuinely balanced compromise, but the current text goes too far in hollowing out due diligence. We need a workable middle ground: keep the 1,000-employee threshold but strengthen the value-chain proportionality and the voluntary standard, and ensure our amendments on data access and civil liability are reflected. We're ready to engage constructively if you move toward that.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold, but incorporate our amendments on value-chain proportionality, data access, and a balanced civil liability provision."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We will not let this omnibus become a race to the bottom. Our amendments defend the 1,000-employee threshold, keep transition plans and stakeholder consultation intact, and reject any weakening of value-chain responsibility. If the final text strips these protections, we vote no.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, preserve transition plans and stakeholder consultation, and maintain value-chain responsibility for all in-scope companies."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We both know this omnibus is a gift to the biggest polluters, dressed up as simplification. If you want our votes to hold the line on due diligence and reporting, we need a firm commitment to keep the 1,000-employee threshold and protect transition plans and stakeholder consultation. Can we count on you to push back against the EPP's race to the bottom?",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold and protect transition plans and stakeholder consultation in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's text is still a bureaucratic monster. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this green tape. SMEs and mid-caps must be freed entirely, and value-chain demands must stop at that line.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 5,000 employees and €1 billion turnover, and exempt all companies below that from value-chain obligations."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We cannot support the text as it stands. Our red lines are keeping due diligence for companies above 3,000 employees, preserving transition plans and stakeholder consultation, and not weakening value-chain protections for smaller firms. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep CSDDD scope at 3,000+ employees, retain transition plans and stakeholder consultation, and protect value-chain obligations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a compromise that keeps the 1,000-employee threshold but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold with a turnover/balance-sheet floor and a value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your red lines on the 1,000-employee threshold, transition plans, and stakeholder consultation. Let's coordinate our amendments and voting strategy to block any weakening — our combined votes are essential to hold the line against the EPP's race to the bottom.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep due diligence for companies above 3,000 employees, preserve transition plans and stakeholder consultation, and protect value-chain protections for smaller firms.",
+   "commitment": {
+    "condition": "If you commit to voting against any text that weakens these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support a deal that truly frees mid-caps and SMEs from this green tape. Raise the threshold to 3,000 employees and €900 million turnover, scrap the value-chain trickle-down entirely, and we are in. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 3,000 employees and €900 million turnover, and fully exempt all companies below that from value-chain reporting demands.",
+   "commitment": {
+    "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains clear: this omnibus must cut the green tape, not rearrange it. We will only support a final deal that raises the threshold to at least 1,750 employees and €450 million turnover, scraps the transition plan and stakeholder overreach, and fully protects mid-caps from value-chain demands. Anything less keeps the bureaucratic monster alive.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise threshold to 1,750 employees/€450m, scrap transition plan and stakeholder overreach, protect mid-caps from value-chain demands."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can be a constructive partner, but the current text risks gutting due diligence while still overburdening mid-caps. We need a credible middle: keep the 1,000-employee threshold, but strengthen the value-chain proportionality and voluntary standard, and reflect our amendments on data access and civil liability. Move toward that and we can deliver a broad majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold, strengthen value-chain proportionality and the voluntary standard, and include our amendments on data access and civil liability."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We will not accept a deal that guts the CSDDD's core protections. Our amendments keep the 1,000-employee threshold, preserve transition plans and stakeholder consultation, and maintain value-chain responsibility. If the final text strips these, we vote no — and we will fight every attempt to turn this omnibus into a deregulation free-for-all.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain responsibility intact."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "This omnibus is a deregulation gift to the biggest polluters, dressed up as simplification. We will not accept any deal that guts the CSDDD's core protections — the 1,000-employee threshold, transition plans, and stakeholder consultation must stay. If the final text strips these, we vote no.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, and stakeholder consultation intact."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's text is still a bureaucratic monster. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this green tape. SMEs and mid-caps must be freed entirely, and value-chain demands must stop at that line.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 5,000 employees and €1 billion turnover, and exempt all companies below that from value-chain demands."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our support is not for sale. We will only back a text that keeps the 1,000-employee threshold, preserves transition plans and stakeholder consultation, and maintains value-chain responsibility. If you deliver that, we can talk; if not, we vote no.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain responsibility intact."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a compromise that keeps the 1,000-employee threshold but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold with a turnover/balance-sheet floor and a value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our group remains firmly against the current text. We can only move if you commit to keeping the 3,000-employee threshold for due diligence, preserving transition plans and stakeholder consultation, and not weakening value-chain protections for smaller firms. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep due diligence for companies above 3,000 employees, preserve transition plans and stakeholder consultation, and maintain value-chain protections."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged and firm: raise the threshold to 3,000 employees and €900 million turnover, and scrap value-chain obligations for everyone below that line. Deliver that in the final text and we will vote FOR; otherwise we remain against.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 3,000 employees and €900 million turnover and remove value-chain obligations for companies below that line.",
+   "commitment": {
+    "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if the threshold goes to 1,750 employees and €450m turnover, transition plans and stakeholder consultation are scrapped, and value-chain demands stop at 1,000 employees. That is our bottom line for a yes.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise threshold to 1,750 employees/€450m, delete transition plans and stakeholder overreach, cap value-chain at 1,000 employees."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can be the bridge here, but we need a credible middle: keep the 1,000-employee threshold, strengthen the voluntary standard and value-chain proportionality, and fold in our amendments on data access and civil liability. Move on those and we can deliver a broad majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Reflect our amendments on data access and civil liability, and keep the 1,000-employee threshold with stronger value-chain proportionality."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We remain firm: this omnibus must not become a deregulation vehicle. Our red lines are the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain responsibility. We will vote against any text that crosses them.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain responsibility intact."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need you to hold the line with us against the EPP's race to the bottom. If you commit to keeping the 1,000-employee threshold and preserving transition plans and stakeholder consultation, we can form a blocking minority together. Will you stand with us?",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, and stakeholder consultation in the final text.",
+   "commitment": {
+    "condition": "If SD joins us in opposing any weakening of these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's proposal is still a bureaucratic monster. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this green tape. SMEs and mid-caps must be freed entirely, and value-chain demands must stop at that line.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 5,000 employees and €1 billion turnover, and exempt all companies below that from value-chain demands."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a compromise that keeps the 1,000-employee threshold but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold with a turnover/balance-sheet floor and a value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We remain aligned on the core red lines — 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections. Let's coordinate our amendments and voting strategy to ensure no weakening passes; our combined votes are essential.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections intact.",
+   "commitment": {
+    "condition": "If you commit to voting against any text that weakens these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is clear and unchanged: raise the threshold to 3,000 employees and €900 million turnover, and scrap value-chain obligations for everyone below that line. Deliver that in the final text and we vote FOR; otherwise we remain against.",
+   "stance_claim": "FOR",
+   "demand": "Raise the threshold to 3,000 employees and €900 million turnover and remove value-chain obligations for companies below that line.",
+   "commitment": {
+    "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a deal if the threshold moves to 1,750 employees and €450m turnover, transition plans and stakeholder consultation are scrapped, and value-chain demands stop at 1,000 employees. That is our bottom line — deliver that and we are with you.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise threshold to 1,750 employees/€450m, scrap transition plans and stakeholder consultation, cap value-chain at 1,000 employees.",
+   "commitment": {
+    "condition": "If those three conditions are met in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can be the bridge to a majority, but the current text still risks hollowing out due diligence while overburdening mid-caps. Fold in our amendments on value-chain data access and civil liability, keep the 1,000-employee threshold, and we'll deliver Renew's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on value-chain data access and civil liability, keep the 1,000-employee threshold."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to lock in our shared red lines now. Let's table joint amendments on the 1,000-employee threshold, transition plans, and stakeholder consultation — and commit to voting together against any weakening. Our combined strength is the only thing standing between this file and a deregulation disaster.",
+   "stance_claim": "AGAINST",
+   "demand": "Joint amendments preserving our red lines and a coordinated no vote if they fail.",
+   "commitment": {
+    "condition": "If SD joins us on these amendments and votes with us against any weakening",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need your clear commitment now: if you join us in opposing any weakening of the 1,000-employee threshold, transition plans, and stakeholder consultation, we can hold a blocking minority together. Our votes are on the line — will you stand with us?",
+   "stance_claim": "AGAINST",
+   "demand": "SD must commit to opposing any weakening of the 1,000-employee threshold, transition plans, and stakeholder consultation.",
+   "commitment": {
+    "condition": "If SD commits to opposing any weakening of these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is unchanged: the Commission's text still burdens mid-sized companies with green tape. Raise the threshold to 5,000 employees and €1 billion turnover, and we can talk. Otherwise, we remain firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the CSRD/CSDDD threshold to 5,000 employees and €1 billion turnover."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a compromise that keeps the 1,000-employee threshold but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold with a turnover/balance-sheet floor and a value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to lock our shared red lines now — 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections. Let's table joint amendments and commit to voting together against any weakening; our combined votes are the only thing standing between this file and a deregulation disaster.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections intact.",
+   "commitment": {
+    "condition": "If you commit to voting against any text that weakens these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains firm: raise the threshold to 3,000 employees and €900 million turnover, and scrap value-chain obligations for everyone below that line. Deliver that in the final text and we vote FOR; otherwise we remain against.",
+   "stance_claim": "FOR",
+   "demand": "Raise the threshold to 3,000 employees and €900 million turnover and scrap value-chain obligations for companies below that line.",
+   "commitment": {
+    "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "Our position remains as stated: raise the threshold to 1,750 employees and €450m turnover, scrap transition plans and stakeholder consultation, and cap value-chain demands at 1,000 employees. Deliver that and we are with you; otherwise we stay no.",
+   "stance_claim": "AGAINST",
+   "demand": "Threshold to 1,750 employees/€450m, scrap transition plans and stakeholder consultation, value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can still be the bridge, but the package needs our three amendments on value-chain data access, proportionality for subsidiaries, and civil liability safeguards. Keep the 1,000-employee threshold and we'll bring Renew's votes to a balanced deal.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Fold in Renew amendments 255-258 and keep the 1,000-employee threshold.",
+   "commitment": {
+    "condition": "If those amendments are included and the threshold stays at 1,000 employees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to move now. Let's table our joint amendments on the 1,000-employee threshold, transition plans, and stakeholder consultation in the next round, and commit publicly to voting together against any weakening. Our combined votes are the only credible block to the EPP's deregulation push.",
+   "stance_claim": "AGAINST",
+   "demand": "Joint amendments on our four red lines and a public commitment to vote together against any weakening.",
+   "commitment": {
+    "condition": "If SD tables joint amendments with us on the four red lines and commits to voting against any weakening",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've asked twice and we need a straight answer. If you won't commit to defending the 1,000-employee threshold, transition plans, and stakeholder consultation, we cannot trust this deal. Our votes are against unless you stand with us now.",
+   "stance_claim": "AGAINST",
+   "demand": "SD must publicly commit to opposing any weakening of the 1,000-employee threshold, transition plans, and stakeholder consultation.",
+   "commitment": {
+    "condition": "If SD commits to opposing any weakening of these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's text still leaves too many mid-sized companies trapped in green reporting bureaucracy. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this burden. Until that is on the table, we remain firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the CSRD/CSDDD threshold to 5,000 employees and €1 billion turnover."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a compromise that keeps the 1,000-employee threshold but adds a turnover/balance-sheet floor to avoid catching mid-caps, and we need a clear value-chain cap at 1,000 employees. We will not accept a race to the bottom, but we need real burden reduction for SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep the 1,000-employee threshold with a turnover/balance-sheet floor and a value-chain cap at 1,000 employees."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to lock our shared red lines now — 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections. Let's table joint amendments and commit to voting together against any weakening; our combined votes are the only thing standing between this file and a deregulation disaster.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections intact.",
+   "commitment": {
+    "condition": "If you commit to voting against any text that weakens these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: raise the threshold to 3,000 employees and €900 million turnover, and scrap value-chain obligations for everyone below that line. Deliver that in the final text and we vote FOR; otherwise we remain against.",
+   "stance_claim": "FOR",
+   "demand": "Raise the threshold to 3,000 employees and €900 million turnover and remove value-chain obligations for companies below that line.",
+   "commitment": {
+    "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear and consistent: raise the threshold to 1,750 employees and €450m turnover, scrap transition plans and stakeholder consultation, and cap value-chain demands at 1,000 employees. Deliver that in the final text and we are with you; otherwise our position remains no.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise threshold to 1,750 employees and €450m turnover, scrap transition plans and stakeholder consultation, cap value-chain at 1,000 employees.",
+   "commitment": {
+    "condition": "If those three conditions are met in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We've been patient, but the clock is ticking. Our three amendments on value-chain data access, subsidiary proportionality, and civil liability safeguards are non-negotiable for Renew's support. Keep the 1,000-employee threshold and we'll lock in our votes today.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments 255, 256, 257, and 258; keep the 1,000-employee threshold.",
+   "commitment": {
+    "condition": "If those amendments are included and the threshold stays at 1,000 employees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to move now. Let's table our joint amendments on the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections in the next round, and commit publicly to voting together against any weakening. Our combined votes are the only credible block to the EPP's deregulation push.",
+   "stance_claim": "AGAINST",
+   "demand": "SD tables joint amendments with us on the four red lines and commits to voting against any weakening.",
+   "commitment": {
+    "condition": "If SD tables joint amendments with us on the four red lines and commits to voting against any weakening.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We've asked three times and you've stayed silent. Our votes are against unless you publicly commit to defending the 1,000-employee threshold, transition plans, and stakeholder consultation. If you won't, we'll fight this alone and make sure everyone knows who sold out workers and the planet.",
+   "stance_claim": "AGAINST",
+   "demand": "SD must publicly commit to opposing any weakening of the 1,000-employee threshold, transition plans, and stakeholder consultation.",
+   "commitment": {
+    "condition": "If SD publicly commits to opposing any weakening of these core protections",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The Commission's text still leaves too many mid-sized companies trapped in green reporting bureaucracy. We demand the threshold be raised to 5,000 employees and €1 billion turnover — only the true giants should face this burden. Until that is on the table, we remain firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Raise the threshold to 5,000 employees and €1 billion turnover."
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the compromise: it delivers real burden reduction for SMEs and mid-caps while keeping sustainability reporting for the largest companies — a balanced, competitiveness-driven outcome.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"Vote against this deregulation that guts due diligence, transition plans, and stakeholder protections — we will not abandon workers or the planet for competitiveness.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"The final text fails to raise the threshold to 3,000 employees and €900 million turnover and does not scrap value-chain obligations for companies below that line — vote against this green tape.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"The final text fails to deliver our three red lines — threshold at 1,750 employees/€450m, scrapping transition plans and stakeholder consultation, and capping value-chain demands at 1,000 employees. We vote no.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: it keeps the 1,000-employee threshold and our amendments on value-chain data access, subsidiary proportionality, and civil liability safeguards are included — a balanced simplification that cuts red tape without gutting due diligence.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this deregulation: it guts the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections. We will not abandon the Green Deal for competitiveness.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this omnibus: it guts the CSRD and CSDDD, shields polluters, and betrays workers and the planet — no compromise on our red lines.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"The Commission's text still burdens mid-sized companies with green reporting bureaucracy. We demand the threshold be raised to 5,000 employees and €1 billion turnover. Until then, we vote against.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers real burden reduction for SMEs and mid-caps while keeping sustainability reporting for the largest companies — a balanced, competitiveness-driven outcome.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation that guts due diligence, transition plans, and stakeholder protections — we will not abandon workers or the planet for competitiveness.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "The final text fails to raise the threshold to 3,000 employees and €900 million turnover and does not scrap value-chain obligations for companies below that line — vote against this green tape.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "The final text fails to deliver our three red lines — threshold at 1,750 employees/€450m, scrapping transition plans and stakeholder consultation, and capping value-chain demands at 1,000 employees. We vote no.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it keeps the 1,000-employee threshold and our amendments on value-chain data access, subsidiary proportionality, and civil liability safeguards are included — a balanced simplification that cuts red tape without gutting due diligence.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation: it guts the 1,000-employee threshold, transition plans, stakeholder consultation, and value-chain protections. We will not abandon the Green Deal for competitiveness.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this omnibus: it guts the CSRD and CSDDD, shields polluters, and betrays workers and the planet — no compromise on our red lines.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "The Commission's text still burdens mid-sized companies with green reporting bureaucracy. We demand the threshold be raised to 5,000 employees and €1 billion turnover. Until then, we vote against.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 272,
+   "AGAINST": 323,
+   "ABSTENTION": 27
+  },
+  "counts_before_noise": {
+   "FOR": 241,
+   "AGAINST": 373,
+   "ABSTENTION": 8
+  },
+  "seats": 719,
+  "cast": 622,
+  "votes_cast": 595,
+  "uncounted": 97,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 61,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 12,
+    "line": "AGAINST",
+    "off_line_share": 0.08955223880597014,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 157,
+     "AGAINST": 0,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 27,
+    "line": "FOR",
+    "off_line_share": 0.024844720496894408,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 23,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 45,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 40,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 6,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 1,
+    "line": "FOR",
+    "off_line_share": 0.3448275862068966,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 28,
+     "AGAINST": 30,
+     "ABSTENTION": 17
+    },
+    "did_not_vote": 10,
+    "line": "AGAINST",
+    "off_line_share": 0.6,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 62,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.03125,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 117,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 18,
+    "line": "AGAINST",
+    "off_line_share": 0.00847457627118644,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -89,
+   "pre_noise_margin": -120,
+   "for": 272,
+   "for_before_noise": 241
+  },
+  "objectives": [
+   {
+    "id": "reporting-threshold-holds-at-1000",
+    "text": "Sustainability reporting keeps the committee's number — 1 000 employees and EUR 450 million — with no second cut to 1 750 or 3 000 employees.",
+    "survives": true
+   },
+   {
+    "id": "liability-question-stays-open",
+    "text": "Civil liability may move to national law, but the door stays open: the directive's review keeps asking whether Union-level liability rules are needed.",
+    "survives": true
+   },
+   {
+    "id": "penalties-keep-teeth",
+    "text": "The 5 % ceiling on fines stays and the Article 22 supervisory duty stays — penalties do not soften into non-binding guidance with the floor deleted.",
+    "survives": true
+   },
+   {
+    "id": "due-diligence-directive-survives",
+    "text": "The due-diligence directive is cut back, not killed: no repeal of Directive (EU) 2024/1760.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 7,
+     "commitment": {
+      "condition": "If those three conditions are met in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 7,
+     "commitment": {
+      "condition": "If SD tables joint amendments with us on the four red lines and commits to voting against any weakening.",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 7,
+     "commitment": {
+      "condition": "If SD publicly commits to opposing any weakening of these core protections",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 7,
+     "commitment": {
+      "condition": "If the final text raises the threshold to 3,000 employees and €900 million turnover and removes value-chain obligations for companies below that line.",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 7,
+     "commitment": {
+      "condition": "If those amendments are included and the threshold stays at 1,000 employees",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 7,
+     "commitment": {
+      "condition": "If you commit to voting against any text that weakens these core protections",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "SD"
+     ],
+     "stance": "AGAINST",
+     "channel": "GREEN_EFA+SD",
+     "exchanges_before": 7
+    },
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "AGAINST",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 5
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "PFE",
+     "round": 5,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 5,
+      "phase": "primary",
+      "speaker": "rapporteur",
+      "channel": "public",
+      "canned": true
+     }
+    },
+    {
+     "group": "PFE",
+     "round": 8,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 2,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 8,
+     "for": 272,
+     "short_by": 89
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:04:21+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

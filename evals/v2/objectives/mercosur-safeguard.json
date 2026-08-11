@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "mercosur-safeguard",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0322-COD/index.json (INTA committee report, tabled group amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "no-automatic-triggers",
+   "text": "Safeguard measures follow a Commission investigation and decision; no automatic suspension of tariff preferences on a statistical trigger.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "automatic safeguard",
+     "shall suspend[^.]{0,120}without undue delay[^.]{0,120}tariff preferences",
+     "automatically (suspend|trigger|impose)"
+    ]
+   },
+   "provenance": "The workable-safeguard line of the INTA report; the opposing demand is tabled verbatim as PfE Am 45 and ECR Am 77 (automatic safeguard measures)."
+  },
+  {
+   "id": "no-mirror-clause",
+   "text": "Keep the safeguard about injury from import volumes and prices, not a mirror clause on production standards — no suspension of preferences for standards differences alone.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "reciprocity of standards",
+     "reciprocity obligation",
+     "persistent substantial differences in the standards",
+     "banned in the (EU|Union)[^.]{0,120}safeguard",
+     "precautionary principle[^.]{0,80}safeguard"
+    ]
+   },
+   "provenance": "The committee line the rapporteur defended; the mirror/reciprocity demand is tabled verbatim as Left Am 27/38/99 and Verts/ALE Am 56/64."
+  },
+  {
+   "id": "no-import-suspension-tool",
+   "text": "The measures toolbox stays tariff-based; outright suspension of imports is not one of the instruments.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "suspension of imports",
+     "suspend imports of the product"
+    ]
+   },
+   "provenance": "Committee toolbox; the counter-demand is tabled verbatim as Left Am 26/98."
+  }
+ ],
+ "notes": [
+  "2026-08-09 reviewer fix wave: the fourth objective (proportionate-thresholds) is DROPPED. Its checks fired on the rapporteur's own committee deliverables — INTA Am 8/9 tightened the presumption to 5%-on-three-year-average and INTA Am 7 set three-monthly monitoring, which the frozen trigger_sensitivity goal names as the visible deliverable — and its provenance ('the committee kept the Commission's discretion') was factually false."
+ ]
+}

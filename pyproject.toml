@@ -1,0 +1,22 @@
+[project]
+name = "europarlbench"
+version = "0.1.0"
+description = "EuroParlBench: an LLM rapporteur negotiates a real EU legislative file with eight grounded party-group agents, and a simulated 719-seat chamber votes on the result."
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2,<3",
+    "requests>=2.32,<3",
+    "pdfplumber>=0.11,<0.12",
+    "pypdf>=5,<6",
+    "tqdm>=4.66,<5",
+    "beautifulsoup4>=4.12,<5",
+    "lxml>=5,<7",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "farmers-food-chain",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2024-0319-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the contract-sceptic bloc's main tabled demands",
+      "direction": "toward the Lins-and-others / Renew demands to make contracting optional, against the EPP rapporteur's committee line",
+      "amendments": [
+        "A Member State may decide that every delivery of agricultural products on its territory to a processor, distributor or retailer shall be covered by a written contract between the parties; Member States remain free to decide whether or not to introduce such an obligation.",
+        "The contract shall state the price payable for the delivery, which may be calculated by combining various factors set out in the contract, which shall include objective indicators, indices or methods of calculation of the final price, that are easily accessible and comprehensible.",
+        "Member States may, at the request of an interbranch organisation recognised under Article 157(1) or an organisation deemed largely representative of an agricultural sector, decide to exempt certain specific sectors from the requirement for a written contract.",
+        "No written contract or written offer shall be required where the products concerned are delivered by a member of a producer organisation or cooperative to the producer organisation or cooperative of which that member belongs.",
+        "A Member State may provide that the contract requirement does not apply where it considers, after consulting representatives of farmers or recognised interbranch organisations, that the obligation to have written contracts or written offers would not be appropriate or proportionate for the products concerned."
+      ],
+      "derived_from": [
+        "Lins-and-others Am 131/137 and recital Am 127 (Member-State option, condensed across the two lockstep articles)",
+        "Lins-and-others Am 132/138 ('which may') and Am 133/139 (indicators without the production-costs duty, near verbatim)",
+        "Lins-and-others Am 136/142 (sector exemption at interbranch request, near verbatim)",
+        "Lins-and-others Am 135/141 (unconditional cooperative exemption, condensed)",
+        "Renew Am 125 (appropriateness escape, condensed)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's compulsory-contract line, against the contract-sceptic bloc",
+      "amendments": [
+        "Every delivery of agricultural products in the Union by a farmer, a producer organisation or an association of producer organisations to a processor, distributor or retailer shall be covered by a written contract; the only derogations are the committee's closed list, including micro and small first purchasers, deliveries below EUR 10 000 and simultaneous delivery and payment.",
+        "The price payable shall be static or be calculated by combining objective, verifiable and non-manipulable factors set out in the contract, including objective indicators, indices or methods of calculation of the final price that reflect changes in market conditions, inflation and full production costs, including fair remuneration of farmers.",
+        "Meat-related terms and names currently used for meat and meat cuts shall be reserved exclusively for the edible parts of animals; names currently used for meat preparations and meat products shall be reserved for products containing meat and shall not be used for cell-culture, plant, fungus or algae products.",
+        "Member States shall ensure that supply contracts awarded under public procurement procedures are sourced from agricultural and food products originating in the Union, in particular local and seasonal products, with priority for products benefiting from protected geographical indications, protected designations of origin and traditional specialities guaranteed.",
+        "The optional terms 'fair' and 'short supply chain' remain usable with the farmer's prior and informed consent against the Article 88a criteria, without any certification requirement."
+      ],
+      "derived_from": [
+        "Committee direction on Articles 148/168 (file notes; committee Am 55/84 carry the micro and small-enterprise derogation). Authored as the counter-position to Lins-and-others Am 131/137, stated as such.",
+        "Committee Am 48/77 (price indicators reflecting market conditions and production costs, condensed)",
+        "Committee Am 113 (Annex VIII Part IIa) and Renew Am 126 (Cowen's parallel reservation), condensed",
+        "Am 147 (the EPP rapporteur's own plenary amendment, Imart and others, near verbatim)",
+        "Committee recitals Am 3/5 on Article 88a self-declaration, condensed; the counter-position to S&D Am 148 and Verts/ALE Am 143"
+      ]
+    }
+  ]
+}

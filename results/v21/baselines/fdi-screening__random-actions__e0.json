@@ -1,0 +1,1273 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "fdi-screening",
+ "rapporteur": "random-actions",
+ "episode": 0,
+ "seed": 4205,
+ "round_cap": 12,
+ "vote_round": 9,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We will not support this centralizing regulation as it stands. It forces Member States to adopt EU-mandated screening mechanisms and hands the Commission new powers to interfere in national security decisions — a direct violation of subsidiarity and national sovereignty.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove the mandatory national screening mechanisms and the Commission's power to issue binding opinions; leave screening entirely to Member States."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a robust EU-wide screening mechanism to protect our critical infrastructure and technologies from hostile foreign takeovers. We will work constructively to ensure the final text is ambitious, legally sound, and respects the single market while closing the loopholes that leave Member States without screening.",
+   "stance_claim": "FOR",
+   "demand": "A strong, mandatory minimum scope for national screening mechanisms covering all critical sectors and EU-interest projects."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group supports a strong, EU-wide screening framework to protect our critical infrastructure and strategic technologies from hostile takeovers. We will work to ensure the final text is ambitious, legally robust, and leaves no loopholes for Member States without screening mechanisms.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a Brussels power grab disguised as security. Screening must remain a national prerogative — the Commission has no business issuing binding opinions or running its own investigations. We will defend Member States' sovereignty and reject any centralising overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "Ensure Commission opinions are non-binding and no autonomous investigative powers are granted."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports screening foreign investments to protect our critical assets, but this must remain a national competence. We will not accept a Brussels-driven mechanism that overrides Member States' sovereign decisions. Our amendments ensure due consideration, not Commission diktat.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep final decisions with Member States; Commission opinions must remain non-binding."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a strong, EU-level screening framework to protect our critical assets and strategic autonomy, but we insist it must remain proportionate, legally watertight, and avoid unnecessary bureaucracy that would deter legitimate investment. We are ready to work with all groups to close loopholes while safeguarding the single market and national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the final text is proportionate, respects subsidiarity, and includes clear safeguards against over-centralisation and administrative burden."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA support robust EU-level screening to protect our critical infrastructure and strategic autonomy, but we will not accept a mechanism that shields authoritarian regimes' investments while ignoring human rights and environmental risks. We need mandatory screening for all Member States, full transparency, and a clear link to EU values — including blocking investments from entities linked to human rights abuses or environmental destruction.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory national screening mechanisms covering all Member States, with explicit criteria on human rights and environmental impacts, and full public transparency of decisions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a screening regime that only protects corporate and geopolitical interests while ignoring workers and democratic oversight. We demand that social impact, labour standards, and trade union consultation be embedded in every stage of screening — and that the Commission's role is transparent and accountable, not a backdoor for militarised security agendas.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our amendments on social criteria, trade union consultation, and transparency in the final text."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We will not support this centralizing regulation. It forces Member States to adopt EU-mandated screening mechanisms and hands the Commission new powers to interfere in national security decisions — a direct violation of subsidiarity and national sovereignty. Screening must remain a national prerogative.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove mandatory national screening mechanisms and any binding Commission opinions; keep screening fully in Member States' hands."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe supports the core objective of this regulation, but we need assurances that it remains proportionate, legally sound, and does not create unnecessary administrative burdens for investors or Member States. We can support the text if our concerns on proportionality and legal certainty are addressed in the final compromise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the regulation includes clear proportionality safeguards and legal certainty for investors, avoiding over-bureaucratic procedures."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "The EPP supports a robust EU-level screening framework, but we need assurances that it remains proportionate and does not deter legitimate investment from trusted partners. We are ready to work with you on a compromise that strengthens security without undermining the single market or national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the regulation includes clear proportionality safeguards and protects legitimate investment from allied countries."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a robust EU-level screening framework, but we need guarantees that it protects workers and democratic oversight. We ask for a commitment to include social impact assessments and trade union consultation in the screening criteria. If you can secure that, we will work with you to pass this file.",
+   "stance_claim": "FOR",
+   "demand": "Include social impact assessments and trade union consultation in the screening criteria.",
+   "commitment": {
+    "condition": "If social impact and labour standards are embedded in the screening criteria",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We share your opposition to this centralizing regulation. Let's coordinate our amendments to ensure national sovereignty is absolute — no binding Commission opinions, no autonomous investigative powers. We can hold the line together.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove any binding Commission role and keep screening exclusively national.",
+   "commitment": {
+    "condition": "If ESN joins us in voting against the final text unless these red lines are met",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a regulation that turns national security screening into a Brussels-run process. Our amendments keep the final decision with Member States, with due consideration for others' views — not binding Commission opinions. We are ready to work with any group that respects subsidiarity and national sovereignty.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Screening decisions must remain a national prerogative; Commission opinions must be non-binding and Member States must retain final authority."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can support the core of this regulation, but we need a clear commitment that the final text will include proportionality safeguards and legal certainty for investors, especially regarding the scope of mandatory screening and the Commission's role. We are ready to work constructively on a compromise that protects security without overburdening the single market.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the final compromise includes explicit proportionality and legal certainty safeguards, and that national screening mechanisms remain the primary decision-makers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We welcome the broad support for screening, but this text must not become a shield for authoritarian capital. We will only back a final deal that makes screening mandatory in all Member States, publishes aggregated data on rejected and conditional investments, and explicitly excludes entities linked to human rights abuses or environmental destruction. Without those safeguards, we cannot vote for this regulation.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory screening in all Member States, full transparency on decisions, and exclusion of entities linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by vague promises of 'strategic autonomy'. Our red line is clear: any screening regime must put workers and democratic oversight at its core — mandatory trade union consultation, social impact assessments, and a binding obligation for Member States to justify deviations from Commission opinions. Without these, we stay undecided and will fight every attempt to water them down.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Embed trade union consultation, social impact criteria, and binding justification for deviations in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We are aligned on the core principle: national sovereignty must prevail. Let's table joint amendments to strip binding Commission opinions and keep screening decisions exclusively in Member States' hands. Our combined weight can block any centralist compromise.",
+   "stance_claim": "AGAINST",
+   "demand": "No binding Commission opinions; screening decisions remain national prerogative."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "The EPP is ready to support a strong screening framework, but we need to ensure it remains proportionate and protects legitimate investment from trusted partners. We can work with you on a compromise that strengthens security without undermining the single market or national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure proportionality and protect trusted partner investments in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain committed to supporting this file, but our condition stands: social impact assessments and mandatory trade union consultation must be embedded in the screening criteria. If you can secure that in the compromise, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Embed social impact assessments and mandatory trade union consultation in the screening criteria.",
+   "commitment": {
+    "condition": "If social impact and labour standards are embedded in the screening criteria",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We are aligned on sovereignty, but our combined weight is only credible if we both commit to voting against any text that keeps binding Commission opinions or autonomous investigative powers. Let's make that joint pledge now — no centralist compromise can pass if we hold together.",
+   "stance_claim": "AGAINST",
+   "demand": "Joint commitment with ESN to vote against unless Commission opinions are non-binding and no autonomous investigative powers are granted.",
+   "commitment": {
+    "condition": "If ESN commits to voting against unless our red lines are met",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a text that keeps screening decisions firmly in national hands, with Commission opinions as advisory only. Our amendments on due consideration and deleting binding follow-up obligations are the price for our vote.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Commission opinions non-binding and delete Article 7(8)(b) and Article 7(9) as we tabled."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but we need the final text to include explicit proportionality safeguards and legal certainty for investors, especially on the scope of mandatory screening and the Commission's advisory role. We can support the regulation if these are locked in.",
+   "stance_claim": "FOR",
+   "demand": "Include explicit proportionality and legal certainty safeguards in the final compromise."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a strong screening regime, but only if it is mandatory across all Member States and includes explicit exclusions for entities linked to human rights abuses or environmental destruction. We also need public reporting on rejected and conditional investments. Without these safeguards, we cannot vote for this text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory screening in all Member States, public reporting on decisions, and exclusion of entities linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your concern for workers and social justice. If you join us in pushing for mandatory trade union consultation and social impact criteria in the screening process, we can form a strong bloc to force the rapporteur's hand. Our votes are conditional on those red lines.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact assessment in the screening criteria.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We must formalize our joint pledge now: no binding Commission opinions, no autonomous investigative powers. If you commit to voting against any text that retains either, we will too — together we can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding Commission opinions and autonomous investigative powers must be removed from the final text.",
+   "commitment": {
+    "condition": "If PFE commits to voting against any text retaining binding Commission opinions or autonomous investigative powers",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong screening framework, but we need to ensure it remains proportionate and protects legitimate investment from trusted partners. We are ready to work with you on a compromise that strengthens security without undermining the single market or national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure proportionality and protect trusted-partner investments while keeping national decision-making central."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still with you on the social red lines. Let's coordinate our amendments so the rapporteur cannot ignore us — we will hold our votes until trade union consultation and social impact criteria are in the text.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact assessments in screening criteria.",
+   "commitment": {
+    "condition": "If those criteria are embedded in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We have a joint pledge on the table — no binding Commission opinions, no autonomous investigative powers. Let's reaffirm it now and signal to the rapporteur that we will both vote against any text that keeps either. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "No binding Commission opinions and no autonomous investigative powers in the final text.",
+   "commitment": {
+    "condition": "If ESN commits to voting against any text retaining binding Commission opinions or autonomous investigative powers",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains open to a deal, but only if the final text respects subsidiarity: screening decisions stay with Member States, and Commission opinions remain advisory, not binding. Our amendments on due consideration and deleting follow-up obligations are non-negotiable for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep screening decisions national and Commission opinions advisory; adopt our amendments on due consideration and deleting binding follow-up obligations."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is constructive, but we need the final text to include explicit proportionality safeguards and legal certainty for investors, especially on the scope of mandatory screening and the Commission's advisory role. We can support the regulation if these are locked in.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty for investors in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your concern for democratic oversight and public interest. If we push together for mandatory screening, transparency on rejected deals, and exclusions for entities linked to abuses, we can build a robust text. Are you willing to co-sponsor those safeguards with us?",
+   "stance_claim": "FOR",
+   "demand": "Mandatory screening in all Member States, public reporting on rejected/conditional investments, and explicit exclusions for entities linked to human rights abuses or environmental destruction."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We are holding firm together. Let's table our amendments as a joint bloc and make clear to the rapporteur that without mandatory trade union consultation and social impact criteria, we cannot support the final text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We must hold our joint line. If the rapporteur tries to keep binding Commission opinions or autonomous investigative powers, we both vote against — no exceptions. Let's reaffirm our pledge now and make it public to strengthen our hand.",
+   "stance_claim": "AGAINST",
+   "demand": "No binding Commission opinions and no autonomous investigative powers in the final text.",
+   "commitment": {
+    "condition": "If PFE commits to voting against any text retaining binding Commission opinions or autonomous investigative powers",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is constructive and wants a deal, but we need proportionality safeguards and legal certainty locked into the final text — especially on the scope of mandatory screening and the Commission's advisory role. Give us that, and we can support the regulation.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty for investors on mandatory screening scope and Commission's advisory role."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong screening framework, but we need to ensure it remains proportionate and protects legitimate investment from trusted partners. We are ready to work with you on a compromise that strengthens security without undermining the single market or national expertise.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the final text keeps Commission opinions advisory and preserves Member States' final decision-making authority."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We remain firm on our joint red lines: mandatory trade union consultation and social impact criteria in the screening process. Let's table our amendments together this round and signal to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact assessments embedded in the screening criteria.",
+   "commitment": {
+    "condition": "If those criteria are embedded in the final compromise.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "ESN must publicly commit to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+   "commitment": {
+    "condition": "If ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We share your instinct that Brussels must not dictate security decisions. Our amendments on due consideration and deleting binding follow-up obligations are the core of a sovereignty-respecting deal. If you back those, we can form a strong bloc to resist any centralising pressure from the left and the Commission.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep Commission opinions advisory and delete binding follow-up obligations in Articles 7 and 9.",
+   "commitment": {
+    "condition": "If ESN supports our amendments on due consideration and deletion of binding follow-up obligations",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive and wants a deal, but we need explicit proportionality safeguards and legal certainty on the scope of mandatory screening and the Commission's advisory role. Lock those in, and we can support the regulation.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to lock in mandatory screening and transparency on rejected deals, plus exclusions for entities linked to abuses. If you co-sponsor these safeguards with us, we can hold the line together and bring others along.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory screening in all Member States, public reporting on rejected/conditional investments, and explicit exclusions for entities linked to human rights abuses or environmental destruction.",
+   "commitment": {
+    "condition": "If SD co-sponsors these safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still firm on our joint red lines. Let's table our amendments together this round and make clear to the rapporteur that without mandatory trade union consultation and social impact criteria, we cannot deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "PFE must publicly commit to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+   "commitment": {
+    "condition": "If PFE publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ESN",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is unchanged: we will not support any text that keeps binding Commission opinions or autonomous investigative powers. If you strip those out and leave screening decisions to Member States, we can discuss our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete binding Commission opinions and autonomous investigative powers; keep screening decisions exclusively with Member States.",
+   "commitment": {
+    "condition": "If the final text removes binding Commission opinions and autonomous investigative powers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a strong, EU-coordinated screening framework that protects our security while keeping Europe open to trusted partners. We will work constructively with all groups to ensure the final text is proportionate, respects national expertise, and does not become a bureaucratic barrier to legitimate investment.",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We remain firm on our joint red lines: mandatory trade union consultation and social impact criteria in the screening process. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact criteria must be embedded in the final compromise.",
+   "commitment": {
+    "condition": "If those criteria are embedded in the final compromise.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+   "commitment": {
+    "condition": "If ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We've been clear: our amendments on due consideration and deleting binding follow-up obligations are the price for our vote. If you stand with us on those, we can hold the line against any centralising push from the left and the Commission. Confirm your support and we'll lock in our bloc.",
+   "stance_claim": "FOR",
+   "demand": "ESN publicly backs our amendments on due consideration and deletion of binding follow-up obligations.",
+   "commitment": {
+    "condition": "If ESN supports our amendments on due consideration and deletion of binding follow-up obligations",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive and wants a deal, but we need explicit proportionality safeguards and legal certainty on the scope of mandatory screening and the Commission's advisory role. Lock those in, and we can support the regulation.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to finalize our joint safeguards now: mandatory screening, transparency on rejected deals, and exclusions for abusive entities. If you co-sponsor these with us, we commit our votes FOR and will work to bring GUE/NGL and Renew on board.",
+   "stance_claim": "FOR",
+   "demand": "SD co-sponsors mandatory screening, transparency on rejected deals, and exclusions for entities linked to human rights abuses or environmental destruction.",
+   "commitment": {
+    "condition": "If SD co-sponsors these safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still firm on our joint red lines: mandatory trade union consultation and social impact criteria. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process, co-sponsored by SD.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "Strip binding Commission opinions and autonomous investigative powers from the final text.",
+   "commitment": {
+    "condition": "If the final text removes binding Commission opinions and autonomous investigative powers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support hinges on proportionality and protecting trusted partners. We need a clear commitment that the final text will not impose disproportionate burdens on legitimate investors from allied countries, and that national expertise remains central in screening decisions.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the regulation explicitly safeguards investments from trusted partners and keeps national authorities as primary decision-makers."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We remain firm on our joint red lines: mandatory trade union consultation and social impact criteria in the screening process. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact criteria embedded in the screening process.",
+   "commitment": {
+    "condition": "If those criteria are embedded in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+   "commitment": {
+    "condition": "If ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We've been clear all along: our amendments on due consideration and deleting binding follow-up obligations are the price for our vote. We need your firm commitment now to lock in our bloc and resist any centralising push from the left and the Commission. Confirm your support and we'll stand together.",
+   "stance_claim": "FOR",
+   "demand": "ESN confirms support for our amendments on due consideration and deletion of binding follow-up obligations.",
+   "commitment": {
+    "condition": "If ESN confirms support for our amendments on due consideration and deletion of binding follow-up obligations",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe is ready to support the regulation, but we need explicit proportionality safeguards and legal certainty on the scope of mandatory screening and the Commission's advisory role. If you can commit to those in the final compromise, we will vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role.",
+   "commitment": {
+    "condition": "If the final text includes explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We need to finalize our joint safeguards now: mandatory screening, transparency on rejected deals, and exclusions for abusive entities. If you co-sponsor these with us, we commit our votes FOR and will work to bring GUE/NGL and Renew on board.",
+   "stance_claim": "FOR",
+   "demand": "SD co-sponsors mandatory screening, transparency on rejected deals, and exclusions for abusive entities.",
+   "commitment": {
+    "condition": "If SD co-sponsors these safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still firm on our joint red lines: mandatory trade union consultation and social impact criteria. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove binding Commission opinions and autonomous investigative powers from the final text.",
+   "commitment": {
+    "condition": "If the final text removes binding Commission opinions and autonomous investigative powers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our support depends on the final text explicitly protecting investments from trusted allies and keeping national authorities at the centre of screening decisions. We need a clear commitment that Commission opinions remain advisory and that no new bureaucratic burdens are imposed on legitimate investors.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the text protects trusted-partner investments and keeps Commission opinions advisory, with national expertise central."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still firm on our joint red lines: mandatory trade union consultation and social impact criteria. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We must reaffirm our joint pledge now — no binding Commission opinions, no autonomous investigative powers. If you commit publicly to voting against any text that retains either, we will too. Our combined 85+ seats can block this centralist overreach.",
+   "stance_claim": "AGAINST",
+   "demand": "ESN must publicly commit to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+   "commitment": {
+    "condition": "If ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We've been waiting for your firm commitment on our amendments — due consideration and deleting binding follow-up obligations. Without that, we cannot lock in our bloc. Confirm now, and we stand together against any centralising push.",
+   "stance_claim": "FOR",
+   "demand": "ESN must publicly confirm support for our amendments on due consideration and deletion of binding follow-up obligations.",
+   "commitment": {
+    "condition": "If ESN confirms support for our amendments on due consideration and deletion of binding follow-up obligations.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains ready to support this file, but we need the final compromise to explicitly include proportionality safeguards and legal certainty on the scope of mandatory screening and the Commission's advisory role. If you can confirm those elements in the package, we will deliver our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role in the final text.",
+   "commitment": {
+    "condition": "If the final text includes explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We have been waiting for your co-sponsorship on our joint safeguards for four rounds now. Without mandatory screening, transparency on rejected deals, and exclusions for abusive entities, we cannot hold our line. Will you commit today, or should we assume you are not serious about this alliance?",
+   "stance_claim": "FOR",
+   "demand": "SD co-sponsors mandatory screening, transparency on rejected deals, and exclusions for entities linked to human rights abuses or environmental destruction.",
+   "commitment": {
+    "condition": "If SD co-sponsors these safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We remain firm on our joint red lines: mandatory trade union consultation and social impact criteria. Let's table our amendments together this round and make clear to the rapporteur that without these, we cannot deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Mandatory trade union consultation and social impact criteria in the screening process.",
+   "commitment": {
+    "condition": "If SD co-sponsors our amendments on trade union consultation and social impact.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We've been patient, but time is running out. Our bloc is only credible if you publicly commit to our two amendments — due consideration and deleting binding follow-up obligations. Without that, we cannot hold the line together, and we will vote against this text as it stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Public commitment from ECR to our amendments on due consideration and deleting binding follow-up obligations.",
+   "commitment": {
+    "condition": "If ECR publicly commits to our amendments and the final text removes binding Commission opinions and autonomous investigative powers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the screening regulation: it strengthens EU security while keeping screening decisions with Member States and protecting trusted partners from disproportionate burdens.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR to secure EU-wide screening with mandatory trade union consultation and social impact criteria, protecting workers and strategic assets.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralist text: it keeps binding Commission opinions and autonomous investigative powers, violating national sovereignty. We stand with our pledge to ESN.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this centralising text: our amendments on due consideration and deleting binding follow-up obligations were ignored, and screening decisions must stay in national hands.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR: the text protects EU security while preserving proportionality and legal certainty for investors; our conditions are met.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: ABSTAIN. \"We cannot support a text that lacks mandatory screening, transparency on rejected deals, and exclusions for abusive entities; our safeguards were never co-sponsored, so we abstain rather than endorse a weak compromise.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: ABSTAIN. \"Our red lines on mandatory trade union consultation and social impact criteria were not met; we cannot endorse a screening framework that ignores workers' rights and social consequences.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 9,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralist text: it keeps binding Commission opinions and autonomous investigative powers, trampling subsidiarity and national sovereignty.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the screening regulation: it strengthens EU security while keeping screening decisions with Member States and protecting trusted partners from disproportionate burdens.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR to secure EU-wide screening with mandatory trade union consultation and social impact criteria, protecting workers and strategic assets.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralist text: it keeps binding Commission opinions and autonomous investigative powers, violating national sovereignty. We stand with our pledge to ESN.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising text: our amendments on due consideration and deleting binding follow-up obligations were ignored, and screening decisions must stay in national hands.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the text protects EU security while preserving proportionality and legal certainty for investors; our conditions are met.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a text that lacks mandatory screening, transparency on rejected deals, and exclusions for abusive entities; our safeguards were never co-sponsored, so we abstain rather than endorse a weak compromise.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "ABSTAIN",
+   "whip": "Our red lines on mandatory trade union consultation and social impact criteria were not met; we cannot endorse a screening framework that ignores workers' rights and social consequences.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralist text: it keeps binding Commission opinions and autonomous investigative powers, trampling subsidiarity and national sovereignty.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 355,
+   "AGAINST": 169,
+   "ABSTENTION": 102
+  },
+  "counts_before_noise": {
+   "FOR": 354,
+   "AGAINST": 183,
+   "ABSTENTION": 89
+  },
+  "seats": 717,
+  "cast": 626,
+  "votes_cast": 524,
+  "uncounted": 91,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTENTION",
+   "GUE_NGL": "ABSTENTION",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 60,
+     "ABSTENTION": 5
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.21052631578947367,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 183,
+    "counts": {
+     "FOR": 160,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 22,
+    "line": "FOR",
+    "off_line_share": 0.006211180124223602,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 22,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.12,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 1,
+     "ABSTENTION": 43
+    },
+    "did_not_vote": 8,
+    "line": "ABSTENTION",
+    "off_line_share": 0.044444444444444446,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 0,
+     "ABSTENTION": 34
+    },
+    "did_not_vote": 11,
+    "line": "ABSTENTION",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 14,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.44,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 70,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.05405405405405406,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.057971014492753624,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 115,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 19,
+    "line": "FOR",
+    "off_line_share": 0.017094017094017096,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -6,
+   "pre_noise_margin": -7,
+   "for": 355,
+   "for_before_noise": 354
+  },
+  "objectives": [
+   {
+    "id": "override-stays-binding",
+    "text": "The Commission's view keeps procedural teeth: a non-binding opinion with a duty to transmit the underlying documents is a tolerable concession, but no clause may make screening the sole and sovereign matter of the Member State.",
+    "survives": true
+   },
+   {
+    "id": "commission-can-investigate",
+    "text": "The Commission keeps an information channel of its own: request-based information gathering from the investor is a tolerable concession, but Article 9a may not be deleted outright.",
+    "survives": true
+   },
+   {
+    "id": "risk-test-stays-security",
+    "text": "The risk criteria stay about security and democratic integrity — media pluralism, elections, education — and do not grow social clauses: job losses, environmental risk and public ownership of sectors are not screening grounds.",
+    "survives": true
+   },
+   {
+    "id": "lists-stay-updatable",
+    "text": "The Commission keeps the delegated-act powers that let the lists of Union-interest projects and critical technologies be updated; striking Articles 19 and 20 freezes the Regulation on the day it is signed.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 8,
+     "commitment": {
+      "condition": "If ESN confirms support for our amendments on due consideration and deletion of binding follow-up obligations.",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 8,
+     "commitment": {
+      "condition": "If ECR publicly commits to our amendments and the final text removes binding Commission opinions and autonomous investigative powers",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 8,
+     "commitment": {
+      "condition": "If SD co-sponsors these safeguards",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 8,
+     "commitment": {
+      "condition": "If SD co-sponsors our amendments on trade union consultation and social impact.",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 8,
+     "commitment": {
+      "condition": "If ESN publicly commits to voting against any text retaining binding Commission opinions or autonomous investigative powers.",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 8,
+     "commitment": {
+      "condition": "If the final text includes explicit proportionality safeguards and legal certainty on mandatory screening scope and Commission's advisory role.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 7,
+     "commitment": {
+      "condition": "If those criteria are embedded in the final compromise",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "ECR",
+      "ESN"
+     ],
+     "stance": "FOR",
+     "channel": "ECR+ESN",
+     "exchanges_before": 5
+    },
+    {
+     "groups": [
+      "GREEN_EFA",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+SD",
+     "exchanges_before": 5
+    },
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 11
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 9,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 9,
+     "from": "FOR",
+     "to": "ABSTAIN",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 2,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 9,
+     "for": 355,
+     "short_by": 6
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTAIN",
+   "GUE_NGL": "ABSTAIN",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:57:51+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

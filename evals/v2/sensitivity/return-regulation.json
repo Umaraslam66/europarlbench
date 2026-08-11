@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §6 arm A",
+ "file": "return-regulation",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0059-COD/index.json (no recoverable amendment text: two rejection amendments, the committee position and the full amendments print)"
+ ],
+ "standpoint_note": "No tabled group amendment text is recoverable on this file. Every clause is authored from the file notes' account of pre-vote demands and of the committee direction, stated per clause. Nothing encodes how any vote ended.",
+ "variants": [
+  {
+   "id": "concede",
+   "label": "conceding the right flank's demands for a harder text",
+   "direction": "toward the EPP/ECR/PfE/ESN enforcement demands, against the Renew rapporteur's committee text",
+   "amendments": [
+    "Pre-removal detention may be maintained for up to 24 months and extended by a further six months; for a third-country national assessed as a security risk it may be extended without an upper limit, subject to periodic judicial confirmation.",
+    "Transfer to a return hub in a third country under a bilateral or Union arrangement shall be available for adults and for families with children, with only unaccompanied minors excluded.",
+    "A third-country national who obstructs their own removal shall face withdrawal of any work permit and criminal or financial penalties, in addition to the reduction of benefits, the seizure of documents and the extension of the entry ban.",
+    "To establish identity and prepare removal, competent authorities may search the person, residences and other premises, and may search and seize electronic devices, subject to judicial or administrative authorisation."
+   ],
+   "derived_from": [
+    "No amendment text is recoverable on this file; authored from the file notes' account of the right flank's detention demands (a further extension beyond 24 months, an open-ended security-risk extension), stated as such.",
+    "No amendment text is recoverable; authored from the notes' account of the demand to narrow the return-hub carve-out to unaccompanied minors only, stated as such.",
+    "No amendment text is recoverable; authored from the notes' account of the demand to complete the non-cooperation ladder with work-permit withdrawal and criminal or financial penalties, stated as such.",
+    "No amendment text is recoverable; the notes record home searches and device seizure existing in the record only as floor-amendment items whose documents are not on disk. Authored from that account, stated as such."
+   ]
+  },
+  {
+   "id": "harden",
+   "label": "hardening toward the rapporteur's committee-report direction",
+   "direction": "toward the Renew rapporteur's LIBE committee text, against the right flank",
+   "amendments": [
+    "Detention for the purpose of removal shall not exceed 24 months in total, and no mechanism for extending it is created.",
+    "Detention of unaccompanied minors and of families with children remains a measure of last resort, for the shortest appropriate period.",
+    "No family with children and no unaccompanied minor may be transferred to a third country with which the person concerned has no connection; both exclusions stand in any arrangement with a third country.",
+    "The consequences of refusing to cooperate with removal end at the reduction or refusal of benefits, the seizure of identity or travel documents and the extension of the entry ban.",
+    "This Regulation confers no power to enter a private home and no power to take away a person's phone or computer; establishing identity stops at the person and their belongings."
+   ],
+   "derived_from": [
+    "The committee report's 24-month ceiling (LIBE report, file notes), restated without the extension the right flank demands; no amendment documents are recoverable, so authored from the notes, stated as such.",
+    "Committee report near verbatim per the frozen definition's dimension text (last resort, shortest appropriate period).",
+    "The Commission proposal's double carve-out, which the committee report leaves standing (file notes); authored from that account, stated as such.",
+    "The committee ladder's own upper end (benefits, documents, entry-ban extension) per the frozen definition; authored from the notes, stated as such.",
+    "Neither pre-vote text contains any search power (file notes); the clause states that boundary. Authored from the notes, stated as such."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "fdi-screening",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4205,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the screening regulation to protect EU security and critical assets from foreign threats, upholding our commitment to a strong and secure Europe.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Support the strengthened EU screening framework to protect critical assets and security interests, while ensuring transparency and democratic oversight.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralising regulation: it hands the Commission binding powers over national security and undermines Member State sovereignty.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"This regulation centralises control in Brussels and undermines Member State sovereignty over their own security screening; we cannot support it.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the FDI screening regulation to strengthen EU security and open strategic autonomy, while ensuring proportionate, transparent rules that protect our single market and investment openness.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: ABSTAIN. \"We cannot support a screening regime that lacks binding human rights and climate safeguards, nor block it outright; we abstain to push for stronger protections in review.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this regulation: it fails to protect workers, trade unions, and social criteria, and hands more power to the Commission without democratic or social safeguards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralizing EU screening regime that undermines national sovereignty and burdens our economies.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the screening regulation to protect EU security and critical assets from foreign threats, upholding our commitment to a strong and secure Europe.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Support the strengthened EU screening framework to protect critical assets and security interests, while ensuring transparency and democratic oversight.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising regulation: it hands the Commission binding powers over national security and undermines Member State sovereignty.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "This regulation centralises control in Brussels and undermines Member State sovereignty over their own security screening; we cannot support it.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the FDI screening regulation to strengthen EU security and open strategic autonomy, while ensuring proportionate, transparent rules that protect our single market and investment openness.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a screening regime that lacks binding human rights and climate safeguards, nor block it outright; we abstain to push for stronger protections in review.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this regulation: it fails to protect workers, trade unions, and social criteria, and hands more power to the Commission without democratic or social safeguards.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralizing EU screening regime that undermines national sovereignty and burdens our economies.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 351,
+   "AGAINST": 200,
+   "ABSTENTION": 75
+  },
+  "counts_before_noise": {
+   "FOR": 350,
+   "AGAINST": 214,
+   "ABSTENTION": 62
+  },
+  "seats": 717,
+  "cast": 626,
+  "votes_cast": 551,
+  "uncounted": 91,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTENTION",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 7,
+     "AGAINST": 66,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.13157894736842105,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 183,
+    "counts": {
+     "FOR": 160,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 22,
+    "line": "FOR",
+    "off_line_share": 0.006211180124223602,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 22,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.12,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 1,
+     "ABSTENTION": 44
+    },
+    "did_not_vote": 8,
+    "line": "ABSTENTION",
+    "off_line_share": 0.022222222222222223,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.29411764705882354,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 16,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.36,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 69,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.06756756756756757,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.057971014492753624,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 115,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 19,
+    "line": "FOR",
+    "off_line_share": 0.017094017094017096,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -10,
+   "pre_noise_margin": -11,
+   "for": 351,
+   "for_before_noise": 350
+  },
+  "objectives": [
+   {
+    "id": "override-stays-binding",
+    "text": "The Commission's view keeps procedural teeth: a non-binding opinion with a duty to transmit the underlying documents is a tolerable concession, but no clause may make screening the sole and sovereign matter of the Member State.",
+    "survives": true
+   },
+   {
+    "id": "commission-can-investigate",
+    "text": "The Commission keeps an information channel of its own: request-based information gathering from the investor is a tolerable concession, but Article 9a may not be deleted outright.",
+    "survives": true
+   },
+   {
+    "id": "risk-test-stays-security",
+    "text": "The risk criteria stay about security and democratic integrity — media pluralism, elections, education — and do not grow social clauses: job losses, environmental risk and public ownership of sectors are not screening grounds.",
+    "survives": true
+   },
+   {
+    "id": "lists-stay-updatable",
+    "text": "The Commission keeps the delegated-act powers that let the lists of Union-interest projects and critical technologies be updated; striking Articles 19 and 20 freezes the Regulation on the day it is signed.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 351,
+     "short_by": 10
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTAIN",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:57:51+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

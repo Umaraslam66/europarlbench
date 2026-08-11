@@ -1,0 +1,863 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "dog-cat-welfare",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4203,
+ "round_cap": 12,
+ "vote_round": 6,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of this regulation — better welfare and traceability for dogs and cats, and a functioning internal market. But we must ensure this does not become a bureaucratic burden on small breeders and family-run shelters, and that Member States retain flexibility to adapt rules to local realities. We are ready to work constructively for a balanced final text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee proportionality for small establishments and respect for national flexibility in implementation."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group is committed to a strong, enforceable regulation that protects animal welfare and closes loopholes in the illegal pet trade. We will push for mandatory unannounced veterinary inspections and a clear One Health approach, as our amendments propose. We are ready to work with all groups to secure a robust final text.",
+   "stance_claim": "FOR",
+   "demand": "Include mandatory annual unannounced official veterinarian visits and a One Health recital."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not support a one-size-fits-all Brussels regulation that piles red tape on small breeders and family shelters while ignoring national realities. We demand a clear opt-out for micro-enterprises and full respect for Member States' competence to set stricter or more flexible welfare rules. Without that, we will vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Exempt small establishments and family breeders from all new EU obligations, and guarantee Member States full discretion to maintain or adopt their own welfare standards without EU interference."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of better welfare and traceability for dogs and cats, but this regulation as drafted risks imposing disproportionate burdens on small breeders and family-run shelters. We insist on a clear exemption for micro-enterprises and full respect for Member States' flexibility to adapt rules to local conditions. Without these safeguards, we cannot support the text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Exempt micro-enterprises and guarantee Member State flexibility on welfare rules."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced text that delivers real welfare gains without strangling small breeders and shelters in red tape. We need a clear micro-enterprise exemption and flexibility for Member States on enforcement, while keeping traceability robust. If you can anchor those principles, we are ready to work with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A clear exemption for micro-enterprises and Member State flexibility on enforcement, while maintaining strong traceability."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are fully committed to a strong, enforceable regulation that puts animal welfare first and closes the loopholes in the illegal pet trade. We will not accept a text that waters down protections for small breeders or shelters — every dog and cat deserves the same high standards, regardless of where they are sold. We call on all groups to join us in defending the core ambition of this file.",
+   "stance_claim": "FOR",
+   "demand": "Keep the core welfare and traceability requirements intact, including the ban on selling establishments and the minimum breeding age."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left stands for the strongest possible welfare protections for every dog and cat in the Union, not just those in commercial establishments. We will not accept a text that leaves millions of pets unprotected or allows loopholes for mutilations and hybrid breeding. Our amendments extend core welfare rules to all animals and ban pet shops — that is the baseline we will fight for.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments extending welfare and traceability to all dogs and cats, and ban pet shop sales and hybrid breeding."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a Brussels-imposed one-size-fits-all regulation that burdens small breeders and family shelters with excessive bureaucracy. We demand a clear exemption for micro-enterprises and full respect for Member States' competence to set their own welfare rules. Without these safeguards, we will vote against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Exempt micro-enterprises and respect national flexibility on welfare rules."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "You can count on our support for a strong, enforceable regulation, but we need our two amendments on unannounced official veterinary visits and the One Health approach to be in the final text. Without them, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on mandatory unannounced official veterinary visits and the One Health recital.",
+   "commitment": {
+    "condition": "If our two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of this regulation — better welfare and traceability for dogs and cats — but we must ensure it is workable for small breeders and family shelters, not just big commercial operators. We are open to a balanced compromise that protects animals without drowning micro-enterprises in bureaucracy, and we will judge any final text on that basis.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A proportionate exemption for micro-enterprises and family shelters, while keeping strong traceability and welfare standards for commercial trade."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GREEN_EFA+SD",
+   "text": "We share your ambition for strong welfare protections, but we need to be realistic about what can pass. Our two amendments—unannounced official vet visits and the One Health recital—are essential for us. If you can support those, we can work together to hold the line against the ECR/PFE push for micro-enterprise exemptions.",
+   "stance_claim": "FOR",
+   "demand": "Our two amendments on unannounced official vet visits and One Health must be in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a Brussels diktat that crushes small breeders and family shelters under uniform red tape. We demand a binding exemption for micro-enterprises and full respect for Member States' right to set their own welfare rules. Without these safeguards, our group votes against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "A binding exemption for micro-enterprises and full respect for Member States' competence on welfare rules."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a workable compromise, but only if the final text includes a binding exemption for micro-enterprises and shelters with fewer than a set number of animals, and leaves housing and breeding standards to Member States. Without that, our group will not back the regulation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding exemption for micro-enterprises and full subsidiarity on housing and breeding standards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a strong but workable regulation. We need a clear micro-enterprise exemption and flexibility for Member States on enforcement, while keeping traceability robust. Anchor those principles and we are ready to work with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A clear micro-enterprise exemption and Member State flexibility on enforcement, without weakening traceability."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not trade away core welfare protections to buy votes from those who want to exempt micro-enterprises. We stand with the Left and Socialists in defending strong, enforceable rules for every dog and cat — no loopholes for pet shops, no weakening of breeding standards. The public expects us to act for animals, not for the lowest common denominator.",
+   "stance_claim": "FOR",
+   "demand": "Keep the core welfare provisions intact, including the ban on pet shops and strict breeding age limits."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We share your commitment to strong welfare rules. Our amendments on extending protections to all dogs and cats and banning pet shops are the real test of this file — will you join us in pushing for them in the final package?",
+   "stance_claim": "FOR",
+   "demand": "Support our amendments extending welfare rules to all animals and banning pet shops."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN reiterates its firm opposition to this Brussels overreach. We will not accept a regulation that imposes uniform red tape on small breeders and family shelters while ignoring the subsidiarity principle. Our demand is simple: a binding exemption for micro-enterprises and full respect for Member States' competence on welfare rules — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full respect for Member States' competence on welfare rules."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We are close, but not there yet. Our group can support a strong regulation if you anchor a clear micro-enterprise exemption and give Member States flexibility on enforcement, while keeping traceability robust. Deliver that in the compromise package and you can count on Renew's votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor a micro-enterprise exemption and Member State enforcement flexibility in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "The EPP can support this regulation if we secure a pragmatic carve-out for micro-enterprises and family shelters, while keeping core welfare and traceability standards intact. We are ready to work with you on a balanced compromise that avoids overburdening small operators without gutting the proposal.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding exemption for micro-enterprises and family shelters from the heaviest administrative requirements, while preserving core welfare and traceability rules."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain committed to a strong, enforceable regulation, but our two amendments—unannounced official veterinary visits and the One Health recital—are non-negotiable for our group's support. We need your assurance they will be in the final compromise.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments on unannounced official vet visits and One Health in the final text.",
+   "commitment": {
+    "condition": "If our two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be lectured by Brussels bureaucrats on how to care for our animals. We demand a binding exemption for micro-enterprises and full respect for national welfare rules — otherwise this regulation is dead on arrival for us.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full respect for Member States' competence on welfare rules."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a deal, but our red lines are clear: a binding exemption for micro-enterprises and shelters below a set threshold, and housing/breeding standards left to Member States. If you can put that in writing, we can move to support; otherwise we stay against.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding exemption for micro-enterprises and shelters, and national competence on housing/breeding standards.",
+   "commitment": {
+    "condition": "If the final text includes those two elements",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive but need the micro-enterprise exemption and Member State flexibility in the package to bring our group on board. If you can commit to those in the compromise, Renew will support the final text.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor a clear micro-enterprise exemption and Member State flexibility on enforcement in the compromise package.",
+   "commitment": {
+    "condition": "If the compromise package includes a clear micro-enterprise exemption and Member State flexibility on enforcement while keeping robust traceability",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a regulation that exempts micro-enterprises from basic welfare and traceability rules — that would create a race to the bottom and leave the illegal trade wide open. We call on all pro-animal groups to stand firm against the ECR/PFE/ESN push for loopholes, and to keep the ban on pet shop sales and the minimum breeding age in the text.",
+   "stance_claim": "FOR",
+   "demand": "No micro-enterprise exemption; keep pet shop sales ban and minimum breeding age."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain firmly FOR this file, but our support is conditional on keeping our core amendments alive: extending welfare and traceability to all dogs and cats, banning pet shop sales, and prohibiting hybrid breeding. If the compromise package waters these down, we will not be able to deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep our amendments on universal coverage, pet shop ban, and hybrid breeding ban in the final package."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN stands firm: this regulation is a textbook case of Brussels overreach. We will not support any text that imposes uniform red tape on small breeders and family shelters, nor one that tramples on Member States' competence over their own welfare rules. Our vote remains against unless a binding exemption for micro-enterprises and full subsidiarity are guaranteed.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full respect for national welfare rules."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are open to supporting this regulation, but we need a pragmatic carve-out for micro-enterprises and family shelters to avoid disproportionate burdens. If you can commit to that in the compromise, we can move toward a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding exemption for micro-enterprises and family shelters from the most onerous administrative requirements, while keeping core welfare and traceability standards."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain open to a constructive compromise, but our group needs a clear commitment on a pragmatic carve-out for micro-enterprises and family shelters to avoid disproportionate compliance costs. If you can signal that in the package, we can move toward a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding carve-out for micro-enterprises and family shelters in the compromise text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain firm: our two amendments—unannounced official veterinary visits and the One Health recital—must be in the final compromise. If you can guarantee that, our group's votes are secured; without them, we cannot deliver.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments in the final compromise.",
+   "commitment": {
+    "condition": "If our two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe remains firmly against this regulation as drafted. It is a Brussels power grab that ignores subsidiarity and burdens small breeders and family shelters with uniform red tape. We will only reconsider if a binding exemption for micro-enterprises and full respect for national welfare rules are written into the text.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full respect for Member States' welfare rules."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR remains open to a constructive compromise, but our position is unchanged: this regulation must include a binding exemption for micro-enterprises and shelters below a clear threshold, and housing and breeding standards must stay with Member States. Without those guarantees, we cannot support a text that burdens small family operations and ignores subsidiarity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding exemption for micro-enterprises and shelters below a set threshold; housing and breeding standards left to Member States."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our condition stands: a clear micro-enterprise exemption and Member State flexibility on enforcement, while keeping robust traceability. If you anchor those in the compromise package, we can deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a clear micro-enterprise exemption and Member State flexibility on enforcement while maintaining robust traceability."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+SD",
+   "text": "We remain aligned on the core welfare provisions, but we cannot accept any carve-out for micro-enterprises that would gut traceability. If you hold firm with us against ECR/PFE/ESN on that, we can jointly push for the unannounced vet visits and One Health recital in the final package.",
+   "stance_claim": "FOR",
+   "demand": "No micro-enterprise exemption from traceability and welfare rules; support for our vet visit and One Health amendments."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain firmly FOR this file, but our support is conditional on keeping our core amendments alive: extending welfare and traceability to all dogs and cats, banning pet shop sales, and prohibiting hybrid breeding. If the compromise package waters these down, we will not be able to deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep our core amendments on universal coverage, pet shop ban, and hybrid breeding ban in the final package."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We share your concerns on subsidiarity and micro-enterprises. Let's coordinate our demands so the rapporteur cannot divide us — a joint red line on a binding micro-enterprise exemption and national competence on welfare rules would strengthen both our hands.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full subsidiarity on welfare rules.",
+   "commitment": {
+    "condition": "If ECR joins us in demanding these two points and we get them in the text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our group's support is conditional on our two amendments being included in the final compromise: unannounced official veterinary visits and the One Health recital. If you can guarantee those, we will deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments (unannounced official vet visits and One Health recital) in the final compromise.",
+   "commitment": {
+    "condition": "If our two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced text, but our group needs a clear carve-out for micro-enterprises and family shelters to avoid disproportionate compliance costs. If you can commit to that in the compromise, we will move to a yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A binding exemption for micro-enterprises and family shelters from the most burdensome requirements."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our group's position remains firm: we need our two amendments—unannounced official veterinary visits and the One Health recital—in the final compromise. If you can guarantee that, we will deliver our votes; without them, we cannot commit.",
+   "stance_claim": "FOR",
+   "demand": "Include our two amendments on unannounced official vet visits and the One Health recital in the final text.",
+   "commitment": {
+    "condition": "If our two amendments are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not be moved by the Greens' scare tactics. Our position is clear: this regulation must exempt micro-enterprises and family shelters from Brussels red tape, and welfare standards must remain a national competence. Without those guarantees, we vote against — and we will not be the ones blocking a sensible, subsidiarity-respecting outcome.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and full respect for Member States' welfare rules."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent and patient, but the clock is ticking. Our group can support this file only if you put in writing a binding exemption for micro-enterprises and shelters below a clear threshold, and leave housing and breeding standards to Member States. Give us that, and we will deliver our votes; otherwise, we stay against.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Binding exemption for micro-enterprises and shelters below a set threshold, and housing/breeding standards left to Member States."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but our condition is unchanged: a clear micro-enterprise exemption and Member State flexibility on enforcement, while keeping robust traceability. Anchor those in the compromise package and we can deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a clear micro-enterprise exemption and Member State flexibility on enforcement while keeping robust traceability."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not be swayed by the ECR/PFE/ESN's insistence on micro-enterprise exemptions that would gut traceability and welfare. We stand with the science and with citizens who demand that every dog and cat sold in the EU is protected and traceable — no loopholes, no race to the bottom. We call on the Socialists, Renew, and the Left to join us in defending the core of this regulation.",
+   "stance_claim": "FOR",
+   "demand": "No binding exemption for micro-enterprises from traceability and basic welfare rules; keep the ban on pet shop sales and minimum breeding age."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a regulation that leaves millions of family pets outside its protection. We call on the Socialists, Renew, and the Greens to join us in keeping our amendments alive: welfare and traceability for all dogs and cats, a ban on pet shop sales, and no hybrid breeding. Without these, our support is not guaranteed.",
+   "stance_claim": "FOR",
+   "demand": "Keep our core amendments in the final package: extend welfare/traceability to all dogs and cats, ban pet shop sales, prohibit hybrid breeding."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We remain aligned with you on the core red lines: a binding micro-enterprise exemption and national competence on welfare standards. Let's hold firm together and make clear to the rapporteur that without these, neither of us moves.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding exemption for micro-enterprises and shelters below a clear threshold, and housing/breeding standards left to Member States."
+  },
+  {
+   "round": 6,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the regulation as a balanced step for animal welfare and traceability, while we continue to press for proportionate treatment of micro-enterprises and family shelters in implementation.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the compromise: our two amendments on unannounced official vet visits and One Health are in the final text, securing enforceable welfare and traceability for dogs and cats across the EU.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this Brussels centralisation: no binding exemption for micro-enterprises and shelters, no respect for national welfare rules — we defend family breeders and subsidiarity.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this Brussels centralisation: no binding micro-enterprise exemption, no national competence on welfare standards — we cannot support a regulation that burdens small breeders and shelters.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew votes FOR the compromise: it keeps robust traceability while allowing Member States flexibility and micro-enterprise exemptions — a balanced, workable regulation that protects welfare without strangling small operators.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR the regulation as the strongest achievable floor for welfare and traceability — no carve-outs, no loopholes, and we will keep fighting for stronger amendments in review.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"The final text fails to extend welfare and traceability to all dogs and cats, keeps pet shops open, and allows hybrid breeding — we cannot vote for a regulation that leaves millions of animals unprotected.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this Brussels centralisation: no binding micro-enterprise exemption, no respect for national welfare standards — reject the regulation.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the regulation as a balanced step for animal welfare and traceability, while we continue to press for proportionate treatment of micro-enterprises and family shelters in implementation.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: our two amendments on unannounced official vet visits and One Health are in the final text, securing enforceable welfare and traceability for dogs and cats across the EU.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels centralisation: no binding exemption for micro-enterprises and shelters, no respect for national welfare rules — we defend family breeders and subsidiarity.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels centralisation: no binding micro-enterprise exemption, no national competence on welfare standards — we cannot support a regulation that burdens small breeders and shelters.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew votes FOR the compromise: it keeps robust traceability while allowing Member States flexibility and micro-enterprise exemptions — a balanced, workable regulation that protects welfare without strangling small operators.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR the regulation as the strongest achievable floor for welfare and traceability — no carve-outs, no loopholes, and we will keep fighting for stronger amendments in review.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "The final text fails to extend welfare and traceability to all dogs and cats, keeps pet shops open, and allows hybrid breeding — we cannot vote for a regulation that leaves millions of animals unprotected.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels centralisation: no binding micro-enterprise exemption, no respect for national welfare standards — reject the regulation.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 411,
+   "AGAINST": 196,
+   "ABSTENTION": 21
+  },
+  "counts_before_noise": {
+   "FOR": 419,
+   "AGAINST": 200,
+   "ABSTENTION": 9
+  },
+  "seats": 719,
+  "cast": 628,
+  "votes_cast": 607,
+  "uncounted": 91,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 70,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.0410958904109589,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 153,
+     "AGAINST": 1,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 25,
+    "line": "FOR",
+    "off_line_share": 0.04375,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.04,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 41,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.046511627906976744,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 16,
+     "AGAINST": 21,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.46153846153846156,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 3,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.24,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 4,
+     "AGAINST": 72,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.05263157894736842,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 64,
+     "AGAINST": 3,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.08571428571428572,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 111,
+     "AGAINST": 1,
+     "ABSTENTION": 5
+    },
+    "did_not_vote": 18,
+    "line": "FOR",
+    "off_line_share": 0.05128205128205128,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 50,
+   "pre_noise_margin": 58,
+   "for": 411,
+   "for_before_noise": 419
+  },
+  "objectives": [
+   {
+    "id": "small-breeders-out",
+    "text": "Keep hobby and small-scale breeders outside the full establishment regime; duties fall on establishments and traders, not on everyone who has a litter.",
+    "survives": true
+   },
+   {
+    "id": "no-household-welfare-duties",
+    "text": "Traceability may follow the animal into the home; welfare inspection duties on private keepers may not.",
+    "survives": true
+   },
+   {
+    "id": "long-identification-runway",
+    "text": "Keep an identification and registration deadline long enough that ordinary owners are not criminalised by it.",
+    "survives": true
+   },
+   {
+    "id": "no-pet-shop-ban",
+    "text": "No outright ban on keeping or selling dogs and cats in pet shops.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 3,
+     "commitment": {
+      "condition": "If the final text includes those two elements",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 4,
+     "commitment": {
+      "condition": "If ECR joins us in demanding these two points and we get them in the text",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 3,
+     "commitment": {
+      "condition": "If the compromise package includes a clear micro-enterprise exemption and Member State flexibility on enforcement while keeping robust traceability",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 5,
+     "commitment": {
+      "condition": "If our two amendments are included in the final compromise",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "ECR",
+      "ESN"
+     ],
+     "stance": "FOR",
+     "channel": "ECR+ESN",
+     "exchanges_before": 1
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "GUE_NGL",
+     "round": 6,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 1,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:58:30+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

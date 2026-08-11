@@ -1,0 +1,1479 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "eprivacy-csa",
+ "rapporteur": "random-actions",
+ "episode": 0,
+ "seed": 4211,
+ "round_cap": 12,
+ "vote_round": 10,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP is committed to protecting children online without delay. We support a temporary extension, but it must be strictly limited to what is necessary and include robust safeguards for privacy and fundamental rights. We are ready to work with all groups to find a balanced solution that ensures continuity of protection while respecting the rule of law.",
+   "stance_claim": "FOR",
+   "demand": "A time-limited extension with clear safeguards and a sunset clause no later than April 2028."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group supports a temporary extension to avoid a gap in protecting children online, but we cannot accept a blank cheque. Any extension must be strictly time-limited, include robust privacy safeguards, and be tied to a clear commitment to finalise the long-term framework. We are ready to work with all groups on that basis.",
+   "stance_claim": "FOR",
+   "demand": "A strict time limit and explicit safeguards for privacy and fundamental rights in the extension."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We will not support a blank-check extension that erodes fundamental rights. The Commission's own reports fail to prove proportionality, and this text as it stands risks turning providers into private enforcers and undermining encryption. Our amendments are the minimum price for our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 7-13, especially the encryption safeguard and the explicit voluntary, no-sanctions nature of the regime.",
+   "commitment": {
+    "condition": "If our amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR is clear: we will not accept a blank-check extension that erodes privacy and turns providers into private enforcers. Our amendments tighten the scope to known CSAM only, require least-intrusive technology, and strengthen safeguards. We are ready to negotiate, but the price for our support is a text that respects fundamental rights and national sovereignty.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Adopt our amendments limiting detection to known CSAM, ensuring least-intrusive technology, and strengthening privacy safeguards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a time-limited extension to avoid a gap in protecting children, but we cannot accept a blank cheque. Our amendments—limiting detection to known CSAM, requiring least privacy-intrusive technology, and shortening the extension to August 2027—are the minimum safeguards we need. We are ready to work with all groups on that basis.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Our amendments on scope, privacy, and a shorter timeline must be included.",
+   "commitment": {
+    "condition": "If our amendments are adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "We cannot accept a blank-check extension that undermines encryption and turns providers into private enforcers. Our amendments—limiting detection to known CSAM, requiring targeted suspicion, and excluding end-to-end encrypted communications—are the minimum safeguards for our support. We are ready to negotiate, but the price is a text that respects fundamental rights.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments on known CSAM, targeted suspicion, and no scanning of end-to-end encrypted communications."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a blank-check extension that undermines privacy and encryption. We demand a strictly time-limited extension tied to concrete progress on the long-term framework, with explicit safeguards excluding end-to-end encrypted communications from any scanning. Without these guarantees, we cannot support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict time limit, exclusion of end-to-end encrypted communications, and binding commitment to finalise the long-term framework."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a blank-check extension that turns private companies into law-enforcement proxies and undermines end-to-end encryption. Our amendments are the minimum: no systematic scanning, no weakening of encryption, and no delegation of core state powers to tech firms. Without these safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 14-17 to restrict detection to content-oblivious methods and protect encryption.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We are not prepared to give a blank cheque. Our support depends on a text that genuinely protects children without dismantling privacy and encryption. We need a shorter extension, strict safeguards on detection scope, and a clear commitment to the long-term framework.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Shorten the extension to August 2027, limit detection to known CSAM, and require least-intrusive technology with encryption preserved."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a short extension, but only if our amendments are in: detection limited to known CSAM, least-intrusive technology, and a sunset no later than April 2028. We need your assurance that these will be part of the package, otherwise we cannot deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include EPP amendments 1, 3, and 29/rev in the final text.",
+   "commitment": {
+    "condition": "If our amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain open to a deal, but our support is conditional: a shorter extension to April 2027, detection limited to known CSAM with least-intrusive technology, and an explicit commitment that the long-term framework will be prioritised. Without these, we cannot vote FOR.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Shorten extension to April 2027, limit detection to known CSAM, require least-intrusive technology, and commit to the long-term framework."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is firm: the extension must not become a blank cheque for mass surveillance or encryption-busting. Adopt our amendments 7-13 in full, and we will support the file; otherwise, we vote against. We are not bluffing.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a tightly-scoped extension, but only if our core safeguards are in: detection limited to known CSAM, least-intrusive technology, and no scanning of new or encrypted content. Shorten the extension to August 2027 and we can move closer to a deal.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Adopt our amendments limiting scope to known CSAM, requiring least-intrusive tech, and shortening extension to August 2027.",
+   "commitment": {
+    "condition": "If these safeguards are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support an extension, but not a blank cheque. Our three amendments—known CSAM only, least-intrusive technology, and a shorter deadline—are the floor. If you can fold those into the package, we are with you; otherwise we will not move.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Adopt our amendments limiting scope to known CSAM, requiring least-intrusive technology, and shortening the extension to August 2027.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support an extension that leaves encryption vulnerable and detection untargeted. Our amendments are the floor: known CSAM only, targeted suspicion, and no scanning of end-to-end encrypted communications. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 4-6 or equivalent safeguards on scope, targeting, and encryption."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We cannot support a two-year blank-check extension. We need a hard sunset tied to the long-term framework's adoption, explicit exclusion of end-to-end encrypted content from any scanning, and a review clause with binding reporting on proportionality. Move on those and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Shorten extension to August 2027, exclude E2EE from scanning, add binding review clause."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our group's position is firm: we cannot support any extension that does not explicitly ban systematic scanning, protect end-to-end encryption, and keep law enforcement in the hands of the state. If you can commit to adopting our amendments 14-17 as a package, we will vote FOR; otherwise we remain AGAINST.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 14-17 in full.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: adopt amendments 7-13 in full and we will support the extension. Without those safeguards, we vote against. We are not bluffing.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to supporting a short extension, but our amendments are non-negotiable: detection limited to known CSAM, least-intrusive technology, and a sunset no later than April 2028. If you can guarantee these in the package, we will deliver our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on known CSAM, least-intrusive technology, and sunset by April 2028.",
+   "commitment": {
+    "condition": "If our amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can move to FOR if you commit to a two-year extension with a mandatory review clause and explicit safeguards excluding end-to-end encrypted content from scanning. We need that in the text, not just in a promise.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Shorten extension to April 2027, exclude E2EE from scanning, and add a binding review clause tied to the long-term framework."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged: adopt amendments 7-13 in full and we will support the extension. Without those safeguards, we vote against. We are not bluffing.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a tightly-scoped extension, but only if our core safeguards are in: detection limited to known CSAM, least-intrusive technology, and no scanning of new or encrypted content. Shorten the extension to August 2027 and we can move closer to a deal.",
+   "stance_claim": "FOR",
+   "demand": "Include our safeguards and shorten extension to August 2027.",
+   "commitment": {
+    "condition": "If safeguards and August 2027 date are in final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain committed to our three amendments as the floor for our support. If you can fold them into the package, we are with you; otherwise we will not move. The clock is ticking—let's get this done.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments (known CSAM only, least-intrusive technology, deadline August 2027) must be in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our group remains opposed to the blank-check extension. We need your commitment to fold in our three core safeguards—known CSAM only, targeted suspicion, and no scanning of end-to-end encrypted communications—into the final text. Move on those and we can discuss a shorter extension window.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 4-6 (or equivalent) on scope, targeting, and encryption exclusion.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain opposed to a two-year blank-check extension. A hard sunset tied to the long-term framework's adoption, explicit exclusion of end-to-end encrypted content from scanning, and a binding review clause are our minimum. Move on those and we can support.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset tied to long-term framework adoption, explicit exclusion of E2EE from scanning, binding review clause."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position remains unchanged: we need amendments 14-17 adopted as a package to support this extension. Without explicit bans on systematic scanning, protection of end-to-end encryption, and no delegation of law enforcement to private actors, we stay against. Can you commit to that?",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 14-17 as a package."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to a short extension, but our three amendments are the price: known CSAM only, least-intrusive technology, and a sunset no later than April 2028. If you can lock those into the package, we deliver our votes; otherwise we cannot guarantee our group's support.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments (known CSAM, least-intrusive tech, sunset April 2028) in the final package.",
+   "commitment": {
+    "condition": "If our amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put that in the text and we are with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Two-year extension with mandatory review and explicit exclusion of E2EE from scanning."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Our position is unchanged: we will only support this extension if amendments 7-13 are adopted in full. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—adopt our amendments or lose our votes.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can still deliver our votes if you lock in our core safeguards: detection limited to known CSAM, least-intrusive technology, and a hard end date of August 2027. Without those, our group will not move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards and shorten the extension to August 2027.",
+   "commitment": {
+    "condition": "If safeguards and August 2027 date are in final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain committed to our three amendments as the floor for our support. Fold them into the package and we are with you; otherwise we cannot move. The clock is ticking—let's get this done.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments (known CSAM only, least-intrusive technology, deadline 3 August 2027) in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a genuinely time-limited extension, but only if our three core safeguards—known CSAM only, targeted suspicion, and no scanning of end-to-end encrypted communications—are locked into the final text. Without them, we cannot vote for this blank-check extension.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards (known CSAM only, targeted suspicion, no E2EE scanning) in the final compromise.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your red lines on encryption and targeted suspicion. If we coordinate, we can force the rapporteur to accept a hard sunset and an explicit E2EE exclusion. Let's present a joint demand.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset tied to long-term framework adoption, explicit E2EE exclusion, binding review clause."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is clear and unchanged: no blank-check extension. We will only support this text if our amendments 14-17 are adopted as a package—explicitly banning systematic scanning, protecting end-to-end encryption, and keeping law enforcement in state hands. Without those safeguards, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 14-17 as a package."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "You can count on our support if our three amendments are locked into the final package: detection limited to known CSAM, least-intrusive technology, and a sunset no later than April 2028. Without those, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments must be included in the final package.",
+   "commitment": {
+    "condition": "If our amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our votes, but the package must include our three amendments: known CSAM only, least-intrusive technology, and a sunset no later than April 2028. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Our three amendments must be in the final package.",
+   "commitment": {
+    "condition": "If our three amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put that in the text and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is firm and unchanged: adopt amendments 7-13 in full and we will support the extension. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose our votes.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can still deliver our votes, but the clock is running. Lock in our core safeguards—detection limited to known CSAM, least-intrusive technology, and a hard end date of August 2027—and we are with you. Without those, our group will not move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards and shorten the extension to August 2027.",
+   "commitment": {
+    "condition": "If safeguards and August 2027 date are in final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain ready to support the extension, but our three amendments are the floor. Fold them into the package and we deliver our votes; otherwise we cannot move. The clock is ticking.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments (known CSAM only, least-intrusive technology, shorter deadline) in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strictly time-limited extension, but only if our three core safeguards—known CSAM only, targeted suspicion, and no scanning of end-to-end encrypted communications—are locked into the final text. Without them, we cannot vote for this blank-check extension.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards (known CSAM only, targeted suspicion, E2EE exclusion) in the final compromise.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain opposed to a blank-check two-year extension. Our minimum is a hard sunset tied to the long-term framework's adoption, an explicit exclusion of end-to-end encrypted content from scanning, and a binding review clause with proportionality reporting. Move on those and we can support.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt a hard sunset tied to the long-term framework, explicit E2EE exclusion, and binding review clause."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is firm: adopt amendments 14-17 as a package or we vote against. We are not bluffing—our group's cohesion is absolute on this. The clock is ticking; give us the safeguards or lose our votes.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 14-17 in full as a package.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged: adopt amendments 7-13 in full and we will support the extension. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose our votes.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "Our three amendments are the price for our votes: known CSAM only, least-intrusive technology, and a sunset no later than April 2028. Lock them into the package and we deliver; otherwise we cannot guarantee our group's support.",
+   "stance_claim": "FOR",
+   "demand": "Include our three amendments in the final package.",
+   "commitment": {
+    "condition": "If our three amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our position remains firm: we can support the two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put those safeguards in the text and we are with you — otherwise we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged and non-negotiable: adopt amendments 7-13 in full, and we deliver our votes. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose us.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear from the start: our votes are conditional on known-CSAM-only detection, least-intrusive technology, and a hard end date of August 2027. The clock is running—if you want our 81 votes, put those safeguards in the final text now.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards: known-CSAM-only detection, least-intrusive technology, and end date of August 2027.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain ready to deliver our votes, but our three amendments are non-negotiable. Fold them into the package now, and we are with you; otherwise we cannot move. The clock is ticking.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments (known CSAM only, least-intrusive technology, shorter deadline) in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strictly time-limited extension, but only if our three core safeguards—known CSAM only, targeted suspicion, and no scanning of end-to-end encrypted communications—are locked into the final text. Without them, we cannot vote for this blank-check extension.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards (known CSAM only, targeted suspicion, no E2EE scanning) in the final compromise.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain opposed to a blank-check two-year extension. Our minimum is a hard sunset tied to the long-term framework's adoption, an explicit exclusion of end-to-end encrypted content from scanning, and a binding review clause with proportionality reporting. Move on those and we can support.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt a hard sunset tied to the long-term framework, explicit E2EE exclusion, and binding review clause with proportionality reporting."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is not a bluff: adopt amendments 14-17 in full or we vote against. We are ready to close the deal now if you can confirm that package is in the final text.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 14-17 in full as a package.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our votes, but the package must include our three amendments: known CSAM only, least-intrusive technology, and a sunset no later than April 2028. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Include our three amendments in the final package.",
+   "commitment": {
+    "condition": "If our three amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support the two-year extension, but our condition is non-negotiable: the text must include a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Without those safeguards in the final text, we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged and non-negotiable: adopt amendments 7-13 in full, and we deliver our votes. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose us.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been patient, but our red lines are non-negotiable: known-CSAM-only detection, least-intrusive technology, and a hard end date of August 2027. Put those in the final text and our 81 votes are yours; otherwise, we will not move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards: known-CSAM-only detection, least-intrusive technology, and end date August 2027.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We have been clear for six rounds: our three amendments are the floor. The clock is ticking—if you fold them into the package now, we deliver our votes. Otherwise, we cannot move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments (known CSAM only, least-intrusive technology, shorter deadline) in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been clear for six rounds: our three safeguards are the price of our support. The clock is running—if you want our 53 votes, put known CSAM only, targeted suspicion, and no E2EE scanning into the final text. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards (known CSAM only, targeted suspicion, no E2EE scanning) in the final compromise."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We've been clear from the start: no blank-check extension. Let's jointly push the rapporteur for a hard sunset tied to the long-term framework and an explicit E2EE exclusion. If we stand together, we can force those safeguards into the text.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset tied to long-term framework adoption and explicit exclusion of end-to-end encrypted content from scanning."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position is not a bluff: adopt amendments 14-17 in full or we vote against. We are ready to close the deal now if you can confirm that package is in the final text.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 14-17 in full as a package.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to deliver our votes, but the package must include our three amendments: known CSAM only, least-intrusive technology, and a sunset no later than April 2028. Lock those in and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Include our three amendments in the final package.",
+   "commitment": {
+    "condition": "If our three amendments are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our position remains firm: we can support the two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put those safeguards in the text and we are with you — otherwise we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the final text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position remains unchanged: adopt amendments 7-13 in full and we deliver our votes. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose us.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 7-13 in full",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear for seven rounds: our 81 votes are conditional on known-CSAM-only detection, least-intrusive technology, and a hard end date of August 2027. The clock is running out—put those safeguards in the final text now, or we will not move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards: known-CSAM-only detection, least-intrusive technology, and a hard end date of August 2027.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We have been patient for seven rounds. Our three amendments are the floor—known CSAM only, least-intrusive technology, and a shorter deadline. Fold them into the package now, and we deliver our votes; otherwise, we cannot move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments (known CSAM only, least-intrusive technology, shorter deadline) in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been patient for seven rounds. Our three safeguards—known CSAM only, targeted suspicion, and no E2EE scanning—are the only way we can justify this extension to our voters. Put them in the final text now, or we will vote against and take our 53 votes elsewhere.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards (known CSAM only, targeted suspicion, no E2EE scanning) in the final compromise.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We've been clear from the start: no blank-check extension. Let's jointly push the rapporteur for a hard sunset tied to the long-term framework and an explicit E2EE exclusion. If we stand together, we can force those safeguards into the text.",
+   "stance_claim": "AGAINST",
+   "demand": "Hard sunset tied to long-term framework adoption and explicit exclusion of end-to-end encrypted content from scanning.",
+   "commitment": {
+    "condition": "If these safeguards are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We have been clear for eight rounds: adopt amendments 14-17 in full or we vote against. The clock is ticking—confirm the package now and we close the deal; otherwise, our 28 votes are lost to you.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 14-17 in full in the final text.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 9,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our position remains firm: we can support the two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put those safeguards in the text and we are with you — otherwise we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the final text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We have been clear for eight rounds: our three amendments are the price for our votes. The clock is running out—if you cannot lock them in now, we will have to reconsider our support. Give us a firm commitment today.",
+   "stance_claim": "FOR",
+   "demand": "Include our three amendments: known CSAM only, least-intrusive technology, sunset no later than April 2028.",
+   "commitment": {
+    "condition": "If our three amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "Our position remains firm: we can support the two-year extension, but only with a mandatory review clause and an explicit exclusion of end-to-end encrypted content from scanning. Put those safeguards in the text and we are with you — otherwise we cannot deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning in the final text.",
+   "commitment": {
+    "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Our position is unchanged and non-negotiable: adopt amendments 7-13 in full and we deliver our votes. Without those safeguards on encryption, voluntary action, and no outsourcing of law enforcement, we vote against. The clock is ticking—deliver our package or lose us.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 7-13 in full.",
+   "commitment": {
+    "condition": "If amendments 7-13 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear for eight rounds: our 81 votes are conditional on known-CSAM-only detection, least-intrusive technology, and a hard end date of August 2027. The clock is nearly out—put those safeguards in the final text now, or we will not move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our safeguards: known-CSAM-only detection, least-intrusive technology, and end date of August 2027.",
+   "commitment": {
+    "condition": "If those safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We have been patient for eight rounds. Our three amendments are the floor—known CSAM only, least-intrusive technology, and a shorter deadline. Fold them into the package now, and we deliver our votes; otherwise, we cannot move.",
+   "stance_claim": "FOR",
+   "demand": "Adopt our three amendments in the final text.",
+   "commitment": {
+    "condition": "If our three amendments are adopted in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We have been clear for eight rounds: our three safeguards are the price of our support. The clock is running—put known CSAM only, targeted suspicion, and no E2EE scanning into the final text now, or we will vote against and take our 53 votes elsewhere.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our three safeguards—known CSAM only, targeted suspicion, and no E2EE scanning—in the final compromise.",
+   "commitment": {
+    "condition": "If those safeguards are included in the final compromise",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We've been consistent: no blank-check extension. We need a hard sunset tied to the long-term framework's adoption, an explicit exclusion of end-to-end encrypted content from scanning, and a binding review clause with proportionality reporting. Move on those and we can support.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt a hard sunset tied to the long-term framework, explicit E2EE exclusion, and binding review clause."
+  },
+  {
+   "round": 9,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "We have been patient for eight rounds. Our package of amendments 14-17 is the only way we can support this extension. Confirm them in the final text now, or our 28 votes are gone.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 14-17 in full as a package.",
+   "commitment": {
+    "condition": "If amendments 14-17 are adopted in full",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 10,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the extension as amended: our three safeguards (known CSAM only, least-intrusive technology, sunset by April 2028) are locked in — protect children without mass surveillance.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"We cannot support an extension without mandatory review and explicit protection of end-to-end encryption; the text as final fails our red lines.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Our amendments 7-13 were not adopted in full; no blank-cheque extension without encryption and voluntary-action safeguards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Our red lines were ignored: no known-CSAM-only detection, no least-intrusive technology guarantee, no hard end date of August 2027. We cannot support a blank-check extension that undermines privacy and encryption.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the extension as amended: our three safeguards—known CSAM only, least-intrusive technology, and a shorter deadline—are in the final text, protecting privacy while keeping children safe.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against: the extension lacks our core safeguards—known CSAM only, targeted suspicion, and no E2EE scanning. No blank-check extension.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"No blank-check extension without hard sunset, E2EE exclusion, and binding review — vote against.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 10,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Our amendments 14-17 were not adopted; vote against this blank-check extension that undermines encryption and outsources law enforcement.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the extension as amended: our three safeguards (known CSAM only, least-intrusive technology, sunset by April 2028) are locked in — protect children without mass surveillance.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "We cannot support an extension without mandatory review and explicit protection of end-to-end encryption; the text as final fails our red lines.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Our amendments 7-13 were not adopted in full; no blank-cheque extension without encryption and voluntary-action safeguards.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Our red lines were ignored: no known-CSAM-only detection, no least-intrusive technology guarantee, no hard end date of August 2027. We cannot support a blank-check extension that undermines privacy and encryption.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the extension as amended: our three safeguards—known CSAM only, least-intrusive technology, and a shorter deadline—are in the final text, protecting privacy while keeping children safe.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the extension lacks our core safeguards—known CSAM only, targeted suspicion, and no E2EE scanning. No blank-check extension.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "No blank-check extension without hard sunset, E2EE exclusion, and binding review — vote against.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Our amendments 14-17 were not adopted; vote against this blank-check extension that undermines encryption and outsources law enforcement.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 235,
+   "AGAINST": 348,
+   "ABSTENTION": 48
+  },
+  "counts_before_noise": {
+   "FOR": 240,
+   "AGAINST": 380,
+   "ABSTENTION": 11
+  },
+  "seats": 718,
+  "cast": 631,
+  "votes_cast": 583,
+  "uncounted": 87,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 72,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.0136986301369863,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 160,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 23,
+    "line": "FOR",
+    "off_line_share": 0.006211180124223602,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 28,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 26,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 42,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.06666666666666667,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 33,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.05714285714285714,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 31,
+    "counts": {
+     "FOR": 10,
+     "AGAINST": 8,
+     "ABSTENTION": 10
+    },
+    "did_not_vote": 3,
+    "line": "FOR",
+    "off_line_share": 0.6428571428571429,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 32,
+     "AGAINST": 27,
+     "ABSTENTION": 15
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.5675675675675675,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 76,
+    "counts": {
+     "FOR": 32,
+     "AGAINST": 22,
+     "ABSTENTION": 15
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.5362318840579711,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 117,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 15,
+    "line": "AGAINST",
+    "off_line_share": 0.025,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -126,
+   "pre_noise_margin": -121,
+   "for": 235,
+   "for_before_noise": 240
+  },
+  "objectives": [
+   {
+    "id": "known-material-only-operable",
+    "text": "Scanning stays limited to known child sexual abuse material and stays operable — no condition that a judicial authority must first identify individual suspects before any detection may run.",
+    "survives": true
+   },
+   {
+    "id": "no-return-to-grooming-scanning",
+    "text": "The extension does not reopen scanning for grooming or for previously unknown material; the committee's narrowing to known material holds.",
+    "survives": true
+   },
+   {
+    "id": "bridge-sunset-holds",
+    "text": "The extension expires on 3 August 2027 — a bridge to the permanent framework, not the Commission's full extension into 2028.",
+    "survives": true
+   },
+   {
+    "id": "derogation-survives",
+    "text": "There is an extension: the derogation does not lapse, and voluntary detection does not become unlawful for want of a legal basis.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 9,
+     "commitment": {
+      "condition": "If those safeguards are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 9,
+     "commitment": {
+      "condition": "If our three amendments are included in the final package",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 9,
+     "commitment": {
+      "condition": "If amendments 14-17 are adopted in full",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 9,
+     "commitment": {
+      "condition": "If those safeguards are included in the final compromise",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 8,
+     "commitment": {
+      "condition": "If these safeguards are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 9,
+     "commitment": {
+      "condition": "If amendments 7-13 are adopted in full",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 9,
+     "commitment": {
+      "condition": "If our three amendments are adopted in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 9,
+     "commitment": {
+      "condition": "If the text includes a mandatory review clause and explicit exclusion of end-to-end encrypted content from scanning",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GREEN_EFA",
+      "GUE_NGL"
+     ],
+     "stance": "FOR",
+     "channel": "GREEN_EFA+GUE_NGL",
+     "exchanges_before": 3
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "ESN",
+     "round": 6,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 4,
+      "phase": "slot",
+      "speaker": "PFE",
+      "channel": "public",
+      "canned": false
+     }
+    },
+    {
+     "group": "ESN",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "PFE",
+     "round": 9,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 8,
+      "phase": "primary",
+      "speaker": "rapporteur",
+      "channel": "public",
+      "canned": true
+     }
+    },
+    {
+     "group": "PFE",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    },
+    {
+     "group": "SD",
+     "round": 10,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 6,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 10,
+     "for": 235,
+     "short_by": 126
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:05:00+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

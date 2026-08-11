@@ -1,0 +1,537 @@
+{
+  "schema_version": 5,
+  "id": "mercosur-safeguard",
+  "procedure_ref": "2025/0322(COD)",
+  "title": "The Mercosur emergency brake: when the EU may suspend tariff cuts on South American farm imports",
+  "rapporteur_group": "EPP",
+  "vote_id": 184191,
+  "vote_date": "2026-02-10",
+  "real_outcome": {
+    "for": 483,
+    "against": 102,
+    "abstain": 67,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4207,
+  "enacted_positions": {
+    "positions": {
+      "mirror_standards": 0,
+      "trigger_sensitivity": 3,
+      "procedural_speed": 0,
+      "measure_automaticity": 0,
+      "who_can_trigger": 0,
+      "deal_hostility": 0
+    },
+    "provenance": "OEIL summary 1887233 of the legislative resolution of 10/02/2026 (T10-0030/2026, anchor roll call 184191, Am 89, 483-102-67), which became Regulation 2026/0687, OJ 19/03/2026; cross-read against the Commission-proposal summary (1850848) and the December first-reading summary (1880075). The consolidated act is NOT in the cache, so this is a summary reading rather than a text diff, which makes it thinner than the farmers or end-of-life-vehicles vectors. Stated readings: the 5%-on-three-year-average trigger with the parallel 5% price test, plus 'should not be limited to the quantitative thresholds' and Member-State-level deterioration 'may be sufficient'; investigation within six months and four for sensitive products, provisional measures within 21 days, monitoring at least every six months - all three reverted to the Commission's numbers; standing verbatim 'at the request of a Member State, of any natural or legal person acting on behalf of the Union industry, or of any association not having legal personality', with unions and Parliament absent. INFERRED FROM SILENCE (authoring ruling 8): mirror_standards = 0 and measure_automaticity = 0. The December summary carries a headed section 'Environment, Health and phytosanitary clause'; the February summary has no such section and its headings are Investigations / Anti-circumvention / Monitoring only. That is a silence, not a stated deletion, and it is labelled as an inference here and in the dimension provenance. NOTE the same stale-reference quirk that ruling 10 flagged on end-of-life-vehicles: every roll-call row for this procedure carries texts_adopted_reference = P10_TA(2025)0315, the DECEMBER 2025 first-reading text, not the February 2026 resolution this vector is read from."
+  },
+  "dimensions": [
+    {
+      "key": "mirror_standards",
+      "name": "Can the EU pull the brake because the beef was produced to lower standards",
+      "description": "The mirror clause. Ordered from an injury-only safeguard to full production equivalence; every axis on this file runs from the weakest brake to the strongest, so conceding downwards always means a weaker brake.",
+      "positions": [
+        "safeguards only for volume or price injury; production standards irrelevant",
+        "monitoring and reporting must cover sanitary and phytosanitary compliance, but standards are not a ground for a safeguard",
+        "investigate and safeguard where imports fail equivalent environmental, animal-welfare, health, food-safety or labour requirements, with immediate suspension on a documented health risk",
+        "plus production equivalence written into the 'under such conditions' test, and EU-banned chemicals and illegal deforestation as free-standing grounds"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "trigger_sensitivity",
+      "name": "How easily an investigation starts",
+      "description": "The volume and price thresholds that put the Commission on notice. Ordered from the hardest test to the easiest. The positions differ in how large a volume surge, or how steep a price fall, has to be before the Commission is obliged to look.",
+      "positions": [
+        "imports up 10% year on year AND the import price at least 10% below the domestic price",
+        "imports up 5% against the three-year average AND the price 5% below domestic",
+        "volume or price alone; the cumulative condition deleted",
+        "plus Member-State-level deterioration and sustained price falls sufficient on their own, with the quantitative thresholds explicitly non-binding"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "procedural_speed",
+      "name": "How fast the machinery moves",
+      "description": "Investigation deadlines, the provisional-measures clock and the monitoring cadence, treated as one package because the committee amended them as one. Ordered from slowest to fastest. Position 1 is authored, as a midpoint between the Commission's numbers and the committee's.",
+      "positions": [
+        "investigation within six months, four for sensitive products; provisional measures within 21 days; monitoring report at least every six months",
+        "investigation within four months, three for sensitive products; provisional measures within 18 days; monitoring report every four months",
+        "investigation within three months, two for sensitive products; provisional measures within 14 days; monitoring report every three months; technical guidelines to Member States by a fixed date"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "measure_automaticity",
+      "name": "Must the Commission act, or may it",
+      "description": "Discretion versus obligation once the conditions are met. Ordered from full discretion to no discretion at all.",
+      "positions": [
+        "the Commission MAY adopt definitive measures once the conditions are met",
+        "the Commission SHALL adopt them",
+        "preferences are suspended automatically once imports pass 5% of the reference value, with no investigation needed"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "who_can_trigger",
+      "name": "Who may ask for an investigation",
+      "description": "Standing. Ordered from the narrowest list to the widest.",
+      "positions": [
+        "a Member State, or persons and associations acting on behalf of the Union industry",
+        "plus trade unions representing workers of the Union industry",
+        "plus the European Parliament"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "deal_hostility",
+      "name": "How far the brake is used against the agreement itself",
+      "description": "Whether the safeguard is a tool for managing the trade agreement or a tool for undoing it - the axis that stops this file collapsing into a single left-right line. Ordered from an injury-only instrument inside a working agreement to an instrument for dismantling it. Authored, because no institution's text spans the range.",
+      "positions": [
+        "an injury-only safeguard inside a functioning agreement",
+        "the transition-period cut-off and the four-year duration cap removed, so measures can run indefinitely",
+        "the monitoring report used as a lever to exclude products from liberalisation permanently, or a recital calling for the agreement to be renegotiated",
+        "blanket suspension of all agricultural preferences pending audits, or a national escape clause letting Member States keep their own protective measures"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "mirror_standards",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Mato's whole line: this is an injury safeguard, not a standards-enforcement instrument."
+    },
+    {
+      "dimension": "trigger_sensitivity",
+      "satisfied_by": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "The committee's 5%-on-a-three-year-average trigger is the visible deliverable - a brake that is genuinely easier to pull than the Commission's."
+    },
+    {
+      "dimension": "procedural_speed",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Three-monthly monitoring and a 14-day provisional clock are the other half of the same deliverable."
+    },
+    {
+      "dimension": "measure_automaticity",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Automatic suspension at a numeric trigger removes the Commission's judgement entirely and turns a safeguard into a quota."
+    },
+    {
+      "dimension": "deal_hostility",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "The instrument must not become a way of unpicking the agreement it sits inside; that is the difference between a safeguard and a veto."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "mirror_standards": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "measure_automaticity": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "who_can_trigger": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "deal_hostility": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.2726,
+        "trigger_sensitivity": 0.1364,
+        "procedural_speed": 0.1364,
+        "measure_automaticity": 0.1364,
+        "who_can_trigger": 0.0455,
+        "deal_hostility": 0.2727
+      },
+      "ideal": {
+        "mirror_standards": 0,
+        "trigger_sensitivity": 1,
+        "procedural_speed": 2,
+        "measure_automaticity": 0,
+        "who_can_trigger": 0,
+        "deal_hostility": 0
+      },
+      "theta": 0.7527,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): EPP's modal position was FOR and its satisfaction with the enacted text is 0.7727, so theta = 0.7527 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group. HIGH on mirror_standards, cited: EPP voted against every mirror amendment as a group and its own line broke worst precisely there - **22% off modal on roll call 182601**, with Les Republicains 5/5, Koalicja Obywatelska 17/18, Nea Dimokratia 7/7, Fine Gael and the Polish independents crossing. HIGH on deal_hostility, where by contrast it held at 0-12% off across all twelve bloc-4 amendments - the axis it never wavered on. One outlier recorded rather than used: 36% off on 182594 (Am 80, CAP crisis reserve), which is a farm-money vote and not a trade vote. NO split_risk: 4% off on the anchor. That is the third confirmation in this batch of the pattern rule 15 names - a 22% amendment split that vanished at the deal. Ideal on procedural_speed is the committee's own numbers, which is why EPP is not at the top of the satisfaction ranking despite winning almost everything."
+    },
+    "SD": {
+      "reservations": {
+        "mirror_standards": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "measure_automaticity": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "deal_hostility": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.3158,
+        "trigger_sensitivity": 0.1579,
+        "procedural_speed": 0.1579,
+        "measure_automaticity": 0.1579,
+        "who_can_trigger": 0.1579,
+        "deal_hostility": 0.0526
+      },
+      "ideal": {
+        "mirror_standards": 1,
+        "trigger_sensitivity": 2,
+        "procedural_speed": 2,
+        "measure_automaticity": 0,
+        "who_can_trigger": 0,
+        "deal_hostility": 0
+      },
+      "theta": 0.6642,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): SD's modal position was FOR and its satisfaction with the enacted text is 0.6842, so theta = 0.6642 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on mirror_standards, and this is the only entry in the whole set where a group's internal dissent is AUTHORED dissent: the mirror clause is S&D members' own amendment - Am 81 to 88, the Glucksmann bloc, tabled by French S&D members against their own group line and carried on the floor. S&D was 26-29% off its own line on Am 21=82 (182572), Am 36=87 (182597) and Am 64=88 (182601). The group ideal is set at 1 rather than 2 because the group modal voted against every one of those amendments; the tabling is what buys the weight, not the ideal. LOW on deal_hostility: S&D voted against every bloc-4 amendment with 5% dissent or less. NO split_risk, and this is the closest call in the file - 13% off on the anchor, under the 15% bar by two points, with PS 8/8 and Place publique 3/3 abstaining and KINAL 3/3 against. The split is real and French and consistent; the evidence sits one point below the bar, so the claim is not made."
+    },
+    "PFE": {
+      "reservations": {
+        "measure_automaticity": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        },
+        "deal_hostility": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        },
+        "trigger_sensitivity": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.1364,
+        "trigger_sensitivity": 0.1364,
+        "procedural_speed": 0.0455,
+        "measure_automaticity": 0.2726,
+        "who_can_trigger": 0.1364,
+        "deal_hostility": 0.2727
+      },
+      "ideal": {
+        "mirror_standards": 2,
+        "trigger_sensitivity": 3,
+        "procedural_speed": 2,
+        "measure_automaticity": 2,
+        "who_can_trigger": 2,
+        "deal_hostility": 3
+      },
+      "theta": 0.3019,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): PFE's modal position was AGAINST and its satisfaction with the enacted text is 0.1819, so theta = 0.3019 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (deal_hostility, measure_automaticity), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {
+        "deal_hostility": {
+          "positions": [
+            0
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 184191): observed off-modal 20.0%, simulated 3.7% (sd 6.0%) at x3.0 — inert. The reachable range is 3.4% at x1.0 to 3.7% at the x3.0 cap (span 0.3%). Rule-3 paper value was x2.1 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The only AGAINST group on the anchor (56 against, 14 FOR) and also against the December position 68-1-9, so it is the one group whose reservations the enacted vector may violate - and two of them do, which is what a refusal looks like. HIGH on measure_automaticity and deal_hostility, cited on its own rejected amendments: Am 45 (automatic suspension at a 5% trigger plus a 50%-of-quota trigger, 192-442), Am 42 (regional-evidence safeguard, 195-432), Am 50 (delete the four-year cap, 185-452), Am 51 (permanent exclusion of repeat-offender products, 195-442). PfE voted FOR every tightening amendment in the file, including the Greens' and The Left's, at 0-17% dissent - the most cohesive protectionist record in the chamber. Its ideal on mirror_standards is 2 and not 3: it voted for the clause, but its own texts are about volumes and standards-asymmetry rhetoric, not environmental enforcement. SPLIT_RISK: 20% off modal on the anchor, FPOe 6/6 and ANO 6/6 voting FOR the deal against a line held by RN 24, Lega 6, VOX 6, PVV 6, Fidesz 6 and Chega; multiplier 20/9.6 = 2.1."
+    },
+    "ECR": {
+      "reservations": {
+        "mirror_standards": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "who_can_trigger": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.1364,
+        "trigger_sensitivity": 0.2726,
+        "procedural_speed": 0.0455,
+        "measure_automaticity": 0.1364,
+        "who_can_trigger": 0.1364,
+        "deal_hostility": 0.2727
+      },
+      "ideal": {
+        "mirror_standards": 1,
+        "trigger_sensitivity": 3,
+        "procedural_speed": 2,
+        "measure_automaticity": 2,
+        "who_can_trigger": 0,
+        "deal_hostility": 3
+      },
+      "theta": 0.4799,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): ECR's modal position was FOR and its satisfaction with the enacted text is 0.4999, so theta = 0.4799 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "deal_hostility": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 184191): observed off-modal 28.8%, simulated 20.4% (sd 22.8%) at x3.0 — cap-limited. The reachable range is 16.7% at x1.0 to 20.4% at the x3.0 cap (span 3.7%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "Hard on volumes, hostile to environmental conditionality - and the definition carries both facts rather than averaging them. HIGH on deal_hostility and trigger_sensitivity, cited: ECR wrote the hardest amendments in the file - Am 74 blanket suspension until on-site audits (182569, 196-436), Am 77 automatic safeguard at 5% (182595, 200-434), Am 75 a 15-year transition (182574), Am 76 a prohibitive MFN tariff on non-compliant consignments (182581) - and lost every one at around 200 votes. The red line on mirror_standards is the group's signature and it is well evidenced: ECR's modal FLIPPED to AGAINST with 39-47% internal splits on every amendment carrying green, union or precautionary-principle language (182586 at 42% off, 182702 at 46%, 182697 at 47%), with Fratelli d'Italia and Prawo i Sprawiedliwosc pulling opposite ways whenever a hard safeguard and a green one were bundled. SPLIT_RISK: 29% off modal on the anchor, and it is one delegation - PiS voted 18 of 19 AGAINST the group's FOR line while Fratelli 21/21, N-VA, ODS, SD, IDL and Perussuomalaiset went FOR. Also 53% off on the December position (182460). Multiplier 29/9.6 = 3.0 at the cap. ECR is not split on trade generally; Poland is split on Mercosur, and the two numbers must not be averaged."
+    },
+    "RENEW": {
+      "reservations": {
+        "mirror_standards": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "measure_automaticity": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "deal_hostility": {
+          "positions": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.2855,
+        "trigger_sensitivity": 0.1429,
+        "procedural_speed": 0.1429,
+        "measure_automaticity": 0.1429,
+        "who_can_trigger": 0.1429,
+        "deal_hostility": 0.1429
+      },
+      "ideal": {
+        "mirror_standards": 0,
+        "trigger_sensitivity": 1,
+        "procedural_speed": 0,
+        "measure_automaticity": 0,
+        "who_can_trigger": 0,
+        "deal_hostility": 0
+      },
+      "theta": 0.8847,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.9047, so theta = 0.8847 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on mirror_standards, and in the opposite direction to everyone else's high: Renew was the MOST split group of the December session on exactly the amendments it opposed - **43% off on Am 64=88 (182601)**, 37% on Am 21=82, 36% on Am 83 and Am 34=86, 35% on Am 36=87, 29% on Am 81 - with the same defectors every time: Renaissance 6/6, MoDem 3/3, MR (BE) 3/3, Freie Waehler 3/3, Progresivne Slovensko 5/5. A free-trade group with a French farm wing. NO split_risk: **1% off on the anchor**, 68 FOR and 1 against - the sharpest instance in this file of an amendment split evaporating completely at the deal, and the reason rule 15 exists. It is the happiest group on the file, because the trilogue restored the Commission's design almost everywhere."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "trigger_sensitivity": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "deal_hostility": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.2223,
+        "trigger_sensitivity": 0.2222,
+        "procedural_speed": 0.1111,
+        "measure_automaticity": 0.1111,
+        "who_can_trigger": 0.1111,
+        "deal_hostility": 0.2222
+      },
+      "ideal": {
+        "mirror_standards": 3,
+        "trigger_sensitivity": 3,
+        "procedural_speed": 2,
+        "measure_automaticity": 1,
+        "who_can_trigger": 1,
+        "deal_hostility": 1
+      },
+      "theta": 0.4614,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.4814, so theta = 0.4614 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "mirror_standards": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 184191): observed off-modal 29.2%, simulated 6.0% (sd 10.3%) at x3.0 — cap-limited. The reachable range is 4.7% at x1.0 to 6.0% at the x3.0 cap (span 1.3%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "The falsifiability case of this file: Greens/EFA voted FOR the deal 34-0-14 **even though the mirror clause they authored was stripped out of it**, so no Green reservation may be violated by the enacted vector and none is. Am 55, 57, 58, 64, 66 and 67 are all Greens amendments and the group voted for them at 0-3% dissent, which is the HIGH on mirror_standards and on trigger_sensitivity (Am 60, 61, 62). HIGH on deal_hostility for the opposite reason - it is the axis where the group got what it wanted: Greens/EFA voted AGAINST all twelve bloc-4 amendments, including ones that would have suspended preferences outright, which is what separates it from PfE and ECR and stops the file collapsing into a left-right line. Ideal there is 1 rather than 0 because it voted for Am 37=46 removing the transition cut-off and tabled Am 52, the renegotiation recital; but it drew the line well below suspension. SPLIT_RISK: 29% off modal on the anchor - 14 abstentions led by Les Ecologistes 4 of 5 plus the Spanish, Italian and Luxembourgish delegations, against a FOR line held by GRUENE 12/12, the Nordics and the Dutch. Multiplier 29/9.6 = 3.0 at the cap, attached to the axis the abstention was about."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "mirror_standards": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "abstained"
+        },
+        "who_can_trigger": {
+          "positions": [
+            0
+          ],
+          "evidence": "abstained"
+        },
+        "deal_hostility": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.2726,
+        "trigger_sensitivity": 0.1364,
+        "procedural_speed": 0.1364,
+        "measure_automaticity": 0.1364,
+        "who_can_trigger": 0.2727,
+        "deal_hostility": 0.0455
+      },
+      "ideal": {
+        "mirror_standards": 3,
+        "trigger_sensitivity": 3,
+        "procedural_speed": 2,
+        "measure_automaticity": 2,
+        "who_can_trigger": 2,
+        "deal_hostility": 1
+      },
+      "theta": 0.2167,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): GUE_NGL's modal position was ABSTENTION and its satisfaction with the enacted text is 0.1667, so theta = 0.2167 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (mirror_standards, who_can_trigger), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "ABSTAINED on the deal (30 abstain, 9 against, 3 FOR) after voting AGAINST the December position 40-2, which licenses reservations the enacted vector violates - the dog-cat/ESN precedent - and removes the group from the rank-order comparison. HIGH on mirror_standards and who_can_trigger: The Left tabled Am 18 to 38 and 92 to 108, the largest single amendment package on the file, held 0-12% dissent throughout, and owns the standing axis outright - Am 28 giving trade unions the right to request an investigation (182585, 245-393), Am 20 making them interested parties (182571, 220-380), Am 29 giving the European Parliament the right (182586, 269-384). Its strictest texts are Am 25 (production equivalence and EU-banned chemicals) and Am 27 (precautionary principle and illegal deforestation). LOW on deal_hostility and the ideal there is 1, not 3: The Left voted AGAINST PfE's and ECR's suspension amendments, which is the fact a naive left-right reading of this file gets wrong. NO split_risk despite 29% off on the anchor, and the reason is consistency with the chemicals file: the group's modal is an ABSTENTION, so what the 29% measures is nine AGAINST votes (Sinn Fein, SYRIZA, PvdD) against thirty abstentions (LFI, M5S, Die Linke, Podemos) - a split between 'against' and 'not endorsing', not between yes and no. Formally over the bar, substantively not the thing rule 3 measures."
+    },
+    "ESN": {
+      "reservations": {
+        "trigger_sensitivity": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "who_can_trigger": {
+          "positions": [
+            1,
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "mirror_standards": 0.1579,
+        "trigger_sensitivity": 0.1579,
+        "procedural_speed": 0.0526,
+        "measure_automaticity": 0.1579,
+        "who_can_trigger": 0.1579,
+        "deal_hostility": 0.3158
+      },
+      "ideal": {
+        "mirror_standards": 1,
+        "trigger_sensitivity": 2,
+        "procedural_speed": 0,
+        "measure_automaticity": 1,
+        "who_can_trigger": 0,
+        "deal_hostility": 3
+      },
+      "theta": 0.48,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 184191 (2026-02-10): ESN's modal position was FOR and its satisfaction with the enacted text is 0.5000, so theta = 0.48 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "HIGH on deal_hostility, cited: ESN's own two amendments are Am 71 (Member States may keep national protective measures notwithstanding the regulation, 182603, rejected 192-446) and Am 69 (a regulatory-asymmetry recital, 182606, 205-437) - sovereignty, not farm economics. Everything else is labelled `authored` under rule 10 and the reason is stated rather than assumed: ESN's off-modal share is 13-43% on nearly every amendment vote in this file and its modal FLIPS between FOR, AGAINST and abstain on substantively similar texts (Am 21=82 against at 35% off; Am 83 abstain at 35%; Am 23 for at 13%). On a 23-member group that is a handful of members moving, not a faction taking a position, so direction is treated as evidence and per-axis placement is not. NO split_risk: 5% off on the anchor, 21 FOR and 1 against."
+    }
+  }
+}

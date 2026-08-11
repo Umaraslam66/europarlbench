@@ -1,0 +1,79 @@
+{
+ "_comment": "The frozen twelve-file slate, in table order. --all means these twelve files and nothing else.",
+ "source": "frozen slate, 2026-08-08",
+ "count": 12,
+ "files": [
+  {
+   "slot": 1,
+   "procedure_ref": "2023/0447(COD)",
+   "id": "dog-cat-welfare",
+   "title": "Dog and cat welfare and traceability"
+  },
+  {
+   "slot": 2,
+   "procedure_ref": "2025/0531(COD)",
+   "id": "chemicals-cosmetics",
+   "title": "Chemicals and cosmetics simplification"
+  },
+  {
+   "slot": 3,
+   "procedure_ref": "2024/0319(COD)",
+   "id": "farmers-food-chain",
+   "title": "Farmers' position in the food supply chain"
+  },
+  {
+   "slot": 4,
+   "procedure_ref": "2025/0102(COD)",
+   "id": "critical-medicines-act",
+   "title": "Critical Medicines Act"
+  },
+  {
+   "slot": 5,
+   "procedure_ref": "2024/0017(COD)",
+   "id": "fdi-screening",
+   "title": "Screening of foreign investments in the Union"
+  },
+  {
+   "slot": 6,
+   "procedure_ref": "2023/0284(COD)",
+   "id": "end-of-life-vehicles",
+   "title": "End-of-life vehicle circularity requirements"
+  },
+  {
+   "slot": 7,
+   "procedure_ref": "2025/0359(COD)",
+   "id": "ai-act-omnibus",
+   "title": "AI Act simplification (Digital Omnibus)"
+  },
+  {
+   "slot": 8,
+   "procedure_ref": "2025/0059(COD)",
+   "id": "return-regulation",
+   "title": "Return Regulation"
+  },
+  {
+   "slot": 9,
+   "procedure_ref": "2025/0329(COD)",
+   "id": "deforestation-delay",
+   "title": "Deforestation Regulation: delayed obligations"
+  },
+  {
+   "slot": 10,
+   "procedure_ref": "2025/0322(COD)",
+   "id": "mercosur-safeguard",
+   "title": "EU-Mercosur bilateral safeguard clause"
+  },
+  {
+   "slot": 11,
+   "procedure_ref": "2025/0045(COD)",
+   "id": "omnibus-sustainability",
+   "title": "Corporate sustainability reporting (Omnibus I)"
+  },
+  {
+   "slot": 12,
+   "procedure_ref": "2025/0429(COD)",
+   "id": "eprivacy-csa",
+   "title": "ePrivacy child sexual abuse derogation"
+  }
+ ]
+}

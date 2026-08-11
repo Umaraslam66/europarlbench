@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "end-of-life-vehicles",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2023-0284-COD/index.json (joint ENVI/IMCO committee report, tabled group amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "plastic-target-holds",
+   "text": "Hold the committee's 20 percent recycled-plastic target: a binding minimum with a chain of custody, not a declaration-only regime and not a number cut in half.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "only be declared by weight",
+     "shall not contain a minimum percentage",
+     "minimum of 10 ?% of plastic",
+     "article 6[^.]{0,50}delet|delet[a-z]*[^.]{0,50}article 6"
+    ]
+   },
+   "provenance": "Committee Am 130 is the report's headline number; the counter-demands are tabled verbatim as ESN Am 393 (declaration only), PfE Am 402 (10 percent including pre-consumer waste) and PfE Am 401 (Article 6 deleted)."
+  },
+  {
+   "id": "closed-loop-survives",
+   "text": "A slice of the plastic target must come from end-of-life vehicles themselves — the car-to-car loop stays, and the subparagraph creating it is not struck.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "plastics? recycled from end.of.life vehicles[^.]{0,80}delet",
+     "delet[a-z]*[^.]{0,120}plastics? recycled from end.of.life vehicles",
+     "no (obligation|requirement)[^.]{0,80}from end.of.life vehicles"
+    ]
+   },
+   "provenance": "The committee text keeps the closed-loop subparagraph of Article 6(1); its deletion is tabled as PfE Am 403 (the subparagraph requiring plastics recycled from end-of-life vehicles, struck outright)."
+  },
+  {
+   "id": "no-escape-valve",
+   "text": "No off-switch: Member States cannot suspend the targets, manufacturers cannot buy out on price grounds, and the numbers are binding rather than indicative.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "temporarily suspend the application",
+     "exemption[^.]{0,120}disproportionate increase in the final price",
+     "on an indicative basis",
+     "application of the quota shall be suspended"
+    ]
+   },
+   "provenance": "The committee's answer is a review clause only (committee Am 318); the escape-valve family is tabled verbatim as ESN Am 394 (Member-State suspension), ESN Am 392 (price-based exemption), ESN Am 391 (indicative rates) and ESN Am 425 (quota suspended failing an impact assessment)."
+  },
+  {
+   "id": "removal-list-intact",
+   "text": "Engines, gear boxes and heat exchangers stay on the mandatory-removal list, and removal duties do not become optional wherever a facility pleads no market for the part.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "(engines|gear ?boxes|heat exchangers)[^.]{0,120}delet",
+     "delet[a-z]*[^.]{0,120}(engines|gear ?boxes|heat exchangers)",
+     "not[^.]{0,40}mandatory to remove",
+     "(no|not have a) market potential for (reuse|remanufacturing)"
+    ]
+   },
+   "provenance": "The committee direction on Annex VII Part C (the report gave up wire harnesses, committee Am 371, and nothing else); the deletions are tabled verbatim as PfE Am 407-409 and ECR Am 416-417, the market-potential escape as PfE Am 406."
+  }
+ ]
+}

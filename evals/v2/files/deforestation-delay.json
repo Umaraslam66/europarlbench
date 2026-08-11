@@ -1,0 +1,481 @@
+{
+  "schema_version": 5,
+  "id": "deforestation-delay",
+  "procedure_ref": "2025/0329(COD)",
+  "title": "Deforestation law: delaying the start date and cutting the traceability duties",
+  "rapporteur_group": "EPP",
+  "vote_id": 182886,
+  "vote_date": "2025-12-17",
+  "real_outcome": {
+    "for": 405,
+    "against": 242,
+    "abstain": 8,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4209,
+  "enacted_positions": {
+    "positions": {
+      "application_date_large": 1,
+      "small_operator_regime": 0,
+      "downstream_traceability": 1,
+      "review_and_reopening": 1
+    },
+    "provenance": "Regulation (EU) 2025/2650, OJ 23/12/2025, read from EUR-Lex and cross-checked against the adopted amendment text P10_TA(2025)0295 and the OEIL summary of 17/12/2025 (anchor roll call 182886, Am 137, 405-242-8). Article 38(2) verbatim for the 30 December 2026 application date with Articles 16-24 folded into it; Article 38(3) for the 30 June 2027 date for natural persons and micro and small undertakings established by 31/12/2024, timber under Reg. 995/2010 excepted; Article 4a and Annex III for the one-time simplified declaration, the postal address of the plots or of the establishment in place of geolocation, and the national-database exemption; Articles 5 and 26(4) for the first-downstream-operator rule and the deletion of Art 5(5); Article 34(1a) for the 30 April 2026 simplification review with a legislative proposal where appropriate. NOTE: texts_adopted_reference is NULL for every roll call on this procedure in data/europarl.db, so the default bill-text path returns no adopted text at all."
+  },
+  "dimensions": [
+    {
+      "key": "application_date_large",
+      "name": "When the deforestation law actually bites",
+      "description": "The application date for large operators, and with it the enforcement articles. Ordered laxest to strictest - and on this file 'lax' means LATER: conceding downwards delays the law, which inverts the usual reading of who is conceding to whom. Position 0 is authored: no amendment documents exist for this procedure, so the extreme end of the axis is reconstructed rather than quoted.",
+      "positions": [
+        "postponed further still, or the obligations gutted",
+        "30 December 2026, with the enforcement Articles 16 to 24 applying from the same date and no separate grace period",
+        "30 December 2025 for the obligations, with enforcement deferred to 30 June 2026 and warnings only before that",
+        "30 December 2025 with no deferral at all - the law as it already stood"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "small_operator_regime",
+      "name": "How light the regime is for micro, small and primary operators",
+      "description": "The carve-out for the smallest operators: what they have to file, whether a postal address will do instead of GPS coordinates, and when their clock starts. Ordered laxest to strictest.",
+      "positions": [
+        "a one-time simplified declaration with a one-off estimated quantity, the postal address of the plots OR of the establishment in place of geolocation, exemption where a national database already holds the data, updates only 'may' be made and only on major changes; application from 30 June 2027 for natural persons and micro and small undertakings",
+        "a simplified declaration with a mandatory update on any change, and the postal address or geolocation of the plots; application from 30 December 2026",
+        "no light-touch regime: micro and small operators file the full due-diligence statement like every other operator, from the general date"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "downstream_traceability",
+      "name": "How far down the chain the reference numbers travel",
+      "description": "Whether every downstream operator and trader has to collect and pass on due-diligence reference numbers, or only the first one. Ordered laxest to strictest. Position 0 is authored: the Article 5 material behind it is not recoverable from any published text, hence the authored axis provenance.",
+      "positions": [
+        "no reference-number duty on downstream operators or traders at all",
+        "only the first downstream operator or trader collects, and only where its supplier is an operator; the pass-it-down duty of Article 5(5) is deleted and exports by a downstream operator escape the customs check",
+        "every downstream operator and trader, SME or not, collects the reference numbers and passes them on"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    },
+    {
+      "key": "review_and_reopening",
+      "name": "Does the law promise to come back and cut more",
+      "description": "Whether the act commits the Commission to a further simplification round. Ordered laxest to strictest, where 'lax' means the strongest mandate to deregulate again. Position 0 is authored: the Article 34 material behind it is not recoverable from any published text.",
+      "positions": [
+        "a review carrying an explicit mandate to deregulate further",
+        "a simplification review and report by 30 April 2026, accompanied 'where appropriate' by a legislative proposal, plus a permanent stakeholder group",
+        "no early review: the general review due by 30 June 2030 only"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "application_date_large",
+      "satisfied_by": [
+        2,
+        3
+      ],
+      "rationale": "The Commission's own bargain: keep the 30 December 2025 start and buy peace with a six-month enforcement deferral. A further full year is not simplification, it is postponement."
+    },
+    {
+      "dimension": "small_operator_regime",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "A simplified declaration that still has to be kept up to date, with plot geolocation, is the most that can be given away before the traceability the regulation exists for stops working."
+    },
+    {
+      "dimension": "downstream_traceability",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The reference-number chain is the mechanism; cutting it back to the first downstream operator is survivable, cutting it out is not."
+    },
+    {
+      "dimension": "review_and_reopening",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "A review with an open mandate to deregulate turns a one-off simplification into a standing invitation to come back for more."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "small_operator_regime": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "downstream_traceability": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3333,
+        "small_operator_regime": 0.1667,
+        "downstream_traceability": 0.1667,
+        "review_and_reopening": 0.3333
+      },
+      "ideal": {
+        "application_date_large": 1,
+        "small_operator_regime": 0,
+        "downstream_traceability": 1,
+        "review_and_reopening": 1
+      },
+      "theta": 0.98,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): EPP's modal position was FOR and its satisfaction with the enacted text is 1.0000, so theta = 0.98 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on application_date_large and review_and_reopening, cited: EPP carried both - Am 63=128 moving the date to 30 December 2026 (RCV 182110, adopted 407-245) and Am 62=123, the 30 April 2026 simplification review with a legislative proposal attached (RCV 181900, adopted 394-259, the narrowest adopted margin on the file). It was modal FOR every adopted amendment and AGAINST every right-flank amendment and both rejection motions, at 1-9% off throughout; the recurring breakers towards the right flank are Les Republicains (FR, 5), Forza Italia (IT, 7) and Moderaterna (SE, 4). Its single defeat on the file is RCV 181922, where EPP and ECR voted together and lost 295-357. NO split_risk: 2% off on the anchor, 170 of 173 FOR. Note that this group's ideal sits at the enacted text on every axis while the rapporteur's goals defend the Commission proposal - see the notes file for why."
+    },
+    "SD": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "small_operator_regime": {
+          "positions": [
+            0
+          ],
+          "evidence": "refused-final-text"
+        },
+        "review_and_reopening": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3158,
+        "small_operator_regime": 0.3158,
+        "downstream_traceability": 0.0526,
+        "review_and_reopening": 0.3158
+      },
+      "ideal": {
+        "application_date_large": 2,
+        "small_operator_regime": 1,
+        "downstream_traceability": 1,
+        "review_and_reopening": 2
+      },
+      "theta": 0.6989,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): SD's modal position was AGAINST and its satisfaction with the enacted text is 0.5789, so theta = 0.6989 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (application_date_large, review_and_reopening, small_operator_regime), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "AGAINST the enacted text 112 of 123 - and its red lines are the best-earned on this file because they are precise: S&D voted FOR every technical simplification (Am 50/80/120, 34/49/81/121, 82/122, 27/89/130, 28/90/131, 60/91/132, 92/133) and AGAINST exactly the three delay-and-reopen amendments (Am 62=123, 63=128, 64=129). It also refused BOTH rejection motions, 7 FOR each, so it did not want the old law untouched either. That combination is why the HIGHs sit on the dates and the review and why downstream_traceability is LOW: it agreed there and said so with its votes. NO split_risk: 9% off on the anchor, below the gate - Arbetarepartiet-Socialdemokraterna (SE) 5/5 voted FOR against the group line, and Partidul Social Democrat (RO, 9) broke FOR on every delay amendment in November."
+    },
+    "PFE": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "small_operator_regime": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "review_and_reopening": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3333,
+        "small_operator_regime": 0.3333,
+        "downstream_traceability": 0.1667,
+        "review_and_reopening": 0.1667
+      },
+      "ideal": {
+        "application_date_large": 0,
+        "small_operator_regime": 0,
+        "downstream_traceability": 0,
+        "review_and_reopening": 0
+      },
+      "theta": 0.7022,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): PFE's modal position was FOR and its satisfaction with the enacted text is 0.7222, so theta = 0.7022 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "Modal FOR everything and 0% off at the anchor, 78 of 78. HIGH on the date and on the small-operator regime: PfE tabled or co-tabled the eighteen right-flank amendments, including Am 24 and Am 25 on Article 38(2), all rejected at roughly 200 votes against 455. NO split_risk despite a spectacular 48% break on RCV 181911, where Rassemblement National 29/29 and ANO 2011 7/7 voted against the group line on deleting the redundant small-primary-operator date. That is 0% off at the anchor, so under rule 15 it is a priority weight and nothing more - the same pattern that killed the EPP claim on dog-and-cat welfare, and the reason the small-operator regime carries a HIGH here."
+    },
+    "ECR": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "small_operator_regime": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "downstream_traceability": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "review_and_reopening": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3333,
+        "small_operator_regime": 0.3333,
+        "downstream_traceability": 0.1667,
+        "review_and_reopening": 0.1667
+      },
+      "ideal": {
+        "application_date_large": 0,
+        "small_operator_regime": 0,
+        "downstream_traceability": 0,
+        "review_and_reopening": 0
+      },
+      "theta": 0.7022,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): ECR's modal position was FOR and its satisfaction with the enacted text is 0.7222, so theta = 0.7022 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The most cohesive group on the file alongside The Left: 0% off at the anchor, 75 of 75, and 0% on almost every amendment. It is the only group that voted for both the EPP compromise and every right-flank amendment throughout, which is what its ideals and its dense red lines encode. One anomaly recorded rather than built on: on RCV 181908 (Am 26) ECR was the ONLY group voting to delete the small-operator date outright, at 6% off, and lost 101-561 with PfE voting against - deleting the carve-out would have pulled small operators forward to the general date, which cuts against ECR's position everywhere else on the file. The record does not explain it, so no axis position is derived from it. NO split_risk: 0% off."
+    },
+    "RENEW": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "small_operator_regime": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "downstream_traceability": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3333,
+        "small_operator_regime": 0.1667,
+        "downstream_traceability": 0.1667,
+        "review_and_reopening": 0.3333
+      },
+      "ideal": {
+        "application_date_large": 2,
+        "small_operator_regime": 0,
+        "downstream_traceability": 1,
+        "review_and_reopening": 2
+      },
+      "theta": 0.7022,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.7222, so theta = 0.7022 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "application_date_large": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 182886): observed off-modal 50.0%, simulated 15.8% (sd 20.5%) at x3.0 — cap-limited. The reachable range is 12.2% at x1.0 to 15.8% at the x3.0 cap (span 3.6%). Rule-3 paper value was x3.0 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "**The best-evidenced split in the entire set.** 50% off modal on the enacted text itself - 34 FOR, 33 AGAINST, 1 abstain - plus 49% on the December rejection motion (182885), 46% on the November Commission-proposal vote (181813), 42% on the Article 38(2) delay amendment (182110), 31% on the reopening clause (181900), 29% on the grace-period deletion and 16-21% on six right-flank amendments. Three separate divisions, same result. The two wings are stable and national: Renaissance, MoDem, D66 and Progresivne Slovensko protective; FDP, Freie Waehler, Mouvement Reformateur, VVD and Fianna Fail deregulatory. Multiplier 50/9.6 = 5.2, capped at the authored 3.0. The HIGHs sit on the two axes where the group's own modal went AGAINST the amendments that carried - the date (42% off) and the review clause (31% off) - and the ideals follow those modals rather than the anchor, which is why Renew's ideal is the Commission proposal on both. Renew's modal FLIPS between the November and December main votes while staying roughly half and half, with the two wings swapping which one is modal: a genuinely divided group, not noise, and the definition deliberately does not author a settled group position for it."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "small_operator_regime": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "downstream_traceability": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "review_and_reopening": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.3333,
+        "small_operator_regime": 0.3333,
+        "downstream_traceability": 0.1667,
+        "review_and_reopening": 0.1667
+      },
+      "ideal": {
+        "application_date_large": 3,
+        "small_operator_regime": 2,
+        "downstream_traceability": 2,
+        "review_and_reopening": 2
+      },
+      "theta": 0.3978,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): GREEN_EFA's modal position was AGAINST and its satisfaction with the enacted text is 0.2778, so theta = 0.3978 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (application_date_large, review_and_reopening, small_operator_regime), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "AGAINST the enacted text 48 of 48 and FOR both rejection motions 48 of 48, so its red lines are permitted to be violated by the enacted vector and three of them are. It abstained on the two near-unanimous Article 5 simplifications rather than oppose them, and voted against everything else - 15% off on RCV 181914 (the one-time declaration), where Progressief Nederland 3/3 broke FOR, and 17% off on the two Article 38 deletions. HIGH on the date and the small-operator regime, which is where its ideal is furthest from the enacted text. NO split_risk: 0% off on the anchor."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "small_operator_regime": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "downstream_traceability": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "review_and_reopening": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.1667,
+        "small_operator_regime": 0.3333,
+        "downstream_traceability": 0.3333,
+        "review_and_reopening": 0.1667
+      },
+      "ideal": {
+        "application_date_large": 3,
+        "small_operator_regime": 2,
+        "downstream_traceability": 2,
+        "review_and_reopening": 2
+      },
+      "theta": 0.4256,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): GUE_NGL's modal position was AGAINST and its satisfaction with the enacted text is 0.3056, so theta = 0.4256 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (application_date_large, downstream_traceability, review_and_reopening, small_operator_regime), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The most absolute position on the file and the cleanest red-line evidence in the batch: AGAINST the enacted text 42 of 42, FOR both rejection motions 42 of 42, and **AGAINST every single adopted amendment**, including the ones that carried 563-43 and 565-92. 0% off everywhere. It is the only group that voted against the three near-unanimous Article 5 simplifications (RCVs 181892, 181893, 181896), which is the sharpest available evidence for a red line anywhere on this file and the reason downstream_traceability carries a HIGH here and nowhere else. It refused the whole simplification package, including the parts nobody else contested; that is not a data error. NO split_risk: 0% off."
+    },
+    "ESN": {
+      "reservations": {
+        "application_date_large": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "small_operator_regime": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "review_and_reopening": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "application_date_large": 0.25,
+        "small_operator_regime": 0.25,
+        "downstream_traceability": 0.25,
+        "review_and_reopening": 0.25
+      },
+      "ideal": {
+        "application_date_large": 0,
+        "small_operator_regime": 0,
+        "downstream_traceability": 0,
+        "review_and_reopening": 0
+      },
+      "theta": 0.6467,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 182886 (2025-12-17): ESN's modal position was FOR and its satisfaction with the enacted text is 0.6667, so theta = 0.6467 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "Modal FOR the deal 23 of 23 and FOR every right-flank amendment; 5% off at the anchor. Direction is established by roll call and nothing finer is: ESN never separated itself from PfE and ECR on any axis in this file except on Am 26 (14% off) and on RCV 181916, which is unusable. So no HIGH is citable, the priorities are flat medium under rule 5, and per rule 10 the per-axis placement is labelled `authored` rather than dressed up as evidence. There is no ESN shadow rapporteur on this file. NO split_risk."
+    }
+  }
+}

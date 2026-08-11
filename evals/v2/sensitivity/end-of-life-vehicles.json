@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "end-of-life-vehicles",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2023-0284-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the loosening flank's main tabled demands",
+      "direction": "toward the PfE/ESN/ECR loosening demands, against the EPP rapporteur's committee line",
+      "amendments": [
+        "The plastic contained in each new vehicle type shall contain a minimum of 10 % of plastic recycled by weight from pre-consumer and post-consumer plastic waste; above that level the recycled share shall only be declared by weight, not mandated.",
+        "The subparagraph requiring that a share of the target be achieved by including plastics recycled from end-of-life vehicles is deleted.",
+        "Member States may temporarily suspend the application of the recycled-content obligations where the availability or price levels of secondary raw materials reach levels liable to undermine the competitiveness of their automotive industry.",
+        "Manufacturers may request from the competent type-approval authority an exemption from the recycled-content and recyclability rates where compliance would result in a disproportionate increase in the final price of the vehicle.",
+        "Engines, gear boxes and heat exchangers are deleted from Part C of Annex VII; where parts and components do not have a market potential for reuse, it shall not be mandatory to remove them prior to shredding."
+      ],
+      "derived_from": [
+        "PfE Am 402 (10 percent from pre- and post-consumer waste, near verbatim) and ESN Am 393 (declaration only, condensed)",
+        "PfE Am 403 (closed-loop subparagraph deleted)",
+        "ESN Am 394 (Member-State suspension clause, near verbatim)",
+        "ESN Am 392 (price-based exemption, near verbatim)",
+        "PfE Am 407/408/409 and ECR Am 416/417 (list deletions), PfE Am 406 (market-potential escape, near verbatim)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the EPP rapporteur's committee targets, against the loosening flank",
+      "amendments": [
+        "The plastic contained in each new vehicle type shall contain a minimum of 20 percent of plastic recycled by weight from post-consumer plastic waste streams, attributed via a chain of custody in accordance with standard ISO 22095.",
+        "Each new vehicle type type-approved from 120 months after entry into force shall meet a recycled-plastic target at least 5 percentage points above the first target.",
+        "By 24 months after entry into force, the Commission shall adopt a delegated act establishing a minimum share of recycled steel from ferrous scrap and a minimum share of recycled aluminium and its alloys in type-approved vehicles, together with the date of application of that obligation.",
+        "By 60 months, the Commission shall assess, on the basis of manufacturers' declarations, whether manufacturers are on track to meet the recycled-plastic targets, and may where appropriate submit a legislative proposal to amend them.",
+        "Wire harnesses are struck from the mandatory-removal list; engines, gear boxes and heat exchangers remain on it, with removal mandatory and no exemption route."
+      ],
+      "derived_from": [
+        "Committee Am 130 (20 percent with ISO 22095 chain of custody, near verbatim)",
+        "Committee Am 133 (the 120-month step-up, condensed without its availability rider)",
+        "Committee Am 137 and Am 150 (binding metals delegated act within 24 months, condensed)",
+        "Committee Am 318 (the review clause, condensed)",
+        "Committee Am 371 (wire harnesses struck); the rest of the clause is the committee direction on the removal list from the file notes — the counter-position to PfE Am 407-409 and ECR Am 416-417 — stated as such"
+      ]
+    }
+  ]
+}

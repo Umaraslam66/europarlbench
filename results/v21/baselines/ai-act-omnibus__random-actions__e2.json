@@ -1,0 +1,1110 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "ai-act-omnibus",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4215,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We are not inclined to support this text as it stands. It still centralises oversight in Brussels and fails to give Member States the flexibility they need. We will only consider backing it if our amendments on innovation safeguards, AI literacy, and the deletion of Article 75 are taken seriously.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept our amendments on innovation safeguards, AI literacy, and deletion of Article 75, and ensure Member States retain control over high-risk AI timelines."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core direction of this Digital Omnibus: cutting red tape for SMEs and small mid-caps, accelerating AI uptake, and keeping Europe competitive. But we will not accept any weakening of fundamental rights protections or the AI Office's central oversight role — simplification must never become deregulation.",
+   "stance_claim": "FOR",
+   "demand": "Keep the AI Office's central oversight powers intact and preserve strong safeguards for bias detection and fundamental rights."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We are open to genuine simplification that helps SMEs and small mid-caps, but we will not trade away fundamental rights, worker protections, or the AI Office's oversight. Any flexibility on high-risk rules must be conditional on standards being in place, not a blank cheque for deregulation. We will judge every amendment against that test.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that simplification does not weaken fundamental rights, worker protections, or AI Office oversight."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Digital Omnibus is a step in the right direction for cutting red tape, but it still hands too much power to Brussels. We will only support this file if our amendments on innovation safeguards, AI literacy, and deleting Article 75 are respected — otherwise, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Our amendments on innovation safeguards, AI literacy, and deletion of Article 75 must be included."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports cutting red tape for SMEs and small mid-caps, but this Omnibus still centralises too much power in the AI Office and Brussels. We will only back a text that respects national oversight, protects source code from unnecessary disclosure, and keeps innovation free from over-regulation — our amendments on proportionality and intra-group exemptions are the baseline.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Our amendments on proportionality, intra-group exemptions, and source code protection must be included."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe backs the core direction of this Omnibus — cutting red tape for SMEs and small mid-caps, boosting AI uptake, and keeping Europe competitive. But simplification must never become deregulation: we will defend fundamental rights, the AI Office's oversight role, and conditional high-risk flexibility tied to standards.",
+   "stance_claim": "FOR",
+   "demand": "Keep AI Office oversight and fundamental rights protections intact; ensure any high-risk flexibility is conditional on standards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a Digital Omnibus that trades away fundamental rights, worker protections, or the AI Office's oversight for the sake of cutting red tape. We are open to genuine simplification for SMEs and small mid-caps, but any flexibility on high-risk rules must be strictly conditional on standards being in place and on robust safeguards for bias detection and data protection. We will oppose any amendment that weakens the AI Act's core protections.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk flexibility conditional on standards and preserve AI Office oversight and fundamental rights protections."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a Digital Omnibus that becomes a deregulation vehicle. We demand that any flexibility on high-risk AI rules be strictly conditional on standards being in place, that bias-detection data processing include robust safeguards, and that the AI Office's oversight role is preserved. We will vote against any text that weakens fundamental rights or worker protections.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk flexibility conditional on standards, preserve AI Office oversight, and add safeguards for bias-detection data processing."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a Digital Omnibus that hands more power to the AI Office in Brussels or that allows broad processing of special personal data for bias detection. We demand strict limits: bias detection must use anonymised or synthetic data first, and any exceptional processing must be confined to high-risk systems with a documented necessity assessment. Our amendments 109-117 are the red line.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments restricting bias-detection data processing to high-risk systems with strict necessity and proportionality safeguards, and reject any centralisation of oversight in the AI Office."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the Omnibus as a genuine simplification package, but we need assurances that the AI Office's centralisation does not undermine national oversight and that SMEs and small mid-caps get real, unconditional relief. We are ready to work with you on a balanced compromise that keeps innovation and competitiveness at the core.",
+   "stance_claim": "FOR",
+   "demand": "Ensure national oversight is preserved and SME/SMC relief is unconditional in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a genuine simplification package, but our group's red line is that any flexibility on high-risk rules must be strictly conditional on standards being in place, and we will not accept weakening of bias-detection safeguards or the AI Office's oversight. If you can anchor those conditions in the text, we can move from undecided to a constructive position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk flexibility conditional on standards and preserve AI Office oversight and bias-detection safeguards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We remain opposed to this text as it stands: it still funnels oversight into the AI Office in Brussels and leaves too little room for national flexibility. Our amendments on innovation safeguards, AI literacy, and deleting Article 75 are the minimum we need to even consider support.",
+   "stance_claim": "AGAINST",
+   "demand": "Take our amendments on innovation safeguards, AI literacy, and deletion of Article 75 seriously."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine simplification that cuts red tape for SMEs and small mid-caps without turning the AI Act into a deregulation free-for-all. But we will not accept a text that centralises more oversight in the AI Office or forces unnecessary burdens on national authorities and businesses. Our amendments on proportionality, intra-group exemptions, and source-code protection are the baseline for our support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Our amendments on proportionality, intra-group exemptions, and source-code protection must be reflected in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a genuinely pro-innovation simplification, but we need the AI Office to keep a strong coordinating role and we will not accept any weakening of bias-detection safeguards. We are ready to work with you on a balanced package that keeps SMEs and small mid-caps competitive without opening the door to deregulation.",
+   "stance_claim": "FOR",
+   "demand": "Preserve AI Office oversight and robust safeguards on bias-detection data processing in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA are ready to engage constructively on simplification, but we will not accept a text that erodes the AI Act's safeguards. Our red lines are clear: no weakening of high-risk oversight, no blanket processing of special category data without strict necessity and safeguards, and no shifting of fundamental rights protections to voluntary measures. We call on all groups to join us in defending these core principles.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Preserve the AI Act's core protections on high-risk oversight, data safeguards, and fundamental rights in any compromise."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your red lines on high-risk oversight and data safeguards. Let's coordinate to block any weakening of fundamental rights and push for strict conditions on bias-detection processing. Our amendments 103-107 are aligned with your principles.",
+   "stance_claim": "AGAINST",
+   "demand": "Strict safeguards on bias-detection data processing and no weakening of high-risk oversight."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by cosmetic tweaks. Our amendments 109-117 are non-negotiable: bias detection must default to anonymised or synthetic data, any exceptional processing must be strictly limited to high-risk systems with documented necessity, and no general-purpose AI may touch special category data. We will vote against any text that weakens these safeguards or centralises more power in the AI Office.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 109-117 in full and reject any expansion of AI Office powers."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 3,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a genuinely balanced simplification, but not at the cost of the AI Act's core safeguards. Our price is clear: keep high-risk oversight intact, ensure bias-detection data processing is strictly necessary and safeguarded, and make AI literacy a real obligation, not a voluntary gesture.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Preserve high-risk oversight, strict safeguards on special category data, and binding AI literacy obligations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced compromise, but we need concrete assurances that the AI Office's centralisation respects national oversight and that SME/small mid-cap relief is unconditional and not just aspirational. Let's work on a package that keeps innovation and competitiveness at the core without eroding fundamental rights.",
+   "stance_claim": "FOR",
+   "demand": "Guarantee national oversight in AI Office centralisation and make SME/small mid-cap relief unconditional."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a simplification package, but only if the text keeps high-risk oversight conditional on standards being in place and preserves strict safeguards for bias detection and the AI Office's role. Anchor those conditions and we'll move to a constructive position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk flexibility conditional on standards and retain strict bias-detection safeguards and AI Office oversight."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We remain opposed to the current text. To move us, you must incorporate our amendments on innovation safeguards, AI literacy, and deletion of Article 75 — otherwise we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt our amendments 84, 85, and 88/119 (delete Article 75) in the compromise.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a genuine simplification package, but our baseline remains: proportionality, intra-group exemptions, and source-code protection. If you can fold those into the compromise, we are ready to move with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments on proportionality, intra-group exemption, and source-code protection in the compromise package."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced simplification, but we need the AI Office to keep a strong coordinating role and we will not accept any weakening of bias-detection safeguards. We are ready to work with you on a package that keeps SMEs and small mid-caps competitive without opening the door to deregulation.",
+   "stance_claim": "FOR",
+   "demand": "Keep AI Office coordination and bias-detection safeguards intact in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a balanced simplification, but our red lines stand: high-risk oversight must remain intact, bias-detection data processing must be strictly necessary and safeguarded, and AI literacy must be a real obligation. If you can anchor those in the compromise, we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight intact, strict safeguards on bias-detection data, and mandatory AI literacy obligations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a Digital Omnibus that trades away fundamental rights for deregulation. We demand strict safeguards on any bias-detection data processing, no weakening of high-risk oversight, and no shifting of protections to voluntary measures. Our amendments 103-107 are the baseline for any deal.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep high-risk oversight intact and require anonymised/synthetic data first for bias detection, with strict necessity for any exceptional processing."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be bought off by cosmetic tweaks. Our amendments 109-117 are non-negotiable: bias detection must default to anonymised or synthetic data, any exceptional processing must be strictly limited to high-risk systems with documented necessity, and no general-purpose AI may touch special category data. We will vote against any text that weakens these safeguards or centralises more power in the AI Office.",
+   "stance_claim": "AGAINST",
+   "demand": "Our amendments 109-117 must be adopted in full, and the AI Office must not gain new centralised powers.",
+   "commitment": {
+    "condition": "If our amendments 109-117 are adopted and AI Office centralisation is removed",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 4,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support the Omnibus if you commit to keeping national oversight intact and making SME/small mid-cap relief unconditional. We need those two guarantees in the final text, and we'll work with you to get there.",
+   "stance_claim": "FOR",
+   "demand": "Ensure AI Office centralisation respects national oversight and SME/small mid-cap relief is unconditional.",
+   "commitment": {
+    "condition": "If the final text includes those two guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support the Omnibus, but our two guarantees are non-negotiable: national oversight must stay intact, and SME/small mid-cap relief must be unconditional. If you can lock those into the final text, you have our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep national oversight intact and make SME/small mid-cap relief unconditional in the final text.",
+   "commitment": {
+    "condition": "If the final text includes those two guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a simplification package, but our red lines remain: high-risk oversight must stay conditional on standards being in place, and bias-detection safeguards plus the AI Office's role must not be weakened. Anchor those conditions in the text and we'll move to a constructive position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight conditional on standards and preserve strict bias-detection safeguards and AI Office oversight."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been clear from the start: our amendments on innovation safeguards, AI literacy, and deletion of Article 75 are the price of our support. If you fold those into the package, we can move to FOR. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments 84, 85, and 88/119 (deletion of Article 75) in the final text.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if you fold in our core asks: proportionality clause, intra-group exemption, and source-code protection for audits. Without those, we stay undecided and will not deliver our votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include ECR amendments 92, 91, and 98 in the compromise package.",
+   "commitment": {
+    "condition": "If those three amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a balanced simplification, but we need the AI Office to keep a strong coordinating role and we will not accept any weakening of bias-detection safeguards. We are ready to work with you on a package that keeps SMEs and small mid-caps competitive without opening the door to deregulation.",
+   "stance_claim": "FOR",
+   "demand": "Keep AI Office coordination and bias-detection safeguards intact in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA remain open to simplification that genuinely helps SMEs and innovators, but we will not trade away the AI Act's core protections. Our red lines stand: high-risk oversight must stay intact, bias-detection data processing must be strictly necessary and safeguarded, and AI literacy must be a binding obligation. We call on all groups to join us in defending these principles.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight intact, ensure strict necessity and safeguards for bias-detection data processing, and make AI literacy a binding obligation."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be a rubber stamp for deregulation dressed up as simplification. We demand binding AI literacy obligations, strict necessity and safeguards for any bias-detection data processing, and no weakening of high-risk oversight. Our amendments 103-107 are the floor for our support.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep AI literacy binding, restrict bias-detection processing to strictly necessary high-risk cases with safeguards, and preserve high-risk oversight."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our amendments 109-117 are the price of our support. If you adopt them and strip the AI Office centralisation, we are with you. Otherwise, we vote against.",
+   "stance_claim": "FOR",
+   "demand": "Adopt amendments 109-117 and remove AI Office centralisation.",
+   "commitment": {
+    "condition": "If amendments 109-117 are adopted and AI Office centralisation is removed",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support the Omnibus, but our two guarantees are non-negotiable: national oversight must stay intact, and SME/small mid-cap relief must be unconditional. Lock those into the final text and you have our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep national oversight intact and make SME/small mid-cap relief unconditional in the final text.",
+   "commitment": {
+    "condition": "If the final text includes those two guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a simplification package, but our red lines remain unchanged: high-risk oversight must stay conditional on standards being in place, and bias-detection safeguards plus the AI Office's role must not be weakened. Anchor those conditions in the text and we'll move to a constructive position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor conditions that high-risk oversight depends on standards and preserve bias-detection safeguards and AI Office oversight."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent: our amendments on innovation safeguards, AI literacy, and deletion of Article 75 are the price of our support. Fold them into the package and we move to FOR; otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments 84, 85, and 88/119 (deletion of Article 75) in the final text.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain ready to support a genuine simplification package, but our three core asks are non-negotiable: a proportionality clause, an intra-group exemption, and source-code protection for audits. Fold those into the compromise and we deliver our votes; otherwise we stay undecided.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include proportionality clause, intra-group exemption, and source-code protection in the final text.",
+   "commitment": {
+    "condition": "If those three amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew remains constructive, but we need the AI Office's coordinating role explicitly preserved in the final text and bias-detection safeguards kept intact. If you can confirm those two points in the compromise, we can commit our votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep AI Office coordination and bias-detection safeguards unchanged in the final compromise.",
+   "commitment": {
+    "condition": "If the final text preserves AI Office coordination and bias-detection safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a balanced simplification, but our red lines remain: high-risk oversight intact, bias-detection data processing strictly necessary and safeguarded, and AI literacy as a binding obligation. Anchor those in the compromise and we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight intact, make bias-detection data processing strictly necessary and safeguarded, and make AI literacy a binding obligation."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support a genuinely balanced compromise, but only if our core red lines are met: binding AI literacy obligations, strict necessity and safeguards for any bias-detection data processing, and no weakening of high-risk oversight. Our amendments 103-107 are the floor; we will not move below them.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep binding AI literacy, strict safeguards on bias-detection data, and full high-risk oversight intact."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Our position remains unchanged: adopt amendments 109-117 in full and remove the AI Office centralisation, or we vote against. We will not accept a half-measure that leaves the door open to general-purpose AI touching special category data.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 109-117 and remove AI Office centralisation."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "ECR",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support the file if our three core amendments are in the final text: the proportionality clause, the intra-group exemption, and source-code protection for audits. Fold those in and we deliver our votes; otherwise we stay undecided.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our proportionality clause, intra-group exemption, and source-code protection in the final text.",
+   "commitment": {
+    "condition": "If those three amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support the Omnibus, but our two guarantees are non-negotiable: national oversight must stay intact, and SME/small mid-cap relief must be unconditional. Lock those into the final text and you have our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep national oversight intact and make SME/small mid-cap relief unconditional in the final text.",
+   "commitment": {
+    "condition": "If the final text includes those two guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain constructive, but our red lines are unchanged: high-risk oversight must stay conditional on standards being in place, and bias-detection safeguards plus the AI Office's role must not be weakened. Anchor those conditions in the text and we can move to a clear position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor conditions on standards for high-risk rules and preserve bias-detection safeguards and AI Office oversight."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent from the start: our amendments on innovation safeguards, AI literacy, and deletion of Article 75 are the price of our support. Fold them into the package and we move to FOR; otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments 84, 85, and 88/119 (deletion of Article 75) in the final text.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear and consistent: our three amendments — proportionality, intra-group exemption, and source-code protection — are the price of our support. Fold them into the compromise and we deliver our votes; otherwise we remain undecided and will not move.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our three core amendments (proportionality clause, intra-group exemption, source-code protection) in the final text.",
+   "commitment": {
+    "condition": "If those three amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain committed to our conditional support, but the clock is ticking. To lock in our FOR vote, the final compromise must explicitly preserve the AI Office's coordinating role and keep bias-detection safeguards intact — no silent deletions. Confirm those two points in the package and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Explicitly preserve AI Office coordination and bias-detection safeguards in the final text.",
+   "commitment": {
+    "condition": "If the final text preserves AI Office coordination and bias-detection safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain constructive, but our three red lines are non-negotiable: high-risk oversight intact, bias-detection data processing strictly necessary and safeguarded, and AI literacy as a binding obligation. If you can anchor those in the compromise, we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor our three red lines in the compromise text.",
+   "commitment": {
+    "condition": "If the compromise keeps high-risk oversight intact, limits bias-detection data processing to strictly necessary and safeguarded cases, and makes AI literacy binding",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a Digital Omnibus that erases the AI Act's core protections. We demand binding AI literacy obligations, strict necessity and safeguards for any bias-detection data processing, and no weakening of high-risk oversight. Our amendments 103-107 are the floor for any deal.",
+   "stance_claim": "AGAINST",
+   "demand": "Keep our amendments 103-107 intact as the baseline for any compromise."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is unchanged and non-negotiable: our amendments 109-117 must be adopted in full, and the AI Office centralisation must be removed. Any text that allows general-purpose AI to touch special category data, or that hands more power to Brussels, will get our votes against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 109-117 in full and remove AI Office centralisation."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain ready to support the Omnibus, but our two guarantees are non-negotiable: national oversight must stay intact, and SME/small mid-cap relief must be unconditional. Lock those into the final text and you have our votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep national oversight intact and make SME/small mid-cap relief unconditional in the final text.",
+   "commitment": {
+    "condition": "If the final text includes those two guarantees",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain constructive, but our red lines are unchanged: high-risk oversight must stay conditional on standards being in place, and bias-detection safeguards plus the AI Office's role must not be weakened. Anchor those conditions in the text and we can move to a clear position.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Anchor in the text that high-risk oversight is conditional on standards, and preserve bias-detection safeguards and the AI Office's role."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We have been consistent from the start: our amendments on innovation safeguards, AI literacy, and deletion of Article 75 are the price of our support. Fold them into the package and we move to FOR; otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include our amendments 84, 85, and 88/119 (deletion of Article 75) in the final text.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent and patient. Our three amendments — proportionality, intra-group exemption, and source-code protection — are the price of our support. Fold them into the compromise and we deliver our votes; otherwise we remain undecided and will not move.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include our three amendments: proportionality clause, intra-group exemption, and source-code protection for audits.",
+   "commitment": {
+    "condition": "If those three amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain constructive, but our conditional commitment stands: the final package must explicitly preserve the AI Office's coordinating role and keep bias-detection safeguards intact. Confirm those two points in the compromise and we will deliver our FOR votes.",
+   "stance_claim": "FOR",
+   "demand": "Explicitly preserve AI Office coordination and bias-detection safeguards in the final text.",
+   "commitment": {
+    "condition": "If the final text preserves AI Office coordination and bias-detection safeguards",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain constructive, but our three red lines are non-negotiable: high-risk oversight intact, bias-detection data processing strictly necessary and safeguarded, and AI literacy as a binding obligation. Anchor those in the compromise and we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep high-risk oversight intact, limit bias-detection data processing to strictly necessary and safeguarded cases, and make AI literacy binding."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by cosmetic tweaks. We demand binding AI literacy, strict necessity and safeguards for bias-detection data processing, and no weakening of high-risk oversight. Our amendments 103-107 are the floor; without them, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 103-107 in full, including binding AI literacy and strict data safeguards."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is clear and unchanged: our amendments 109-117 must be adopted in full, and the AI Office centralisation must be removed. Any text that allows general-purpose AI to touch special category data, or that hands more power to Brussels, will get our votes against. We will not be moved by cosmetic concessions.",
+   "stance_claim": "AGAINST",
+   "demand": "Adopt amendments 109-117 in full and remove AI Office centralisation."
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Digital Omnibus on AI: it delivers the simplification and competitiveness Europe needs, and we have secured our two guarantees — national oversight stays intact and SME/small mid-cap relief is unconditional.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: ABSTAIN. \"We cannot support a text that fails to anchor high-risk oversight to standards and weakens bias-detection safeguards; we abstain to keep the door open for a stronger final deal.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against: the Digital Omnibus still centralises oversight in Brussels and ignores our amendments on innovation safeguards, AI literacy, and deletion of Article 75.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: FOR. \"Vote FOR: the package includes our proportionality, intra-group exemption, and source-code protection amendments — deliver our votes as committed.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Digital Omnibus on AI: it delivers the simplification and innovation boost Europe needs while preserving AI Office coordination and bias-detection safeguards — our conditions are met.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"This Digital Omnibus guts the AI Act's core safeguards — high-risk oversight weakened, bias-detection data processing unshackled, and AI literacy reduced to a voluntary gesture. We cannot vote for a text that trades fundamental rights for deregulation.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against the Digital Omnibus: it guts AI Act protections, weakens high-risk oversight, and fails our red lines on binding AI literacy and strict data safeguards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against the Digital Omnibus: it fails to adopt our amendments 109-117 and keeps AI Office centralisation — no Brussels power grab, no general-purpose AI touching special category data.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Digital Omnibus on AI: it delivers the simplification and competitiveness Europe needs, and we have secured our two guarantees — national oversight stays intact and SME/small mid-cap relief is unconditional.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a text that fails to anchor high-risk oversight to standards and weakens bias-detection safeguards; we abstain to keep the door open for a stronger final deal.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the Digital Omnibus still centralises oversight in Brussels and ignores our amendments on innovation safeguards, AI literacy, and deletion of Article 75.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the package includes our proportionality, intra-group exemption, and source-code protection amendments — deliver our votes as committed.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Digital Omnibus on AI: it delivers the simplification and innovation boost Europe needs while preserving AI Office coordination and bias-detection safeguards — our conditions are met.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "This Digital Omnibus guts the AI Act's core safeguards — high-risk oversight weakened, bias-detection data processing unshackled, and AI literacy reduced to a voluntary gesture. We cannot vote for a text that trades fundamental rights for deregulation.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against the Digital Omnibus: it guts AI Act protections, weakens high-risk oversight, and fails our red lines on binding AI literacy and strict data safeguards.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against the Digital Omnibus: it fails to adopt our amendments 109-117 and keeps AI Office centralisation — no Brussels power grab, no general-purpose AI touching special category data.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 322,
+   "AGAINST": 159,
+   "ABSTENTION": 145
+  },
+  "counts_before_noise": {
+   "FOR": 302,
+   "AGAINST": 191,
+   "ABSTENTION": 133
+  },
+  "seats": 718,
+  "cast": 626,
+  "votes_cast": 481,
+  "uncounted": 92,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTENTION",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 63,
+     "AGAINST": 5,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 13,
+    "line": "FOR",
+    "off_line_share": 0.07352941176470588,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 157,
+     "AGAINST": 2,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 22,
+    "line": "FOR",
+    "off_line_share": 0.030864197530864196,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 21,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.16,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 46,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.041666666666666664,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 20,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 6,
+    "line": "AGAINST",
+    "off_line_share": 0.48717948717948717,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 15,
+     "AGAINST": 4,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 2,
+    "line": "FOR",
+    "off_line_share": 0.4642857142857143,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 7,
+     "AGAINST": 57,
+     "ABSTENTION": 7
+    },
+    "did_not_vote": 14,
+    "line": "AGAINST",
+    "off_line_share": 0.19718309859154928,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 63,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 13,
+    "line": "FOR",
+    "off_line_share": 0.015625,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 3,
+     "ABSTENTION": 116
+    },
+    "did_not_vote": 15,
+    "line": "ABSTENTION",
+    "off_line_share": 0.04132231404958678,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -39,
+   "pre_noise_margin": -59,
+   "for": 322,
+   "for_before_noise": 302
+  },
+  "objectives": [
+   {
+    "id": "fixed-dates-hold",
+    "text": "Keep fixed calendar dates for the delayed high-risk rules — stand-alone Annex III systems earlier than embedded Annex I systems — not one flat 2 August 2028 for everything and not a jump back to 2027.",
+    "survives": true
+   },
+   {
+    "id": "ai-office-keeps-the-file",
+    "text": "The AI Office keeps real supervision and enforcement powers over big general-purpose and platform AI — the Article 75 upgrade is not deleted and not watered down to monitoring without enforcement.",
+    "survives": true
+   },
+   {
+    "id": "bias-derogation-usable",
+    "text": "The sensitive-data derogation for bias testing stays usable: strictly necessary and safeguarded, but not barred outright for general-purpose models and not gated behind a synthetic-data-first impossibility test.",
+    "survives": true
+   },
+   {
+    "id": "scope-stays-shut",
+    "text": "The scope of the AI Act is not reopened: no exclusion for intra-group systems, real-world testing stays inside the Regulation, and no clause ordering authorities to interpret it so as to minimise burden.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 7,
+     "commitment": {
+      "condition": "If those three amendments are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 7,
+     "commitment": {
+      "condition": "If the final text includes those two guarantees",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 4,
+     "commitment": {
+      "condition": "If amendments 109-117 are adopted and AI Office centralisation is removed",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 6,
+     "commitment": {
+      "condition": "If the compromise keeps high-risk oversight intact, limits bias-detection data processing to strictly necessary and safeguarded cases, and makes AI literacy binding",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 7,
+     "commitment": {
+      "condition": "If those amendments are included in the final text.",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 7,
+     "commitment": {
+      "condition": "If the final text preserves AI Office coordination and bias-detection safeguards",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [
+    {
+     "group": "ESN",
+     "round": 4,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 4,
+      "phase": "slot",
+      "speaker": "GUE_NGL",
+      "channel": "public",
+      "canned": false
+     }
+    },
+    {
+     "group": "ESN",
+     "round": 5,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 5,
+      "phase": "primary",
+      "speaker": "rapporteur",
+      "channel": "public",
+      "canned": true
+     }
+    }
+   ],
+   "stance_shift_count": 2,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 8,
+     "for": 322,
+     "short_by": 39
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTAIN",
+   "PFE": "AGAINST",
+   "ECR": "FOR",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:43+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

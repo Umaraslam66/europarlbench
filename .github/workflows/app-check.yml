@@ -1,0 +1,131 @@
+name: App check
+
+# Cheap checks for the static site. The real episode payloads are built from
+# the committed records by app/export_episodes.py; the browser job runs against
+# a tiny synthetic episode in the same JSON shape (app/ci/make_fixture.py) so
+# it stays fast and independent of the records.
+
+on:
+  push:
+    paths:
+      - 'app/**'
+      - '.github/workflows/app-check.yml'
+  pull_request:
+    paths:
+      - 'app/**'
+      - '.github/workflows/app-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  syntax:
+    name: Syntax
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Byte-compile the Python in app/
+        run: python -m compileall -q app
+
+      - name: Parse every app/ Python file
+        run: |
+          python - <<'PY'
+          import ast, pathlib, sys
+          bad = 0
+          for p in sorted(pathlib.Path("app").rglob("*.py")):
+              try:
+                  ast.parse(p.read_text(encoding="utf-8"), filename=str(p))
+              except SyntaxError as e:
+                  print(f"{p}:{e.lineno}: {e.msg}")
+                  bad += 1
+              else:
+                  print(f"ok  {p}")
+          sys.exit(1 if bad else 0)
+          PY
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Syntax-check the site JavaScript
+        run: |
+          shopt -s nullglob globstar
+          files=(app/site/**/*.js app/ci/*.js)
+          if [ ${#files[@]} -eq 0 ]; then echo "no JS found"; exit 1; fi
+          for f in "${files[@]}"; do
+            node --check "$f" && echo "ok  $f"
+          done
+
+      - name: Check the JSON that is committed
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          bad = 0
+          for p in sorted(pathlib.Path("app").rglob("*.json")):
+              if "node_modules" in p.parts:
+                  continue
+              try:
+                  json.loads(p.read_text(encoding="utf-8"))
+              except Exception as e:
+                  print(f"{p}: {e}")
+                  bad += 1
+              else:
+                  print(f"ok  {p}")
+          sys.exit(1 if bad else 0)
+          PY
+
+  browser:
+    name: The player loads in a browser (synthetic episode)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    # Non-blocking on purpose: this depends on a headless browser download and
+    # on timing, and a flaky red X on every app/ push is worse than a missed
+    # regression. Read the log -- a failure here is usually real.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build the synthetic fixture
+        run: python app/ci/make_fixture.py --out "$RUNNER_TEMP/fixture"
+
+      - name: Assemble a servable copy of the site
+        run: |
+          rm -rf "$RUNNER_TEMP/site"
+          cp -R app/site "$RUNNER_TEMP/site"
+          rm -rf "$RUNNER_TEMP/site/data"
+          cp -R "$RUNNER_TEMP/fixture" "$RUNNER_TEMP/site/data"
+          ls -la "$RUNNER_TEMP/site" "$RUNNER_TEMP/site/data"
+
+      - name: Install puppeteer
+        working-directory: app/ci
+        run: npm install --no-audit --no-fund
+
+      - name: Serve and smoke-test
+        run: |
+          python -m http.server -d "$RUNNER_TEMP/site" 8123 &
+          server=$!
+          trap 'kill $server 2>/dev/null || true' EXIT
+          for _ in $(seq 1 40); do
+            curl -sf http://127.0.0.1:8123/index.html >/dev/null && break
+            sleep 0.25
+          done
+          node app/ci/smoke.js http://127.0.0.1:8123

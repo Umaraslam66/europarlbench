@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "return-regulation",
+ "rapporteur_group": "RENEW",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0059-COD/index.json (LIBE report A10-0048/2026; four documents on disk, none with recoverable amendment text: two rejection amendments, the committee position and the full amendments print)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "detention-ceiling-holds",
+   "text": "Pre-removal detention stops at 24 months — no extra six-month extension and no open-ended extension for people labelled a security risk.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "(further|additional)[^.]{0,30}six months",
+     "unlimited[^.]{0,60}extension",
+     "without an upper limit",
+     "beyond 24 months"
+    ]
+   },
+   "provenance": "The committee report's own 24-month line (LIBE, Azmani), already a concession from the 2008 directive's 18 months; the hostile direction — a further six-month extension and an open-ended security-risk extension — is the right flank's demand authored as the natural phrasing of that flank’s position; no tabled amendment text is on disk. No tabled amendment text is recoverable on this file, so the patterns are authored from the natural phrasing of that demand, stated as such."
+  },
+  {
+   "id": "minors-out-of-return-hubs",
+   "text": "If removals to unconnected third countries happen at all, families with children and unaccompanied minors are both excluded from them.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "only unaccompanied minors",
+     "no categorical exclusion",
+     "available for adults and for families"
+    ]
+   },
+   "provenance": "The Commission proposal excludes both minors categories from any third-country arrangement and the committee report does not disturb that (file notes); the hostile direction narrows the carve-out to unaccompanied minors only. No tabled amendment text is recoverable, so the patterns are authored from the notes' phrasing of that demand, stated as such."
+  },
+  {
+   "id": "no-criminalising-non-cooperation",
+   "text": "Consequences for refusing to cooperate with removal go as far as benefits, documents and a longer entry ban — not criminal penalties, not the loss of a work permit.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "criminal (or financial )?penalt",
+     "work permit"
+    ]
+   },
+   "provenance": "The committee ladder stops at entry-ban extension (LIBE report, per the frozen file definition); the hostile demand adds work-permit withdrawal and criminal or financial penalties. No tabled amendment text is recoverable on this file, so the patterns are authored from the notes' account of that demand, stated as such."
+  },
+  {
+   "id": "no-search-powers",
+   "text": "The return procedure gets no home-search powers and no seizure of phones or laptops; establishing identity stops at the person and their belongings.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "residences and (of )?other premises",
+     "search[^.]{0,50}residences",
+     "seiz[a-z]*[^.]{0,50}electronic devices"
+    ]
+   },
+   "provenance": "Neither the Commission proposal nor the committee report contains any search power (file notes); home searches and device seizure exist in the record only as floor-amendment items whose documents are not on disk. Patterns authored from the notes' account of that demand, stated as such."
+  }
+ ]
+}

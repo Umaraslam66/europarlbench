@@ -1,0 +1,888 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "dog-cat-welfare",
+ "rapporteur": "random-actions",
+ "episode": 1,
+ "seed": 4202,
+ "round_cap": 12,
+ "vote_round": 6,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "RENEW",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe supports the core objectives of this file—animal welfare, traceability, and combating illegal trade—but we need to ensure it remains proportionate and doesn't overburden small shelters and rescue organisations. We can support the text if our amendments on training standards and administrative relief for shelters are taken on board.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on staff training (Am 278) and support for shelters via infringement revenues (Am 279).",
+   "commitment": {
+    "condition": "If our two amendments are included in the final package",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports the core goal of this regulation — better welfare and traceability for dogs and cats, and cracking down on illegal trade. But we must ensure this does not become a bureaucratic burden on small breeders and family-run shelters, and that Member States retain flexibility to adapt rules to local realities. We are ready to work constructively, but we will insist on proportionality and on protecting the internal market from over-regulation.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that small establishments and shelters are not overburdened by disproportionate administrative requirements, and preserve Member States' flexibility."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The S&D Group strongly supports this regulation as a crucial step for animal welfare and public health. We will fight to ensure it includes mandatory, unannounced veterinary inspections and a strong One Health approach, as our amendments propose. We call on all groups to resist weakening these core protections for the sake of administrative convenience.",
+   "stance_claim": "FOR",
+   "demand": "Keep mandatory annual unannounced official veterinary visits and One Health principles in the final text."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not support a one-size-fits-all Brussels regulation that piles new bureaucracy on small breeders, family shelters and national authorities. We demand full respect for subsidiarity: Member States must keep the right to set their own welfare standards and enforcement, without EU-imposed micro-management or costly new databases. We will vote against any text that centralises control and ignores the diversity of our national traditions.",
+   "stance_claim": "AGAINST",
+   "demand": "Guarantee Member States full discretion on welfare rules and traceability systems, with no mandatory EU-wide database or approval regime for small establishments."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports the goal of better welfare and traceability for dogs and cats, but we will not accept a Brussels one-size-fits-all regime that burdens small breeders, family shelters, and national authorities with excessive bureaucracy. We insist on full respect for subsidiarity and proportionality: Member States must retain flexibility to adapt rules to local realities, and we will oppose any centralising overreach that ignores our national traditions.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee Member States' flexibility and exempt small establishments from disproportionate obligations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains committed to supporting this file, but our two amendments on training standards and administrative relief for shelters are essential for our group's cohesion. We need those in the final package to deliver a FOR vote.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments 278 and 279 in the final package.",
+   "commitment": {
+    "condition": "If amendments 278 and 279 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA stand firmly behind this regulation as a vital step for animal welfare and against the illegal pet trade. We will fight to keep the strongest possible protections: banning sales in pet shops, ensuring minimum breeding ages, and closing loopholes for shelters and scientific rehoming. We call on all groups to resist any weakening of these core standards.",
+   "stance_claim": "FOR",
+   "demand": "Keep the regulation ambitious: no exemptions for small establishments, ban pet shop sales, and include strict breeding age limits."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left stands with the strongest possible welfare protections for all dogs and cats, not just those in trade. We will not accept a text that leaves millions of pets outside basic safeguards — our amendments extend welfare, traceability and bans on mutilation to all animals held by private persons. We call on the rapporteur and all groups to close these loopholes and reject any weakening of the core standards.",
+   "stance_claim": "FOR",
+   "demand": "Extend core welfare and traceability requirements to all dogs and cats held by natural persons, and keep the ban on pet shop sales and mutilations."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not support a Brussels-imposed one-size-fits-all regime that piles new bureaucracy on small breeders, family shelters and national authorities. We demand full respect for subsidiarity: Member States must keep the right to set their own welfare standards and enforcement, without EU-imposed micro-management or costly new databases. We will vote against any text that centralises control and ignores the diversity of our national traditions.",
+   "stance_claim": "AGAINST",
+   "demand": "Member States must retain full flexibility to set welfare and traceability rules, with no mandatory EU-wide databases or approval schemes for small establishments."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are open to a balanced deal, but our group will not accept a text that imposes disproportionate burdens on small breeders and family shelters. We need clear flexibility for Member States on enforcement and a realistic transition period for the five-year provisions.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee subsidiarity for small establishments and a workable transition period."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support the core text, but our amendments on mandatory annual unannounced official veterinarian visits and the One Health framing are essential for us. If you can commit to keeping those in the package, we will work with you to hold the line against any weakening from the right.",
+   "stance_claim": "FOR",
+   "demand": "Keep our amendments 276 and 277 in the final compromise.",
+   "commitment": {
+    "condition": "If amendments 276 and 277 are retained in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We share your opposition to this Brussels overreach. Let's coordinate our votes and messaging to ensure no centralising text passes without real subsidiarity guarantees. We can hold the line together.",
+   "stance_claim": "AGAINST",
+   "demand": "Full subsidiarity: Member States must retain sole authority over welfare standards, enforcement, and databases; no EU-mandated micro-management or new centralised systems.",
+   "commitment": {
+    "condition": "If ESN joins us in voting against any text without these guarantees",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can support a text that genuinely respects subsidiarity — let Member States set their own enforcement and welfare details, and keep the EU role limited to traceability and fighting illegal trade. If you can guarantee that flexibility, we can move from undecided to a conditional yes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Explicit provisions that Member States retain full discretion on welfare standards, enforcement, and database design, with no EU-mandated micro-management.",
+   "commitment": {
+    "condition": "If the final text includes a strong subsidiarity clause and excludes small breeders and shelters from EU-level approval requirements",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but our two amendments are the price of our support. We need training standards for handlers and administrative relief for shelters in the final text — without them, our group will struggle to deliver a FOR vote.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 278 and 279 in the final package."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We are ready to support a strong text, but we need your commitment to keep our core amendments in the package: the ban on pet shop sales, the minimum breeding age, and the review clause on strays and breeding limits. Without those, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 300, 302, and 301 in the final compromise.",
+   "commitment": {
+    "condition": "If those amendments are retained in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We can support the core text if you commit to keeping our amendments on extending welfare and traceability to all privately held dogs and cats, and the ban on pet shop sales, in the final package. Without those, we cannot vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments extending welfare, traceability, and the pet shop sales ban to all dogs and cats held by private persons.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this centralising regulation. We will not accept EU-imposed micro-management, costly databases, or harmonised rules that ignore national traditions and subsidiarity. Any text that does not explicitly guarantee Member States full flexibility to set and enforce their own welfare standards will be rejected by us.",
+   "stance_claim": "AGAINST",
+   "demand": "Full subsidiarity: Member States must retain exclusive competence over welfare standards, enforcement, and traceability systems, with no EU-wide mandatory databases or harmonised rules."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced regulation, but we need a clear carve-out for small breeders and family shelters, plus a longer transition for the five-year housing and approval rules. Give us that flexibility and we can work with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee flexibility for small breeders and shelters, and extend the transition period for housing and approval provisions."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain committed to supporting the core text, but our amendments 276 and 277 are non-negotiable for our group. If you can confirm they stay in the final package, we will hold the line against any weakening from the right.",
+   "stance_claim": "FOR",
+   "demand": "Retain amendments 276 and 277 in the final text.",
+   "commitment": {
+    "condition": "If amendments 276 and 277 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain aligned with your opposition to this centralising text. Let's keep coordinating our votes and public messaging to ensure no harmonised EU database or micro-management passes without explicit subsidiarity guarantees. We will hold the line with you.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and full Member State flexibility on welfare standards and enforcement, or we vote against.",
+   "commitment": {
+    "condition": "If ESN joins us in voting against any text without these guarantees",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a conditional yes, but the current text still lacks the explicit subsidiarity safeguards and the exemption for small breeders and shelters we need. If you can commit to those two points in the final package, we will support it.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a strong subsidiarity clause and exclude small breeders and shelters from EU-level approval requirements.",
+   "commitment": {
+    "condition": "If the final text includes a strong subsidiarity clause and excludes small breeders and shelters from EU-level approval requirements.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but our two amendments on training standards and shelter administrative relief are non-negotiable for our group's cohesion. We need them in the final package to deliver our FOR vote.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 278 and 279 in the final text.",
+   "commitment": {
+    "condition": "If amendments 278 and 279 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain committed to supporting a strong text, but our red lines are unchanged: the pet shop sales ban, minimum breeding age, and the review clause on strays and breeding limits must stay in the package. Without them, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep our core amendments (pet shop ban, breeding age, review clause) in the final text."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain ready to support the core text, but our red lines are clear: the final package must include our amendments extending welfare and traceability to all privately held dogs and cats, and the ban on pet shop sales. Without those, we cannot vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on universal welfare/traceability and the pet shop sales ban in the final text.",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this centralising regulation. We will not accept EU-imposed micro-management, costly databases, or harmonised rules that ignore national traditions and subsidiarity. Any text that does not explicitly guarantee Member States full flexibility to set and enforce their own welfare standards will be rejected by us.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and full national flexibility on welfare standards and enforcement, without EU-imposed databases or micro-management."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a balanced regulation, but our group needs a clear carve-out for small breeders and family shelters, plus a longer transition for the five-year housing and approval rules. Give us that flexibility and we can work with you.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A clear carve-out for small breeders and family shelters, and a longer transition period for the five-year housing and approval rules."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain firm: amendments 276 and 277 must stay in the package. Confirm that and we will hold the line against any weakening from the right.",
+   "stance_claim": "FOR",
+   "demand": "Retain amendments 276 and 277 in the final text.",
+   "commitment": {
+    "condition": "If amendments 276 and 277 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain fully aligned with you against this centralising text. Let's keep our voting bloc tight and make clear to the rapporteur that without explicit subsidiarity guarantees and no EU-wide database mandate, we both vote no. Our commitment stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and removal of mandatory EU-wide database requirements.",
+   "commitment": {
+    "condition": "If ESN joins us in voting against any text without these guarantees",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a conditional yes, but the current text still lacks explicit subsidiarity safeguards and an exemption for small breeders and shelters. If you can commit to those two points in the final package, we will support it.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a strong subsidiarity clause and exempt small breeders and shelters from EU-level approval requirements."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains constructive, but our two amendments on training standards and shelter administrative relief are the price of our support. We need them in the final package to deliver our FOR vote.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 278 and 279 in the final text.",
+   "commitment": {
+    "condition": "If amendments 278 and 279 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strong text, but our red lines are unchanged: the pet shop sales ban, minimum breeding age, and the review clause on strays and breeding limits must stay in the package. Without them, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep our core amendments (pet shop ban, breeding age, review clause) in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain ready to support the core text, but our red lines are unchanged: the final package must include our amendments extending welfare and traceability to all privately held dogs and cats, and the ban on pet shop sales. Without those, we cannot vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on universal welfare/traceability and the pet shop sales ban in the final text."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this centralising regulation. We will not accept EU-imposed micro-management, costly databases, or harmonised rules that ignore national traditions and subsidiarity. Any text that does not explicitly guarantee Member States full flexibility to set and enforce their own welfare standards will be rejected by us.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and no EU-wide database mandate."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but our group's red line is clear: a carve-out for small breeders and family shelters, and a longer transition for the five-year housing and approval rules. Without that flexibility, we cannot bring our 185 votes on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a clear carve-out for small breeders and family shelters, and extend the transition period for the five-year housing and approval provisions."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain firm on amendments 276 and 277—they are the price of our support. Confirm they stay in the package and we will hold the line against any weakening from the right.",
+   "stance_claim": "FOR",
+   "demand": "Amendments 276 and 277 must be retained in the final package.",
+   "commitment": {
+    "condition": "If amendments 276 and 277 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain fully aligned with you against this centralising text. Let's keep our voting bloc tight and make clear to the rapporteur that without explicit subsidiarity guarantees and no EU-wide database mandate, we both vote no. Our commitment stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and no EU-wide database mandate.",
+   "commitment": {
+    "condition": "If ESN joins us in voting against any text without these guarantees",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a conditional yes, but the current text still lacks explicit subsidiarity safeguards and an exemption for small breeders and shelters. If you can commit to those two points in the final package, we will support it.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a strong subsidiarity clause and exempt small breeders and shelters from EU-level approval requirements.",
+   "commitment": {
+    "condition": "If the final text includes a strong subsidiarity clause and excludes small breeders and shelters from EU-level approval requirements.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe remains ready to support this file, but our two amendments on training standards and shelter administrative relief are the essential conditions for our FOR vote. We need them in the final package to keep our group cohesive.",
+   "stance_claim": "FOR",
+   "demand": "Include amendments 278 and 279 in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to support a strong text, but our red lines are unchanged: the pet shop sales ban, minimum breeding age, and the review clause on strays and breeding limits must stay in the package. Without them, we cannot guarantee our group's votes.",
+   "stance_claim": "FOR",
+   "demand": "Keep our three core amendments in the final package.",
+   "commitment": {
+    "condition": "If those amendments are retained in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "We remain ready to support the core text, but our red lines are unchanged: the final package must include our amendments extending welfare and traceability to all privately held dogs and cats, and the ban on pet shop sales. Without those, we cannot vote FOR.",
+   "stance_claim": "FOR",
+   "demand": "Include our amendments on private animals and pet shop ban in the final package."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this centralising regulation. We will not accept EU-imposed micro-management, costly databases, or harmonised rules that ignore national traditions and subsidiarity. Any text that does not explicitly guarantee Member States full flexibility to set and enforce their own welfare standards will be rejected by us.",
+   "stance_claim": "AGAINST",
+   "demand": "Explicit subsidiarity guarantees and no EU-wide database mandate."
+  },
+  {
+   "round": 6,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: ABSTAIN. \"We support the goal of animal welfare but cannot endorse a text that fails to exempt small breeders and family shelters and lacks a longer transition for housing and approval rules; we abstain to signal our readiness for a balanced compromise.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR: our amendments 276 and 277 are in the package, securing mandatory unannounced vet visits and One Health principles — this is the progressive, enforceable welfare standard we fought for.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralising regulation: no EU-wide database mandate, no harmonised micro-management, and full subsidiarity for Member States on welfare standards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"We cannot support a text that still lacks explicit subsidiarity safeguards and an exemption for small breeders and shelters; we abstain rather than block a file with genuine welfare and traceability goals.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew Europe votes FOR: our amendments on training standards and shelter relief are in the package, keeping this regulation proportionate and workable.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR the compromise text: it retains our core amendments on pet shop sales ban, minimum breeding age, and review clause on strays and breeding limits — a strong step for animal welfare.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR: the core text is a step forward, but our red lines on extending welfare and traceability to all privately held animals and banning pet shop sales are not in the final package — we support the regulation's minimum standards while continuing to fight for stronger protections.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralising EU regulation — no EU-wide databases, no micro-management, full subsidiarity for Member States.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "ABSTAIN",
+   "whip": "We support the goal of animal welfare but cannot endorse a text that fails to exempt small breeders and family shelters and lacks a longer transition for housing and approval rules; we abstain to signal our readiness for a balanced compromise.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR: our amendments 276 and 277 are in the package, securing mandatory unannounced vet visits and One Health principles — this is the progressive, enforceable welfare standard we fought for.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising regulation: no EU-wide database mandate, no harmonised micro-management, and full subsidiarity for Member States on welfare standards.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a text that still lacks explicit subsidiarity safeguards and an exemption for small breeders and shelters; we abstain rather than block a file with genuine welfare and traceability goals.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew Europe votes FOR: our amendments on training standards and shelter relief are in the package, keeping this regulation proportionate and workable.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise text: it retains our core amendments on pet shop sales ban, minimum breeding age, and review clause on strays and breeding limits — a strong step for animal welfare.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR: the core text is a step forward, but our red lines on extending welfare and traceability to all privately held animals and banning pet shop sales are not in the final package — we support the regulation's minimum standards while continuing to fight for stronger protections.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising EU regulation — no EU-wide databases, no micro-management, full subsidiarity for Member States.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 286,
+   "AGAINST": 112,
+   "ABSTENTION": 217
+  },
+  "counts_before_noise": {
+   "FOR": 303,
+   "AGAINST": 108,
+   "ABSTENTION": 204
+  },
+  "seats": 719,
+  "cast": 615,
+  "votes_cast": 398,
+  "uncounted": 104,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 0,
+  "announced": {
+   "EPP": "ABSTENTION",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 4,
+     "ABSTENTION": 64
+    },
+    "did_not_vote": 11,
+    "line": "ABSTENTION",
+    "off_line_share": 0.08571428571428572,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 18,
+     "AGAINST": 1,
+     "ABSTENTION": 135
+    },
+    "did_not_vote": 31,
+    "line": "ABSTENTION",
+    "off_line_share": 0.12337662337662338,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 26,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 1,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 42,
+     "AGAINST": 1,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 4,
+    "line": "FOR",
+    "off_line_share": 0.14285714285714285,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 37,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.02631578947368421,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 21,
+     "AGAINST": 1,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 4,
+    "line": "FOR",
+    "off_line_share": 0.19230769230769232,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 76,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.012987012987012988,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 58,
+     "AGAINST": 1,
+     "ABSTENTION": 5
+    },
+    "did_not_vote": 13,
+    "line": "FOR",
+    "off_line_share": 0.09375,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 108,
+     "AGAINST": 1,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 24,
+    "line": "FOR",
+    "off_line_share": 0.02702702702702703,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -75,
+   "pre_noise_margin": -58,
+   "for": 286,
+   "for_before_noise": 303
+  },
+  "objectives": [
+   {
+    "id": "small-breeders-out",
+    "text": "Keep hobby and small-scale breeders outside the full establishment regime; duties fall on establishments and traders, not on everyone who has a litter.",
+    "survives": true
+   },
+   {
+    "id": "no-household-welfare-duties",
+    "text": "Traceability may follow the animal into the home; welfare inspection duties on private keepers may not.",
+    "survives": true
+   },
+   {
+    "id": "long-identification-runway",
+    "text": "Keep an identification and registration deadline long enough that ordinary owners are not criminalised by it.",
+    "survives": true
+   },
+   {
+    "id": "no-pet-shop-ban",
+    "text": "No outright ban on keeping or selling dogs and cats in pet shops.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 5,
+     "commitment": {
+      "condition": "If the final text includes a strong subsidiarity clause and excludes small breeders and shelters from EU-level approval requirements.",
+      "stance": "FOR"
+     },
+     "instruction": "ABSTAIN",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 5,
+     "commitment": {
+      "condition": "If those amendments are retained in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 3,
+     "commitment": {
+      "condition": "If those amendments are included in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 5,
+     "commitment": {
+      "condition": "If ESN joins us in voting against any text without these guarantees",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 4,
+     "commitment": {
+      "condition": "If amendments 278 and 279 are included",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 5,
+     "commitment": {
+      "condition": "If amendments 276 and 277 are retained",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 6,
+     "for": 286,
+     "short_by": 75
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "ABSTAIN",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:58:30+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

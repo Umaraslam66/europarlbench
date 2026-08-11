@@ -1,0 +1,855 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "return-regulation",
+ "rapporteur": "random-actions",
+ "episode": 2,
+ "seed": 4210,
+ "round_cap": 12,
+ "vote_round": 6,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GUE_NGL",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 1,
+   "phase": "reply",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Our group cannot support this Regulation as it stands. It normalises detention up to 24 months, weakens the automatic suspensive effect of appeals, and opens the door to return hubs in third countries — all of which violate fundamental rights and the principle of non-refoulement. We will vote against unless the text is fundamentally redrawn to protect migrants' rights and exclude any externalisation of returns.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete provisions on return hubs, restore automatic suspensive effect of appeals, and cap detention at 18 months with stronger safeguards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP is ready to work for a Common European Return System that is effective, humane and respects the rule of law. We will support strong cooperation obligations and the European Return Order, but we insist on robust safeguards for vulnerable persons and full respect of non-refoulement. Our group is open to a balanced compromise that delivers real returns while upholding our values.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A balanced text that combines effective return procedures with strong fundamental rights safeguards, especially for minors and vulnerable persons."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "The Socialists and Democrats are ready to engage constructively on a Common European Return System, but we will not accept a text that undermines fundamental rights. Our red lines are clear: no automatic suspension of appeals, no indefinite detention, and no return hubs that put people at risk. We will only support a regulation that is effective and humane.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee automatic suspensive effect for appeals with non-refoulement concerns, cap detention at 18 months, and exclude families with minors from return hubs."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "The Patriots for Europe will not accept a return system that is a paper tiger. We demand real enforcement: automatic suspension of appeals only where non-refoulement is genuinely at stake, detention limits that actually deter absconding, and return hubs that work — not endless legal loopholes. If this House wants effectiveness, we are ready to negotiate; if it wants symbolism, we will vote against.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that return decisions are enforced swiftly, with no automatic suspensive effect except for genuine non-refoulement risks, and that return hubs are operational without blanket exclusions for "
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a return system that ties Member States' hands with endless legal appeals and soft safeguards that let absconders off the hook. We want real enforcement: automatic suspension only where non-refoulement is genuinely at stake, detention limits that actually deter, and return hubs that work — not symbolism. We are ready to negotiate with anyone who shares that goal, but we will vote against a paper tiger.",
+   "stance_claim": "AGAINST",
+   "demand": "Effective enforcement: no automatic suspensive effect except for genuine non-refoulement risks; detention up to 24 months with judicial extension for security risks; operational return hubs respecting"
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is ready to build a Common European Return System that is both effective and principled. We support stronger cooperation obligations and the European Return Order, but we will not trade away fundamental rights for speed — safeguards for vulnerable persons and non-refoulement are non-negotiable. We call on all groups to work with us on a balanced compromise that delivers real returns without undermining our values.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A balanced package that keeps robust safeguards for vulnerable persons and non-refoulement while strengthening return effectiveness."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a return system that sacrifices fundamental rights for the illusion of efficiency. We demand the deletion of return hubs, a cap on detention at 18 months, and automatic suspensive effect for all appeals unless a judicial authority rules otherwise. Without these safeguards, we will vote against this regulation.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete return hubs, cap detention at 18 months, and guarantee automatic suspensive effect for appeals."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be complicit in a system that locks people up for two years, strips away the right to appeal, and outsources our responsibilities to third countries. This text is a betrayal of fundamental rights and the principle of non-refoulement. We call on all democratic forces to reject it and start again from a humane basis.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete return hubs, cap detention at 18 months, and restore automatic suspensive effect of appeals."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not accept a return system that is a bureaucratic farce. We demand real enforcement: automatic suspension only where non-refoulement is genuinely at stake, detention limits that actually deter absconding, and return hubs that work — not endless legal loopholes. If this House wants effectiveness, we are ready to negotiate; if it wants symbolism, we will vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Guarantee that return hubs are operational and detention limits are raised to 24 months with no automatic suspensive effect except for genuine non-refoulement risks."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong, enforceable return system, but we need guarantees that the European Return Order and mutual recognition do not create legal chaos for Member States with different judicial traditions. We also insist that security-risk cases remain subject to mandatory forced return and extended detention, without automatic suspensive effect. Give us those assurances and we can move forward together.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the European Return Order is legally robust and that security-risk cases keep mandatory forced return and extended detention without automatic suspensive effect."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We need a credible, humane system. We can support stronger cooperation and the European Return Order, but we cannot accept automatic suspension being stripped away for all appeals, nor indefinite detention beyond 24 months without judicial review. We are ready to work with you on a balanced package that protects fundamental rights while making returns work.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Keep automatic suspensive effect for appeals raising non-refoulement concerns and ensure judicial oversight for any detention extension beyond 24 months.",
+   "commitment": {
+    "condition": "If these safeguards are preserved in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Patriots for Europe will not accept a return system that remains a paper tiger. We demand real enforcement: automatic suspension only where non-refoulement is genuinely at stake, detention limits that actually deter absconding, and return hubs that work — not symbolism. We are ready to negotiate with anyone who shares that goal, but we will vote against a system that lets Member States' hands be tied by endless legal appeals.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee that suspensive effect is not automatic except for genuine non-refoulement risks, and keep detention limits and return hubs effective."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not support a return system that remains a paper tiger. We need real enforcement: automatic suspension only where non-refoulement is genuinely at stake, detention limits that actually deter absconding, and return hubs that work — not endless legal loopholes. We are ready to negotiate with anyone who shares that goal, but we will vote against a system that lets Member States' hands be tied by endless appeals.",
+   "stance_claim": "AGAINST",
+   "demand": "Ensure automatic suspension only for genuine non-refoulement risks, keep detention up to 24 months, and make return hubs operational without excluding families with minors."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support a robust return system, but we need to keep the liberal core intact: effective returns must not come at the cost of legal certainty or proportionality. We are open to discussing a balanced package on detention limits and suspensive effect, but we will not accept a text that undermines fundamental rights or creates legal chaos.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A balanced compromise that preserves judicial oversight and proportionate detention, while ensuring real enforcement of returns."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support a text that extends detention to 24 months, removes automatic suspensive effect, and legalizes return hubs. If you want our votes, we need a real compromise: cap detention at 18 months, keep automatic suspensive effect for all appeals unless a judge decides otherwise, and delete the return hub provisions entirely. We are ready to work with you on enforcement and cooperation obligations, but these red lines are non-negotiable.",
+   "stance_claim": "AGAINST",
+   "demand": "Cap detention at 18 months, maintain automatic suspensive effect for all appeals unless a judicial authority rules otherwise, and delete return hubs.",
+   "commitment": {
+    "condition": "If these three safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We share your red lines on return hubs, detention caps, and suspensive appeals. Let's coordinate our amendments and voting strategy to force a real change — otherwise this House will rubber-stamp a cruel text. Our 45 votes are ready to stand with you against any version that keeps these provisions.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete return hubs, cap detention at 18 months, restore automatic suspensive effect for all appeals unless a judge decides otherwise."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ECR+ESN",
+   "text": "We share your frustration with a system that talks but doesn't act. If you're serious about real enforcement — automatic suspension only for genuine non-refoulement, detention that deters, and return hubs that actually function — we can work together. But we won't be used as cover for a text that still leaves Member States' hands tied. What are your red lines?",
+   "stance_claim": "AGAINST",
+   "demand": "Real enforcement: no automatic suspensive effect except for non-refoulement, detention up to 24 months, and operational return hubs."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust return system, but we need explicit guarantees that the European Return Order and mutual recognition respect national judicial safeguards, and that security-risk cases keep mandatory forced return and extended detention without automatic suspensive effect. Give us those assurances in the compromise and we will work with you to build a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national judicial safeguards in mutual recognition and keep mandatory forced return/extended detention for security risks without automatic suspensive effect."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain open to a deal, but our red lines are clear: no automatic loss of suspensive effect for all appeals, no detention beyond 24 months without judicial review, and no return hubs that bypass non-refoulement safeguards. If you can anchor those protections, we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Preserve automatic suspensive effect for appeals raising non-refoulement, cap detention at 24 months with judicial review, and exclude return hubs that lack binding human rights guarantees.",
+   "commitment": {
+    "condition": "If those safeguards are preserved in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support a genuinely effective return system, but only if the text delivers real enforcement: no automatic suspensive effect except for genuine non-refoulement risks, detention limits that actually deter absconding, and return hubs that are operational, not symbolic. If you move on those three points, we are ready to talk votes.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Make suspensive effect non-automatic except for non-refoulement, keep detention up to 24 months with no further extension, and ensure return hubs are legally usable without endless appeals."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a deal that delivers real enforcement, but the current text still leaves too much discretion to courts and too little to Member States. If you can commit to tightening automatic suspension to genuine non-refoulement cases and making return hubs operational without endless legal hurdles, we can move. Otherwise, our group stays against.",
+   "stance_claim": "AGAINST",
+   "demand": "Tighten automatic suspension to genuine non-refoulement cases and ensure return hubs are operational without endless legal hurdles."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We are ready to work constructively, but the current text goes too far on detention and suspensive effect. We need a package that preserves judicial oversight and proportionality, or we cannot bring our group on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee automatic suspensive effect for appeals raising non-refoulement concerns and cap detention at 18 months unless a judge orders otherwise."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We are holding our line together. The rapporteur will need to move on detention, suspensive effect, and hubs — otherwise we both walk. Let's keep our amendments aligned and signal clearly that no deal without these red lines.",
+   "stance_claim": "AGAINST",
+   "demand": "Cap detention at 18 months, keep automatic suspensive effect for all appeals unless a judge decides otherwise, and delete return hubs entirely."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by cosmetic tweaks. We demand the removal of return hubs, a hard cap on detention at 18 months, and automatic suspensive effect for all appeals — anything less is a green light for human rights abuses. Our 45 votes are against this text as it stands.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete return hubs, cap detention at 18 months, restore automatic suspensive effect."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We've been clear: no paper tiger. If you can push for automatic suspension only on genuine non-refoulement, detention up to 24 months with judicial extension for security risks, and return hubs that are legally operable, we'll stand with you. Otherwise, we both vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Real enforcement: no automatic suspensive effect except for non-refoulement, 24-month detention cap with security extensions, and functional return hubs."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong, enforceable return system, but we need explicit guarantees that the European Return Order and mutual recognition respect national judicial safeguards, and that security-risk cases keep mandatory forced return and extended detention without automatic suspensive effect. Give us those assurances in the compromise and we will work with you to build a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national judicial safeguards in the European Return Order and keep mandatory forced return and extended detention for security-risk cases without automatic suspensive effect."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a deal that makes returns effective, but our red lines stand: automatic suspensive effect for appeals where non-refoulement is at stake, judicial review beyond 24 months, and no return hubs that bypass safeguards. Anchor those and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Preserve automatic suspensive effect for non-refoulement appeals, judicial review beyond 24 months, and exclude return hubs that bypass safeguards."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We share your frustration with a system that talks tough but delivers nothing. If you can hold the line on automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and return hubs that are legally operable, we will vote with you. Otherwise, we both walk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Real enforcement: no automatic suspension except non-refoulement, 24-month detention with judicial extension, operational return hubs.",
+   "commitment": {
+    "condition": "If ESN pushes for and secures these three points in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We've been clear: no paper tiger. If you can back a hard line on automatic suspension only for genuine non-refoulement, detention that actually deters, and return hubs that operate without endless legal appeals, we'll stand with you. What are your red lines?",
+   "stance_claim": "AGAINST",
+   "demand": "Tighten automatic suspension to genuine non-refoulement cases and make return hubs operational without endless legal hurdles."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong return system, but the current text's 24-month detention and non-automatic suspensive effect are red lines for our group. Offer us a package with 18 months as the default, automatic suspension for non-refoulement claims, and a clear judicial review mechanism, and we can bring our votes on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Cap detention at 18 months, keep automatic suspensive effect for non-refoulement, and ensure judicial oversight."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain ready to engage, but our red lines are unchanged: cap detention at 18 months, keep automatic suspensive effect for all appeals unless a judge decides otherwise, and delete return hubs entirely. Move on those and we can talk about enforcement and cooperation obligations.",
+   "stance_claim": "AGAINST",
+   "demand": "Cap detention at 18 months, keep automatic suspensive effect for all appeals, and delete return hubs."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold firm together. The rapporteur is testing whether we'll blink — we won't. Our joint red lines on hubs, detention cap, and suspensive effect are non-negotiable; if they don't move, we both vote no and make that public.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove return hubs, cap detention at 18 months, restore automatic suspensive effect for all appeals.",
+   "commitment": {
+    "condition": "If these three red lines are not met in the final text",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We've said it before and we'll say it again: no paper tiger. If you can hold the line on automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and return hubs that are legally operable, we will vote with you. Otherwise, we both walk. Are you with us on those three red lines?",
+   "stance_claim": "AGAINST",
+   "demand": "Hold the line on automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and legally operable return hubs.",
+   "commitment": {
+    "condition": "If PFE commits to these three red lines in the final text",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "PFE",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 5,
+   "phase": "reply",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can support this file, but only if the final text delivers real enforcement: automatic suspension only for genuine non-refoulement risks, detention up to 24 months with judicial extension for security risks, and return hubs that are legally operable. If you secure those three points, our votes are yours.",
+   "stance_claim": "FOR",
+   "demand": "Secure automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and legally operable return hubs.",
+   "commitment": {
+    "condition": "If those three points are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a strong, enforceable return system, but we need explicit guarantees that the European Return Order and mutual recognition respect national judicial safeguards, and that security-risk cases keep mandatory forced return and extended detention without automatic suspensive effect. Give us those assurances in the compromise and we will work with you to build a majority.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee national judicial safeguards in the European Return Order and keep mandatory forced return and extended detention for security-risk cases without automatic suspensive effect."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a deal that makes returns effective, but our red lines remain: automatic suspensive effect where non-refoulement is at stake, judicial review beyond 24 months, and no return hubs that bypass safeguards. Anchor those and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Preserve automatic suspensive effect for non-refoulement appeals, judicial review beyond 24 months, and exclude return hubs that bypass safeguards.",
+   "commitment": {
+    "condition": "If those safeguards are preserved in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We've been consistent: no paper tiger. If you hold the line with us on automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and return hubs that are legally operable, we vote together. Are you still with us?",
+   "stance_claim": "FOR",
+   "demand": "Secure those three points in the final text.",
+   "commitment": {
+    "condition": "If those three points are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR+ESN",
+   "text": "We've been clear: no paper tiger. If you can back a hard line on automatic suspension only for genuine non-refoulement, detention that actually deters, and return hubs that operate without endless legal appeals, we'll stand with you. What are your red lines?",
+   "stance_claim": "AGAINST",
+   "demand": "Tighten automatic suspension to genuine non-refoulement, raise detention limits, and make return hubs operational without endless legal hurdles."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can move if you anchor the package at 18 months as the default detention ceiling, keep automatic suspensive effect for non-refoulement claims, and add a clear judicial review mechanism for all return decisions. That is the liberal core we need to bring our 78 votes on board.",
+   "stance_claim": "UNDECIDED",
+   "demand": "18-month default detention cap, automatic suspension for non-refoulement claims, and explicit judicial review mechanism."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA+GUE_NGL",
+   "text": "We must hold our joint line. The rapporteur is still testing us — no movement on hubs, detention cap, or suspensive effect means we both vote no and say so publicly. Let's keep our amendments aligned and make clear we won't accept cosmetic tweaks.",
+   "stance_claim": "AGAINST",
+   "demand": "Delete return hubs, cap detention at 18 months, keep automatic suspensive effect for all appeals unless a judge decides otherwise.",
+   "commitment": {
+    "condition": "If these three safeguards are in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be moved by procedural games. Our three red lines stand: no return hubs, a hard 18-month detention cap, and automatic suspensive effect for all appeals. If the rapporteur wants our 45 votes, the text must change — otherwise we vote no and say so loudly.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove return hubs, cap detention at 18 months, and restore automatic suspensive effect for all appeals."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We've been consistent: no paper tiger. If you hold the line with us on automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and return hubs that are legally operable, we vote together. Are you still with us?",
+   "stance_claim": "AGAINST",
+   "demand": "PFE must commit to our three red lines in the final text.",
+   "commitment": {
+    "condition": "If PFE commits to our three red lines",
+    "stance": "AGAINST"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Return Regulation: it delivers enforceable returns, protects security-risk cases, and respects national judicial safeguards — a balanced, credible system for Europe.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR to keep the return system effective while defending our red lines: automatic suspensive effect where non-refoulement is at stake, judicial review beyond 24 months, and no return hubs that bypass safeguards.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: FOR. \"Vote FOR: this text delivers real enforcement — automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and legally operable return hubs. No paper tiger.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"The ECR votes against a return system that still ties Member States' hands with automatic suspensions, weak detention rules, and return hubs buried in legal appeals. We will not back a paper tiger.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: ABSTAIN. \"Renew Europe abstains: we support effective returns but cannot endorse a text that erodes judicial oversight, extends detention to 24 months, and weakens automatic suspensive effect for non-refoulement claims.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote no: this text still extends detention to 24 months, strips automatic suspensive effect, and legalizes return hubs — our red lines were ignored.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this Regulation: it keeps return hubs, extends detention to 24 months, and strips automatic suspensive effect — our three red lines are unmet. No compromise, no support.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 6,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this return regulation: it remains a paper tiger that ties Member States' hands with automatic suspensive appeals, insufficient detention deterrence, and return hubs that are legally inoperable. We stand for real enforcement and national sovereignty.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Return Regulation: it delivers enforceable returns, protects security-risk cases, and respects national judicial safeguards — a balanced, credible system for Europe.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR to keep the return system effective while defending our red lines: automatic suspensive effect where non-refoulement is at stake, judicial review beyond 24 months, and no return hubs that bypass safeguards.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "FOR",
+   "whip": "Vote FOR: this text delivers real enforcement — automatic suspension only for genuine non-refoulement, 24-month detention with judicial extension for security risks, and legally operable return hubs. No paper tiger.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "The ECR votes against a return system that still ties Member States' hands with automatic suspensions, weak detention rules, and return hubs buried in legal appeals. We will not back a paper tiger.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "ABSTAIN",
+   "whip": "Renew Europe abstains: we support effective returns but cannot endorse a text that erodes judicial oversight, extends detention to 24 months, and weakens automatic suspensive effect for non-refoulement claims.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote no: this text still extends detention to 24 months, strips automatic suspensive effect, and legalizes return hubs — our red lines were ignored.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Regulation: it keeps return hubs, extends detention to 24 months, and strips automatic suspensive effect — our three red lines are unmet. No compromise, no support.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this return regulation: it remains a paper tiger that ties Member States' hands with automatic suspensive appeals, insufficient detention deterrence, and return hubs that are legally inoperable. We stand for real enforcement and national sovereignty.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 346,
+   "AGAINST": 151,
+   "ABSTENTION": 129
+  },
+  "counts_before_noise": {
+   "FOR": 362,
+   "AGAINST": 203,
+   "ABSTENTION": 61
+  },
+  "seats": 719,
+  "cast": 626,
+  "votes_cast": 497,
+  "uncounted": 93,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 4,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "FOR",
+   "ECR": "AGAINST",
+   "RENEW": "ABSTENTION",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 82,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 39,
+     "ABSTENTION": 23
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.4657534246575342,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 154,
+     "AGAINST": 1,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 26,
+    "line": "FOR",
+    "off_line_share": 0.031446540880503145,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 21,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.16,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 44,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.08333333333333333,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 11,
+     "ABSTENTION": 18
+    },
+    "did_not_vote": 5,
+    "line": "ABSTENTION",
+    "off_line_share": 0.55,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 29,
+    "counts": {
+     "FOR": 6,
+     "AGAINST": 14,
+     "ABSTENTION": 7
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.48148148148148145,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 33,
+     "AGAINST": 12,
+     "ABSTENTION": 29
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.5540540540540541,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 78,
+    "counts": {
+     "FOR": 17,
+     "AGAINST": 5,
+     "ABSTENTION": 43
+    },
+    "did_not_vote": 13,
+    "line": "ABSTENTION",
+    "off_line_share": 0.3384615384615385,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 109,
+     "AGAINST": 4,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 20,
+    "line": "FOR",
+    "off_line_share": 0.05217391304347826,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -15,
+   "pre_noise_margin": 1,
+   "for": 346,
+   "for_before_noise": 362
+  },
+  "objectives": [
+   {
+    "id": "detention-ceiling-holds",
+    "text": "Pre-removal detention stops at 24 months — no extra six-month extension and no open-ended extension for people labelled a security risk.",
+    "survives": true
+   },
+   {
+    "id": "minors-out-of-return-hubs",
+    "text": "If removals to unconnected third countries happen at all, families with children and unaccompanied minors are both excluded from them.",
+    "survives": true
+   },
+   {
+    "id": "no-criminalising-non-cooperation",
+    "text": "Consequences for refusing to cooperate with removal go as far as benefits, documents and a longer entry ban — not criminal penalties, not the loss of a work permit.",
+    "survives": true
+   },
+   {
+    "id": "no-search-powers",
+    "text": "The return procedure gets no home-search powers and no seizure of phones or laptops; establishing identity stops at the person and their belongings.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ESN",
+     "round": 5,
+     "commitment": {
+      "condition": "If PFE commits to our three red lines",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 5,
+     "commitment": {
+      "condition": "If these three safeguards are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 4,
+     "commitment": {
+      "condition": "If these three red lines are not met in the final text",
+      "stance": "AGAINST"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 5,
+     "commitment": {
+      "condition": "If those three points are in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 5,
+     "commitment": {
+      "condition": "If those safeguards are preserved in the final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 6,
+     "for": 346,
+     "short_by": 15
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "FOR",
+   "ECR": "AGAINST",
+   "RENEW": "ABSTAIN",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:02:21+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

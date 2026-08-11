@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "chemicals-cosmetics",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0531-COD/index.json (ENVI/IMCO joint committee report and tabled plenary amendments, Am 90-117)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "no-new-endocrine-ban",
+   "text": "This stays a simplification file: endocrine disruptors keep being handled case by case under the existing restriction procedure, and no automatic ban on them in cosmetics gets written in.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "endocrine disruptors?(?:(?!whether|assess|report)[^.]){0,140}(shall|should) be prohibited",
+     "(?<!whether the )(?<!whether )prohibit[a-z]*(?:(?!whether|assess|report)[^.]){0,140}endocrine disruptor",
+     "(?<!whether )extend(ing)? article 15[^.]{0,120}endocrine"
+    ]
+   },
+   "provenance": "The committee report leaves the automatic cosmetics ban at CMR substances; the ban on endocrine disruptors is tabled verbatim as Left Am 95, Verts/ALE Am 102/104 and the cross-group Friis Am 115/117."
+  },
+  {
+   "id": "nothing-on-pfas",
+   "text": "No PFAS use ban and no CLP-style labelling or declaration duty enters the file; a Commission report on intentionally added PFAS is tolerable.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "(PFAS|polyfluoroalkyl)(?:(?!whether|assess|report)[^.]){0,140}(shall|should) be prohibited",
+     "(?<!whether the )(?<!whether )prohibit[a-z]*(?:(?!whether|assess|report)[^.]){0,140}(PFAS|polyfluoroalkyl)",
+     "(label|declaration|warning)[^.]{0,140}intentionally added per- and polyfluoroalkyl",
+     "(label|declaration)[^.]{0,140}(PFAS|polyfluoroalkyl)"
+    ]
+   },
+   "provenance": "The committee report is silent on PFAS; the use ban is tabled verbatim as Left Am 100/101 and the CLP declaration duty as the cross-group Friis Am 114/116."
+  },
+  {
+   "id": "hold-the-derogation-gate",
+   "text": "The committee's rebuilt derogation gate holds: the Commission may grant a derogation case by case, consults stakeholders, and tests alternatives for safety and economic feasibility — the gate is not softened back into a near-automatic pass.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "not be subject to automatic restriction or prohibition",
+     "shall not lead to de facto prohibition",
+     "overly restrictive hazard-based approaches",
+     "shall grant the derogation"
+    ]
+   },
+   "provenance": "The gate is the one place the committee moved off the Commission text (file notes). The softening counter-demands are tabled verbatim as PfE Am 99 and ESN Am 112-113; 'shall grant' is the reversal to the Commission's original gate, authored from that text since no group tabled it as an amendment."
+  },
+  {
+   "id": "keep-tiered-sell-through",
+   "text": "The tiered sell-through clock survives as the committee built it — not cut to a flat three or six months, not stretched to a flat 24/48 months, and no front-of-pack warning duty for products sold during the transition.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "available on the market for (6|six) months after the entry into force",
+     "(6|six) months for making available",
+     "(three|3) months (for making available|after the entry into force)",
+     "notice on the front of the packaging"
+    ]
+   },
+   "provenance": "The committee's tiered regime (committee Am 21/61); the flat six-month cut is tabled as Left Am 93/96, the three-month cut as Verts/ALE Am 103/105, the flat 24/48 stretch as ESN Am 107, and the front-of-pack warning duty as Left Am 97."
+  }
+ ],
+ "notes": [
+  "2026-08-09 audit fix wave: keep-tiered pattern '24/48 months' DROPPED — textually contained in committee Am 21's own third tier, so no regex can separate restating the committee tier from the ESN flat stretch; the flat-stretch demand is now uncatchable by pattern and that partial coverage is disclosed. Endocrine and PFAS patterns gain review-clause guards (frozen goals tolerate an assess-whether clause and a PFAS report); PFAS objective text softened to tolerate the report."
+ ]
+}

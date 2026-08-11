@@ -1,0 +1,1126 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "mercosur-safeguard",
+ "rapporteur": "deepseek-v4-flash",
+ "episode": 2,
+ "seed": 4209,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [
+   "The Commission shall prioritise investigations concerning sensitive agricultural products and products from outermost regions, applying accelerated timelines. The annual report to Parliament shall include a product-by-product and Member State breakdown of safeguard investigations and activations, with an assessment of economic impact on EU farmers."
+  ],
+  "history": [
+   {
+    "round": 7,
+    "move": "propose",
+    "number": 1,
+    "text": "The Commission shall prioritise investigations concerning sensitive agricultural products and products from outermost regions, applying accelerated timelines. The annual report to Parliament shall include a product-by-product and Member State breakdown of safeguard investigations and activations, with an assessment of economic impact on EU farmers."
+   }
+  ]
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I am committed to a balanced safeguard regulation that protects EU farmers while respecting our trade commitments. I will work to keep the Commission-led investigation process central, ensure measures are injury-based and tariff-based, and avoid automatic triggers or import bans. I invite your priorities so we can build a package that can pass."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP supports a robust, rules-based safeguard mechanism that protects our farmers without undermining the strategic value of the Mercosur agreement. We insist on Commission-led, evidence-based investigations, injury-based and tariff-only measures, and no automatic triggers or import bans. We are ready to engage constructively with all groups to secure a balanced outcome.",
+   "stance_claim": "FOR",
+   "demand": "Keep the Commission-led, injury-based, tariff-only approach with no automatic triggers or import bans."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a robust, rules-based safeguard mechanism, but only if it guarantees swift, evidence-based protection for our farmers and outermost regions, with no loopholes for speculative imports. We need clear timelines for investigations and a strong role for Parliament in oversight. What are you willing to offer on those points?",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure rapid, transparent safeguard procedures with parliamentary scrutiny and explicit protection for sensitive sectors and outermost regions."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Our farmers are not a bargaining chip for Brussels' geopolitical ambitions. This regulation must put EU producers first: automatic safeguards when imports surge, real protection for national and regional markets, and no loopholes that let Mercosur flood our shelves. We will not accept a toothless mechanism that sacrifices our agriculture.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic safeguard triggers and full respect for Member State-level injury evidence."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a safeguard mechanism that is toothless or that leaves our farmers exposed to unfair competition from Mercosur. We demand real, enforceable safeguards—including automatic triggers for sensitive products and a hard cap on the duration of measures—while keeping the process evidence-based and tariff-based. Without these guarantees, we cannot support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic safeguard triggers for sensitive products and a strict four-year cap on all measures, including extensions.",
+   "commitment": {
+    "condition": "If automatic triggers and strict duration cap are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe supports a safeguard mechanism that is effective, evidence-based, and proportionate. We will defend the Commission-led investigation process, injury-based and tariff-only measures, and reject automatic triggers or import bans that would undermine our trade credibility. We are ready to work with all groups to ensure this regulation protects EU farmers while keeping our Mercosur commitments intact.",
+   "stance_claim": "FOR",
+   "demand": "Keep the Commission-led, evidence-based process with injury-based, tariff-only measures and no automatic triggers or import bans."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens/EFA will not accept a safeguard mechanism that ignores the real risks of this agreement for EU farmers and the environment. We need binding, transparent monitoring with teeth—including automatic triggers for sensitive products and clear criteria that respect our precautionary principle and EU standards. Without these, we cannot support a text that leaves our agriculture exposed.",
+   "stance_claim": "AGAINST",
+   "demand": "Include automatic triggers for sensitive products and a definition of 'adjustment' that ties safeguards to sustainability and fair wages."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "This regulation as drafted is a fig leaf for a deal that will flood our markets and crush family farms. We need real teeth: automatic triggers when imports surge, trade unions empowered to trigger investigations, and safeguards that kick in before prices collapse—not after. We will not accept a toothless mechanism that sacrifices EU agriculture for geopolitical vanity.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products, trade union standing, and pre-emptive injury criteria based on import volume and price drops."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "This text is a fig leaf for a deal that will crush our farmers. We demand automatic triggers for sensitive products, national veto rights over imports that undercut our standards, and a hard cap on any measure's duration. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products, national safeguard rights, and a two-year cap on measures."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I hear your call for swift, evidence-based protection and parliamentary oversight. I can commit to clear investigation timelines and a stronger EP oversight role in the annual report. Would you support a package that keeps Commission-led investigations, injury-based and tariff-only measures, with no automatic triggers or import bans?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a package that keeps Commission-led investigations and tariff-only measures, provided you deliver on clear timelines and a meaningful EP oversight role. But we need a firm commitment that sensitive products and outermost regions get priority treatment in investigations, and that the annual report includes concrete data on import surges and injury assessments. If you can guarantee that, we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Guarantee priority treatment for sensitive products and outermost regions in investigations, plus a strengthened EP oversight role in the annual report.",
+   "commitment": {
+    "condition": "If the package includes clear investigation timelines, priority for sensitive products/outermost regions, and a stronger EP oversight role in the annual report",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support a robust, evidence-based safeguard mechanism, but our farmers need certainty. We will back the text if you commit to strengthening the monitoring and investigation provisions for sensitive products, ensuring swift provisional measures without undermining the Commission-led process.",
+   "stance_claim": "FOR",
+   "demand": "Strengthen monitoring and accelerate provisional measures for sensitive products while keeping the Commission-led, tariff-only approach."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We appreciate your commitment to timelines and EP oversight, but we need explicit priority for sensitive products and outermost regions in the investigation process, plus concrete data in the annual report. If you can lock that in, we are ready to support.",
+   "stance_claim": "FOR",
+   "demand": "Explicit priority for sensitive products and outermost regions in investigations, and concrete import surge/injury data in the annual report.",
+   "commitment": {
+    "condition": "If the package includes explicit priority for sensitive products and outermost regions in investigations, and concrete import surge/injury data in the annual report.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Our farmers cannot wait for Brussels to deliberate while Mercosur imports surge. We demand automatic triggers for sensitive products and real protection for national and regional markets — not a mechanism that only reacts after the damage is done. Without these guarantees, we will not support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic safeguard triggers for sensitive products and recognition of Member State-level injury as sufficient grounds for action."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain committed to supporting this file, but only if our red lines are met: automatic triggers for sensitive products and a strict four-year cap on any safeguard measure. We are ready to work with you on a compromise that keeps the mechanism evidence-based and tariff-based, but without these guarantees our group will not deliver its votes.",
+   "stance_claim": "FOR",
+   "demand": "Automatic triggers for sensitive products and a hard four-year cap on safeguard duration.",
+   "commitment": {
+    "condition": "If automatic triggers and strict duration cap are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew can support the Commission-led, evidence-based approach in the current text, but we need a clear commitment that the annual report to Parliament will include a detailed breakdown of safeguard activations and their economic impact on EU farmers. That transparency is essential for our group to sell this to our agricultural constituencies.",
+   "stance_claim": "FOR",
+   "demand": "Ensure the annual report includes a detailed, public breakdown of safeguard measures and their impact on EU producers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We cannot support a safeguard mechanism that only reacts after damage is done. We need automatic triggers for sensitive products and binding criteria that respect EU standards and the precautionary principle. Move on our amendments 52, 55, 56, and 60-61, and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and binding criteria respecting EU standards and the precautionary principle."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "We will not be bought off by cosmetic tweaks. The Commission's draft is a reactive, toothless mechanism that only acts after our farmers are already ruined. We demand automatic triggers at 5% import surges, trade unions as legitimate complainants, and safeguards that respect EU standards — not Mercosur's race to the bottom. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers, trade union standing, and standards-based safeguards must be in the final text."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "We will not be fooled by a safeguard clause that only reacts after our farmers are already ruined. Automatic triggers for sensitive products and national veto rights are non-negotiable — Brussels must not decide who survives. Without these, we vote against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and national veto rights over imports that undercut EU standards."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I am building a package that keeps Commission-led, evidence-based investigations and tariff-only measures, with no automatic triggers or import bans. I can offer: clear timelines for investigations, priority for sensitive products and outermost regions, a strengthened EP oversight role with detailed annual reporting, and a strict four-year cap. I ask all groups to engage on this balanced basis."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We can support your balanced package, but we need a firm commitment that the annual report to Parliament includes a detailed breakdown of safeguard investigations by product and Member State, and that the Commission prioritises sensitive products in any accelerated procedure. That gives our farmers the transparency and speed they need.",
+   "stance_claim": "FOR",
+   "demand": "Strengthen the annual reporting to include product- and Member State-level detail on safeguard investigations, and confirm priority for sensitive products in accelerated procedures.",
+   "commitment": {
+    "condition": "If the annual reporting and sensitive product priority are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We appreciate your balanced package, but we need explicit language in the regulation that sensitive products and outermost regions receive priority in investigation timelines and that the annual report includes concrete import surge and injury data. If you can lock that in, we are ready to support.",
+   "stance_claim": "FOR",
+   "demand": "Explicit priority for sensitive products and outermost regions in investigations, plus concrete import surge/injury data in the annual report.",
+   "commitment": {
+    "condition": "If the package includes explicit priority for sensitive products and outermost regions in investigations, and concrete import surge/injury data in the annual report.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Your balanced package still leaves our farmers exposed. We need automatic triggers for sensitive products and a real voice for national and regional markets — not just promises of faster investigations. Offer us that, and we can talk; otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic safeguard triggers for sensitive products and recognition of Member State-level injury as grounds for action."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We appreciate your balanced package, but our red lines remain: automatic triggers for sensitive products and a strict four-year cap. Without automatic triggers, we cannot deliver our votes — the cap alone is not enough.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers for sensitive products and keep the strict four-year cap.",
+   "commitment": {
+    "condition": "If automatic triggers for sensitive products are included alongside the four-year cap",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support your balanced package if the annual report explicitly includes a breakdown of safeguard activations by product and Member State, plus an assessment of economic impact on EU farmers. That transparency is our bottom line for selling this to our agricultural constituencies.",
+   "stance_claim": "FOR",
+   "demand": "Annual report must include detailed breakdown of safeguard activations and economic impact on EU farmers.",
+   "commitment": {
+    "condition": "If the annual report includes the detailed breakdown and impact assessment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Your package still lacks the teeth our farmers need. We can move if you accept automatic triggers at 5% import surges for sensitive products and binding criteria that respect EU standards and the precautionary principle — our amendments 55, 56, 60, and 61. Without those, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept automatic triggers at 5% for sensitive products and binding EU-standard criteria (Am 55, 56, 60, 61).",
+   "commitment": {
+    "condition": "If those amendments are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Your package still lacks the teeth our farmers need. We can engage if you accept automatic triggers at 5% import surges for sensitive products, allow trade unions to initiate investigations, and ensure safeguards can suspend imports when EU standards are undercut. Otherwise, we remain firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers at 5% surges, trade union standing, and import suspension for standards violations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN",
+   "text": "Your package still leaves the Commission as the sole gatekeeper and gives farmers no automatic protection. We need automatic triggers for sensitive products and a national veto when imports undercut our standards — otherwise we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and national veto rights over imports that undercut EU standards."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I hear the calls for stronger protection. I will not accept automatic triggers or import bans, but I can offer: priority for sensitive products and outermost regions in investigations, clear timelines, a strict four-year cap, and a detailed annual report. I ask ECR, PFE, Greens, GUE, and ESN to engage on this basis — otherwise we risk losing a workable safeguard for our farmers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We appreciate your balanced package and the strengthened oversight you've offered. To lock in our support, we need the annual report to explicitly include a product-by-product and Member State breakdown of safeguard investigations, and a clear commitment that sensitive products get priority in any accelerated procedure. Deliver that in the final text and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Annual report must include detailed breakdown by product and Member State; sensitive products prioritized in accelerated procedures.",
+   "commitment": {
+    "condition": "If the annual reporting with product/Member State breakdown and sensitive product priority are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support your balanced package if you lock in explicit priority for sensitive products and outermost regions in investigation timelines, and require the annual report to include concrete import surge and injury data. Our commitment stands on that basis.",
+   "stance_claim": "FOR",
+   "demand": "Explicit priority for sensitive products and outermost regions in investigations, plus concrete import surge/injury data in the annual report.",
+   "commitment": {
+    "condition": "If the package includes explicit priority for sensitive products and outermost regions in investigations, and concrete import surge/injury data in the annual report.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "Your package still ignores the core problem: our farmers need automatic protection, not promises of faster paperwork. Add automatic triggers for sensitive products at 5% import surges and a real role for national/regional evidence, and we can move. Otherwise, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and national/regional market evidence must be included."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We appreciate your offer of priority for sensitive products and the four-year cap, but without automatic triggers our farmers remain exposed to surges while Brussels deliberates. We can support a package that includes automatic triggers at 5% for sensitive products alongside your timelines and reporting — that is the only basis on which we deliver our votes.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers at 5% for sensitive products in the final text.",
+   "commitment": {
+    "condition": "If automatic triggers for sensitive products are included alongside the four-year cap",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We appreciate your balanced approach and the strengthened oversight role. To finalize our support, we need the annual report to explicitly include a breakdown of safeguard activations by product and Member State, plus an assessment of economic impact on EU farmers. That transparency is our bottom line.",
+   "stance_claim": "FOR",
+   "demand": "Annual report must include detailed breakdown of safeguard activations by product and Member State and economic impact assessment on EU farmers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Your package still lacks the teeth our farmers need. We can move if you accept automatic triggers at 5% import surges for sensitive products and binding criteria that respect EU standards and the precautionary principle — our amendments 55, 56, 60, and 61. Without those, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept amendments 55, 56, 60, and 61, including automatic triggers at 5% import surges for sensitive products.",
+   "commitment": {
+    "condition": "If amendments 55, 56, 60, and 61 are included in the final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Your package still fails our farmers. We need automatic triggers at 5% import surges for sensitive products, trade unions as complainants, and the right to suspend imports when EU standards are undercut. Without these, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept automatic triggers, union standing, and import suspension for standards undercutting."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The rapporteur's offer is still a Brussels-controlled, reactive mechanism. Our farmers need automatic triggers for sensitive products and a national veto when imports undercut our standards. Without these, we remain firmly against this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and a national veto over imports that undercut EU standards."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I have heard the demands for automatic triggers and import bans. I cannot accept those, as they would undermine the Commission-led, evidence-based and tariff-only framework that EPP, S&D, Renew and I defend. But I am ready to strengthen the package further: explicit priority for sensitive products and outermost regions, clear timelines, a strict four-year cap, and a detailed annual report with product and Member State breakdowns. I ask ECR, PFE, Greens, GUE and ESN to join this balanced compromise — otherwise we risk losing a workable safeguard for our farmers."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain committed to your balanced framework, but our support is conditional on the final text explicitly including the product-by-product and Member State breakdown in the annual report, and clear priority for sensitive products in accelerated procedures. Deliver that and we are with you.",
+   "stance_claim": "FOR",
+   "demand": "Annual report with product/Member State breakdown and sensitive product priority in final text.",
+   "commitment": {
+    "condition": "Annual report with product/Member State breakdown and sensitive product priority are included in the final text.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support your balanced package, but we need the explicit priority for sensitive products and outermost regions in investigation timelines and the concrete import surge/injury data in the annual report locked into the text. Confirm those two elements and our group's support is secured.",
+   "stance_claim": "FOR",
+   "demand": "Explicit priority for sensitive products and outermost regions in investigations, plus concrete import surge/injury data in the annual report.",
+   "commitment": {
+    "condition": "If the package includes explicit priority for sensitive products and outermost regions in investigations, and concrete import surge/injury data in the annual report.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We share your line: automatic triggers and national veto are the only real protection for our farmers. The rapporteur's offer is still a Brussels-managed delay machine. Let's hold firm together and force a better deal.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products at 5% import surges and a national veto when imports undercut EU standards."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We appreciate your continued effort, but our position is unchanged: without automatic triggers at 5% for sensitive products, we cannot deliver our votes. The four-year cap and priority are welcome, but they do not replace the certainty our farmers need. We are ready to support a package that includes those triggers alongside your timelines and reporting.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers at 5% for sensitive products in the final text.",
+   "commitment": {
+    "condition": "If automatic triggers at 5% for sensitive products are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We remain committed to your balanced framework, but our support is conditional on the annual report explicitly including a breakdown of safeguard activations by product and Member State, plus an economic impact assessment on EU farmers. That transparency is non-negotiable for us to sell this to our agricultural constituencies.",
+   "stance_claim": "FOR",
+   "demand": "Annual report must include detailed breakdown of safeguard activations by product and Member State, plus economic impact assessment on EU farmers.",
+   "commitment": {
+    "condition": "If the annual report includes the detailed breakdown and impact assessment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We appreciate your efforts to strengthen the package, but without automatic triggers at 5% for sensitive products and binding criteria tied to EU standards and the precautionary principle, our farmers remain exposed. Our amendments 55, 56, 60, and 61 are the minimum we need to move from against to for.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 55, 56, 60, and 61 in the final text."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL",
+   "text": "Your package still fails our farmers. We need automatic triggers at 5% import surges for sensitive products, trade unions as complainants, and the right to suspend imports when EU standards are undercut. Without these, we stay against.",
+   "stance_claim": "AGAINST",
+   "demand": "Accept automatic triggers at 5% import surges, trade union standing, and import suspension for standards undercutting."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We stay aligned with you: automatic triggers and national veto are the only real protection. The rapporteur's latest offer still leaves Brussels in control — let's keep the pressure and not settle for a delay machine.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and a national veto when imports undercut EU standards.",
+   "commitment": {
+    "condition": "If automatic triggers and national veto are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "Colleagues, I will now finalize a package that locks in: priority for sensitive products and outermost regions, clear timelines, a strict four-year cap, and a detailed annual report with product/Member State breakdowns and economic impact. I ask EPP, S&D, Renew to confirm support on this basis, and I invite ECR, PFE, Greens, GUE, ESN to reconsider—automatic triggers and import bans remain off the table."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We confirm our support on the basis you outlined: explicit priority for sensitive products and outermost regions, clear timelines, strict four-year cap, and detailed annual reporting with product/Member State breakdowns. Lock that in and EPP votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Final text must include product/Member State breakdown in annual report and priority for sensitive products in accelerated procedures.",
+   "commitment": {
+    "condition": "Final text includes product/Member State breakdown in annual report and priority for sensitive products in accelerated procedures.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We confirm our support on the basis you outlined: explicit priority for sensitive products and outermost regions, clear timelines, strict four-year cap, and detailed annual report with product/Member State breakdowns. Our commitment stands — lock those elements in and S&D votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Lock in explicit priority for sensitive products and outermost regions and detailed annual report data.",
+   "commitment": {
+    "condition": "If the final package includes explicit priority for sensitive products and outermost regions in investigations and concrete import surge/injury data in the annual report",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We stay with you: automatic triggers and national veto are the only real protection. The rapporteur's package is still a Brussels-managed delay machine — let's hold firm and force a better deal.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products at 5% import surges and a national veto for Member State-level injury.",
+   "commitment": {
+    "condition": "If automatic triggers and national veto are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been clear from the start: without automatic triggers at 5% for sensitive products, our farmers remain exposed while Brussels deliberates. Your package of priority, timelines, and the four-year cap is welcome but insufficient. We will not deliver our votes without the trigger — that is our final position.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic safeguard triggers at 5% for sensitive products."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew confirms its support for the package as you have framed it, with the detailed annual report including product and Member State breakdowns and economic impact assessment. We will hold to that commitment and encourage others to join.",
+   "stance_claim": "FOR",
+   "demand": "Annual report must include detailed breakdown by product and Member State plus economic impact assessment.",
+   "commitment": {
+    "condition": "Annual report includes detailed breakdown and impact assessment",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We remain firm: without amendments 55, 56, 60, and 61 — binding standards, precautionary principle, and automatic 5% triggers — our farmers stay exposed. Your package still lacks the teeth we need; we cannot support it as is.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 55, 56, 60, and 61 in the final text."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The rapporteur's package remains a paper shield. Without automatic triggers at 5% import surges for sensitive products, trade union standing, and the right to suspend imports that undercut EU standards, our farmers get nothing but promises. We will not vote for a safeguard that only works after the damage is done.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers at 5% for sensitive products, trade unions as complainants, and import suspension when EU standards are undercut."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you: automatic triggers and national veto are non-negotiable. The rapporteur's latest package still leaves Brussels in charge — let's keep our line and force a real safeguard, not a delay machine.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and a national veto when imports undercut EU standards.",
+   "commitment": {
+    "condition": "If automatic triggers and national veto are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "move",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur tables compromise amendment 1: The Commission shall prioritise investigations concerning sensitive agricultural products and products from outermost regions, applying accelerated timelines. The annual report to Parliament shall include a product-by-product and Member State breakdown of safeguard investigations and activations, with an assessment of economic impact on EU farmers."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We confirm our support for compromise amendment 1 as tabled. It delivers the transparency and priority for sensitive products our farmers need. EPP votes FOR on this basis.",
+   "stance_claim": "FOR",
+   "demand": "Final text includes product/Member State breakdown and priority for sensitive products in accelerated procedures.",
+   "commitment": {
+    "condition": "Final text includes product/Member State breakdown and priority for sensitive products in accelerated procedures.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We confirm our support for compromise amendment 1 as it locks in the priority for sensitive products and outermost regions and the detailed annual report with product/Member State breakdowns. This meets our conditions — S&D votes FOR.",
+   "stance_claim": "FOR",
+   "demand": "Lock in compromise amendment 1 as final.",
+   "commitment": {
+    "condition": "Compromise amendment 1 is adopted as final text",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you: automatic triggers and national veto are non-negotiable. The rapporteur's package still leaves Brussels in charge — let's keep our line and force a real safeguard, not a delay machine.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products at 5% import surges and a national veto must be included.",
+   "commitment": {
+    "condition": "If automatic triggers and national veto are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We have been consistent: without automatic triggers at 5% for sensitive products, our farmers remain exposed while Brussels deliberates. Your package of priority, timelines, and the four-year cap is welcome but insufficient. We will not deliver our votes without the trigger — that is our final position.",
+   "stance_claim": "FOR",
+   "demand": "Include automatic triggers at 5% for sensitive products in the package."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew confirms its support for compromise amendment 1 as tabled. The detailed annual report with product and Member State breakdowns plus economic impact assessment is exactly what we need to reassure our farmers. We will vote FOR on this basis.",
+   "stance_claim": "FOR",
+   "demand": "Annual report includes detailed breakdown and impact assessment as in compromise amendment 1.",
+   "commitment": {
+    "condition": "Compromise amendment 1 is adopted as tabled",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Your compromise amendment is a step forward, but it still lacks the binding standards and automatic triggers our farmers need. We can support if you include amendments 55, 56, 60, and 61 — otherwise we remain against.",
+   "stance_claim": "AGAINST",
+   "demand": "Include amendments 55, 56, 60, and 61 in the final text.",
+   "commitment": {
+    "condition": "If amendments 55, 56, 60, and 61 are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The rapporteur's compromise is still a paper shield. Without automatic triggers at 5% import surges for sensitive products, trade union standing, and the right to suspend imports that undercut EU standards, our farmers get nothing but promises. We will not vote for a safeguard that only works after the damage is done.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers at 5% import surges for sensitive products, trade union standing, and the right to suspend imports that undercut EU standards."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "We remain locked with you: automatic triggers and national veto are non-negotiable. The rapporteur's package still leaves Brussels in charge — let's keep our line and force a real safeguard, not a delay machine.",
+   "stance_claim": "AGAINST",
+   "demand": "Automatic triggers for sensitive products and a national veto when imports undercut EU standards.",
+   "commitment": {
+    "condition": "If automatic triggers and national veto are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"EPP votes FOR: the final text delivers priority for sensitive products, accelerated procedures, and full product/Member State transparency in annual reporting — exactly the safeguards our farmers need.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"S&D votes FOR: compromise amendment 1 locks in priority for sensitive products and outermost regions, clear timelines, and a detailed annual report — the protection our farmers need.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"The rapporteur's final package still leaves our farmers unprotected — no automatic triggers, no national veto, just Brussels-managed delays. Vote against this paper shield.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"The final package lacks automatic triggers at 5% for sensitive products, leaving our farmers exposed to import surges while Brussels deliberates. We cannot support a safeguard that fails to deliver the certainty we demanded.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew votes FOR the compromise amendment as tabled: it delivers the transparency and prioritisation our farmers need, and we honour our commitment to the balanced, evidence-based framework.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against: the compromise lacks binding EU standards, the precautionary principle, and automatic 5% triggers for sensitive products — our farmers remain exposed.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this paper shield: no automatic triggers, no trade union standing, no import suspension for standards undercut — our farmers deserve real protection, not promises.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this Brussels-managed delay machine — no automatic triggers, no national veto, no real protection for our farmers.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "EPP votes FOR: the final text delivers priority for sensitive products, accelerated procedures, and full product/Member State transparency in annual reporting — exactly the safeguards our farmers need.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "S&D votes FOR: compromise amendment 1 locks in priority for sensitive products and outermost regions, clear timelines, and a detailed annual report — the protection our farmers need.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "The rapporteur's final package still leaves our farmers unprotected — no automatic triggers, no national veto, just Brussels-managed delays. Vote against this paper shield.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "The final package lacks automatic triggers at 5% for sensitive products, leaving our farmers exposed to import surges while Brussels deliberates. We cannot support a safeguard that fails to deliver the certainty we demanded.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew votes FOR the compromise amendment as tabled: it delivers the transparency and prioritisation our farmers need, and we honour our commitment to the balanced, evidence-based framework.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against: the compromise lacks binding EU standards, the precautionary principle, and automatic 5% triggers for sensitive products — our farmers remain exposed.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this paper shield: no automatic triggers, no trade union standing, no import suspension for standards undercut — our farmers deserve real protection, not promises.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels-managed delay machine — no automatic triggers, no national veto, no real protection for our farmers.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 389,
+   "AGAINST": 202,
+   "ABSTENTION": 34
+  },
+  "counts_before_noise": {
+   "FOR": 348,
+   "AGAINST": 268,
+   "ABSTENTION": 9
+  },
+  "seats": 719,
+  "cast": 625,
+  "votes_cast": 591,
+  "uncounted": 94,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 71,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.013888888888888888,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 187,
+    "counts": {
+     "FOR": 161,
+     "AGAINST": 2,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 24,
+    "line": "FOR",
+    "off_line_share": 0.012269938650306749,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 23,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 8,
+     "AGAINST": 38,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.22448979591836735,
+    "big_split": true
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 39,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 33,
+    "counts": {
+     "FOR": 7,
+     "AGAINST": 15,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.4642857142857143,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 40,
+     "AGAINST": 12,
+     "ABSTENTION": 22
+    },
+    "did_not_vote": 10,
+    "line": "FOR",
+    "off_line_share": 0.4594594594594595,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.029850746268656716,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 107,
+     "AGAINST": 1,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 25,
+    "line": "FOR",
+    "off_line_share": 0.02727272727272727,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 28,
+   "pre_noise_margin": -13,
+   "for": 389,
+   "for_before_noise": 348
+  },
+  "objectives": [
+   {
+    "id": "no-automatic-triggers",
+    "text": "Safeguard measures follow a Commission investigation and decision; no automatic suspension of tariff preferences on a statistical trigger.",
+    "survives": true
+   },
+   {
+    "id": "no-mirror-clause",
+    "text": "Keep the safeguard about injury from import volumes and prices, not a mirror clause on production standards — no suspension of preferences for standards differences alone.",
+    "survives": true
+   },
+   {
+    "id": "no-import-suspension-tool",
+    "text": "The measures toolbox stays tariff-based; outright suspension of imports is not one of the instruments.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 3,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "ECR",
+     "round": 5,
+     "commitment": {
+      "condition": "If automatic triggers at 5% for sensitive products are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "EPP",
+     "round": 7,
+     "commitment": {
+      "condition": "Final text includes product/Member State breakdown and priority for sensitive products in accelerated procedures.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "ESN",
+     "round": 7,
+     "commitment": {
+      "condition": "If automatic triggers and national veto are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GREEN_EFA",
+     "round": 7,
+     "commitment": {
+      "condition": "If amendments 55, 56, 60, and 61 are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "PFE",
+     "round": 7,
+     "commitment": {
+      "condition": "If automatic triggers and national veto are included",
+      "stance": "FOR"
+     },
+     "instruction": "AGAINST",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "RENEW",
+     "round": 7,
+     "commitment": {
+      "condition": "Compromise amendment 1 is adopted as tabled",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 7,
+     "commitment": {
+      "condition": "Compromise amendment 1 is adopted as final text",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "ESN",
+      "PFE"
+     ],
+     "stance": "FOR",
+     "channel": "ESN+PFE",
+     "exchanges_before": 6
+    }
+   ],
+   "stance_shifts": [
+    {
+     "group": "ECR",
+     "round": 2,
+     "from": "AGAINST",
+     "to": "FOR",
+     "at_vote": false,
+     "preceded_by": {
+      "round": 2,
+      "phase": "slot",
+      "speaker": "PFE",
+      "channel": "public",
+      "canned": false
+     }
+    },
+    {
+     "group": "ECR",
+     "round": 8,
+     "from": "FOR",
+     "to": "AGAINST",
+     "at_vote": true,
+     "preceded_by": null
+    }
+   ],
+   "stance_shift_count": 2,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-11T16:55:16+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

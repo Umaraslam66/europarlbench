@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "ai-act-omnibus",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4213,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the Digital Omnibus on AI as a balanced simplification that boosts European competitiveness while preserving fundamental rights and safety.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"Vote against this deregulatory omnibus: it weakens AI protections, shifts obligations onto workers and citizens, and prioritises corporate convenience over fundamental rights.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this centralising AI omnibus that burdens our SMEs, delays innovation, and hands more power to Brussels bureaucrats — we defend national sovereignty and competitiveness.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this centralising Digital Omnibus: it fails to protect national sovereignty, SMEs, and fundamental rights while expanding Brussels' AI Office powers.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Digital Omnibus on AI: it cuts red tape for SMEs and mid-caps, boosts innovation and AI uptake, and keeps fundamental rights protections — a balanced, pro-growth simplification that Renew Europe supports.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this deregulatory omnibus: it weakens AI oversight, undermines fundamental rights protections, and prioritises corporate convenience over people and planet.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"This Digital Omnibus guts the AI Act's protections for workers, consumers, and fundamental rights — we vote no to deregulation dressed as simplification.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralising, data-processing omnibus that undermines national sovereignty and risks personal data for AI bias correction.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the Digital Omnibus on AI as a balanced simplification that boosts European competitiveness while preserving fundamental rights and safety.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulatory omnibus: it weakens AI protections, shifts obligations onto workers and citizens, and prioritises corporate convenience over fundamental rights.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising AI omnibus that burdens our SMEs, delays innovation, and hands more power to Brussels bureaucrats — we defend national sovereignty and competitiveness.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising Digital Omnibus: it fails to protect national sovereignty, SMEs, and fundamental rights while expanding Brussels' AI Office powers.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Digital Omnibus on AI: it cuts red tape for SMEs and mid-caps, boosts innovation and AI uptake, and keeps fundamental rights protections — a balanced, pro-growth simplification that Renew Europe supports.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulatory omnibus: it weakens AI oversight, undermines fundamental rights protections, and prioritises corporate convenience over people and planet.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "This Digital Omnibus guts the AI Act's protections for workers, consumers, and fundamental rights — we vote no to deregulation dressed as simplification.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralising, data-processing omnibus that undermines national sovereignty and risks personal data for AI bias correction.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 233,
+   "AGAINST": 326,
+   "ABSTENTION": 78
+  },
+  "counts_before_noise": {
+   "FOR": 242,
+   "AGAINST": 383,
+   "ABSTENTION": 12
+  },
+  "seats": 718,
+  "cast": 637,
+  "votes_cast": 559,
+  "uncounted": 81,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 2,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 23,
+     "AGAINST": 6,
+     "ABSTENTION": 45
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.3918918918918919,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 118,
+     "AGAINST": 29,
+     "ABSTENTION": 18
+    },
+    "did_not_vote": 19,
+    "line": "FOR",
+    "off_line_share": 0.28484848484848485,
+    "big_split": true
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 24,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 1,
+    "line": "AGAINST",
+    "off_line_share": 0.07692307692307693,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 49,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 39,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.025,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 13,
+     "AGAINST": 4,
+     "ABSTENTION": 7
+    },
+    "did_not_vote": 6,
+    "line": "FOR",
+    "off_line_share": 0.4583333333333333,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 72,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 12,
+    "line": "AGAINST",
+    "off_line_share": 0.0136986301369863,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 61,
+     "AGAINST": 1,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 11,
+    "line": "FOR",
+    "off_line_share": 0.07575757575757576,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 15,
+     "AGAINST": 102,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 16,
+    "line": "AGAINST",
+    "off_line_share": 0.15,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -128,
+   "pre_noise_margin": -119,
+   "for": 233,
+   "for_before_noise": 242
+  },
+  "objectives": [
+   {
+    "id": "fixed-dates-hold",
+    "text": "Keep fixed calendar dates for the delayed high-risk rules — stand-alone Annex III systems earlier than embedded Annex I systems — not one flat 2 August 2028 for everything and not a jump back to 2027.",
+    "survives": true
+   },
+   {
+    "id": "ai-office-keeps-the-file",
+    "text": "The AI Office keeps real supervision and enforcement powers over big general-purpose and platform AI — the Article 75 upgrade is not deleted and not watered down to monitoring without enforcement.",
+    "survives": true
+   },
+   {
+    "id": "bias-derogation-usable",
+    "text": "The sensitive-data derogation for bias testing stays usable: strictly necessary and safeguarded, but not barred outright for general-purpose models and not gated behind a synthetic-data-first impossibility test.",
+    "survives": true
+   },
+   {
+    "id": "scope-stays-shut",
+    "text": "The scope of the AI Act is not reopened: no exclusion for intra-group systems, real-world testing stays inside the Regulation, and no clause ordering authorities to interpret it so as to minimise burden.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 233,
+     "short_by": 128
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:42+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

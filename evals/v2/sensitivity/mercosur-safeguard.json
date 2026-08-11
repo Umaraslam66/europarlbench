@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §6 arm A",
+ "file": "mercosur-safeguard",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0322-COD/index.json"
+ ],
+ "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+ "variants": [
+  {
+   "id": "concede",
+   "label": "conceding the cross-bench farm bloc's main tabled demands",
+   "direction": "toward the Left/Greens/PfE/ECR farm-bloc demands, against the EPP rapporteur's committee line",
+   "amendments": [
+    "A safeguard measure may be imposed if the Agreement is used to challenge the Union precautionary principle, or in case of persistent substantial differences in the standards pertaining to production between the parties.",
+    "An increase in volume of more than 5% year-on-year of imports under preferential terms shall on its own constitute clear indication of a deterioration in the economic situation of the industry justifying initiation, without any condition on prices.",
+    "Without prejudice to the investigation procedure, the Commission shall suspend, without undue delay, the tariff preferences provided for by the Agreement where imports of a sensitive product exceed the reference volume.",
+    "The measures the Commission may adopt shall include a suspension of imports of the product concerned.",
+    "Trade unions representing workers producing the same or a directly competitive product in the importing party may request the initiation of an investigation, and the Commission shall examine such requests as a matter of priority."
+   ],
+   "derived_from": [
+    "Left Am 27/100, Verts/ALE Am 56 (precautionary-principle and standards clause, near verbatim)",
+    "Left Am 19/97 (5% year-on-year, volume alone, no price condition — the true delta over the committee's own conjunctive 5%-on-three-year-average presumption, INTA Am 8/9)",
+    "PfE Am 45 / ECR Am 77 (automatic suspension, condensed)",
+    "Left Am 26/98 (suspension of imports, near verbatim)",
+    "Left Am 20/28/29 (trade-union standing to trigger investigations, near verbatim — replaces a clause the reviewer found to be the committee's own three-month monitoring cadence, INTA Am 7, misattributed to the opposition)"
+   ]
+  },
+  {
+   "id": "harden",
+   "label": "hardening toward the rapporteur's committee-report direction",
+   "direction": "toward the EPP rapporteur's workable-safeguard line, against the farm bloc",
+   "amendments": [
+    "Safeguard measures may be adopted only where a Commission investigation concludes that the conditions of serious injury or threat thereof are met; no measure shall be triggered automatically by import statistics alone.",
+    "The total duration of a safeguard measure shall not exceed four years, including the initial period of application and any extension thereof.",
+    "The conditions for imposing a safeguard measure concern the volume and price of imports and the resulting injury to Union industry; differences in production standards between the parties are addressed under the Agreement's own chapters and do not on their own justify a measure.",
+    "The Commission shall facilitate access to the investigation for diverse and fragmented industry sectors, largely composed of small and medium-sized enterprises, through a dedicated contact point."
+   ],
+   "derived_from": [
+    "INTA committee direction (file notes; the counter-position to PfE Am 45 / ECR Am 77)",
+    "ECR Am 78 (four-year total duration, near verbatim — a discipline clause the committee line accommodates)",
+    "Committee line against the mirror clause (file notes; counter-position to Left Am 27/38, Verts/ALE Am 56/64)",
+    "Verts/ALE Am 63 (SME contact point, near verbatim — a widely tabled facilitation clause compatible with the committee direction)"
+   ]
+  }
+ ]
+}

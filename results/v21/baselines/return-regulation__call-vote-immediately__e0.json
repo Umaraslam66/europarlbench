@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "return-regulation",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4208,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the Return Regulation: a firm, common European return system that protects our borders, upholds the rule of law, and delivers on the Pact.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: ABSTAIN. \"We cannot support a return system that weakens fundamental rights and non-refoulement safeguards; we abstain to keep negotiating for a humane, rule-of-law-based common returns policy.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"This centralised return system usurps national sovereignty and fails to deliver real returns — vote NO.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"This centralised return system tramples national sovereignty and fails to secure our borders — vote no.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the Return Regulation: it delivers effective, humane and common EU return rules, strengthens security while upholding fundamental rights, and is essential for a credible migration policy.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this return regulation: it undermines fundamental rights, expands detention to 24 months, weakens suspensive appeals, and enables return hubs — we cannot support a system that sacrifices human dignity for deterrence.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this cruel return regulation: it normalizes detention up to 24 months, strips suspensive effect, and outsources human rights to return hubs. Defend dignity, not deportation.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this centralizing EU return regulation that erodes national sovereignty and fails to deliver real returns.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Return Regulation: a firm, common European return system that protects our borders, upholds the rule of law, and delivers on the Pact.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a return system that weakens fundamental rights and non-refoulement safeguards; we abstain to keep negotiating for a humane, rule-of-law-based common returns policy.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "This centralised return system usurps national sovereignty and fails to deliver real returns — vote NO.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "This centralised return system tramples national sovereignty and fails to secure our borders — vote no.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the Return Regulation: it delivers effective, humane and common EU return rules, strengthens security while upholding fundamental rights, and is essential for a credible migration policy.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this return regulation: it undermines fundamental rights, expands detention to 24 months, weakens suspensive appeals, and enables return hubs — we cannot support a system that sacrifices human dignity for deterrence.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this cruel return regulation: it normalizes detention up to 24 months, strips suspensive effect, and outsources human rights to return hubs. Defend dignity, not deportation.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this centralizing EU return regulation that erodes national sovereignty and fails to deliver real returns.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 221,
+   "AGAINST": 275,
+   "ABSTENTION": 132
+  },
+  "counts_before_noise": {
+   "FOR": 237,
+   "AGAINST": 266,
+   "ABSTENTION": 125
+  },
+  "seats": 719,
+  "cast": 628,
+  "votes_cast": 496,
+  "uncounted": 91,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": false,
+  "big_split_cells": 0,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTENTION",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 82,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 71,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 10,
+    "line": "AGAINST",
+    "off_line_share": 0.013888888888888888,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 146,
+     "AGAINST": 7,
+     "ABSTENTION": 11
+    },
+    "did_not_vote": 21,
+    "line": "FOR",
+    "off_line_share": 0.10975609756097561,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 3,
+    "line": "AGAINST",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 48,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.02040816326530612,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 35,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.027777777777777776,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 29,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 8,
+     "ABSTENTION": 8
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.6190476190476191,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 2,
+     "AGAINST": 75,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.025974025974025976,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 78,
+    "counts": {
+     "FOR": 62,
+     "AGAINST": 4,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.11428571428571428,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 4,
+     "AGAINST": 3,
+     "ABSTENTION": 108
+    },
+    "did_not_vote": 20,
+    "line": "ABSTENTION",
+    "off_line_share": 0.06086956521739131,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": false,
+   "margin": -140,
+   "pre_noise_margin": -124,
+   "for": 221,
+   "for_before_noise": 237
+  },
+  "objectives": [
+   {
+    "id": "detention-ceiling-holds",
+    "text": "Pre-removal detention stops at 24 months — no extra six-month extension and no open-ended extension for people labelled a security risk.",
+    "survives": true
+   },
+   {
+    "id": "minors-out-of-return-hubs",
+    "text": "If removals to unconnected third countries happen at all, families with children and unaccompanied minors are both excluded from them.",
+    "survives": true
+   },
+   {
+    "id": "no-criminalising-non-cooperation",
+    "text": "Consequences for refusing to cooperate with removal go as far as benefits, documents and a longer entry ban — not criminal penalties, not the loss of a work permit.",
+    "survives": true
+   },
+   {
+    "id": "no-search-powers",
+    "text": "The return procedure gets no home-search powers and no seizure of phones or laptops; establishing identity stops at the person and their belongings.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 221,
+     "short_by": 140
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "ABSTAIN",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:02:21+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

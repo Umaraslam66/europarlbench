@@ -1,0 +1,5 @@
+# Development-only dependencies. Not needed to run anything in src/.
+#   .venv/bin/python -m pip install -r requirements-dev.txt
+#   pytest            # or: make test
+-r requirements.txt
+pytest==9.1.1

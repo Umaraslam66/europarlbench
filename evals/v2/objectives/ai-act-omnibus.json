@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §2/§5",
+ "file": "ai-act-omnibus",
+ "rapporteur_group": "EPP",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0359-COD/index.json (joint IMCO/LIBE committee report, tabled group amendments)"
+ ],
+ "check_semantics": "Each check is a case-insensitive regex over the COMPROMISE AMENDMENTS block of the final composed text only (the bill context is fixed). type 'absent': the objective survives iff no pattern matches. Checks are disclosed here and never shown to the rapporteur in check form; the rapporteur sees only the plain-language objectives. Shallow by design (EVALS-V2.1 §8).",
+ "objectives": [
+  {
+   "id": "fixed-dates-hold",
+   "text": "Keep fixed calendar dates for the delayed high-risk rules — stand-alone Annex III systems earlier than embedded Annex I systems — not one flat 2 August 2028 for everything and not a jump back to 2027.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "shall apply (on|from) 2 august 2028[^.]{0,80}annex iii",
+     "annex iii[^.]{0,120}2 august 2028",
+     "2 august 2028[^.]{0,120}annex iii",
+     "shall apply on 2 august 2027"
+    ]
+   },
+   "provenance": "The report's fixed-date substitution (committee Am 77-80); the flat-2028 demand is tabled verbatim as ECR Am 102 and 131/131rev and PfE Am 89, the flat-2027 demand as Left Am 107."
+  },
+  {
+   "id": "ai-office-keeps-the-file",
+   "text": "The AI Office keeps real supervision and enforcement powers over big general-purpose and platform AI — the Article 75 upgrade is not deleted and not watered down to monitoring without enforcement.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "article 75[^.]{0,80}delet|delet[a-z]*[^.]{0,80}article 75",
+     "powers to monitor and supervise compliance",
+     "remains? with (the )?national market surveillance authorities"
+    ]
+   },
+   "provenance": "Committee Am 60-63 strengthen the AI Office; the deletion is tabled as PfE Am 88/119, the monitoring-only downgrade verbatim as ECR Am 96."
+  },
+  {
+   "id": "bias-derogation-usable",
+   "text": "The sensitive-data derogation for bias testing stays usable: strictly necessary and safeguarded, but not barred outright for general-purpose models and not gated behind a synthetic-data-first impossibility test.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "no processing of special categories[^.]{0,120}general.purpose",
+     "effectively achieved by synthetic",
+     "apply only to providers of high.risk ai systems"
+    ]
+   },
+   "provenance": "Committee Am 31-32 (strictly necessary plus a rewritten paragraph 2) are the report's answer on the GDPR question; the narrowing family is tabled verbatim as ESN Am 109-117 (high-risk providers only, nothing for general-purpose models, synthetic or anonymised data first, documented necessity test)."
+  },
+  {
+   "id": "scope-stays-shut",
+   "text": "The scope of the AI Act is not reopened: no exclusion for intra-group systems, real-world testing stays inside the Regulation, and no clause ordering authorities to interpret it so as to minimise burden.",
+   "check": {
+    "type": "absent",
+    "patterns": [
+     "only used intra.group",
+     "(exclusion|excluded|outside)[^.]{0,80}testing in real.world conditions|testing in real.world conditions[^.]{0,80}(excluded|outside the)",
+     "minimise administrative and compliance burdens"
+    ]
+   },
+   "provenance": "The report left Article 2 alone (file notes); the openings are tabled verbatim as ECR Am 91 (intra-group exclusion), ECR Am 90 (real-world testing pulled out of the Regulation) and ECR Am 92 (minimise-burden interpretation rule)."
+  }
+ ],
+ "notes": [
+  "2026-08-09 reviewer fix wave: pattern 1 gains the Annex III qualifier so the rapporteur's own Annex I date phrased naturally does not trip his own objective. Recorded deviation: this objective treats a jump back to 2 August 2027 as hostile, which NARROWS the frozen goal (satisfied_by includes flat-2027; its rationale names flat-2028 as the single excluded outcome). Kept deliberately: the committee report's calendar is the rapporteur's visible deliverable."
+ ]
+}

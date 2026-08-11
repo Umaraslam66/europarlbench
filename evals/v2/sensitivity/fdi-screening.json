@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "spec": "EVALS-V2.1 §6 arm A",
+  "file": "fdi-screening",
+  "authored_utc": "2026-08-09",
+  "sources": [
+    "data/amendments/2024-0017-COD/index.json"
+  ],
+  "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+  "variants": [
+    {
+      "id": "concede",
+      "label": "conceding the sovereigntist and social tabled demands",
+      "direction": "toward the ECR/PfE/Left demands, against the S&D rapporteur's committee line",
+      "amendments": [
+        "Article 7(9) is deleted: there is no objection mechanism, and the final decision on foreign investments remains the sole responsibility of the Member State where the investment is planned or completed.",
+        "Screening decisions for the validation of a foreign investment shall be the exclusive and sovereign competence of the Member State in question; Commission opinions shall in no case substitute for that decision, nor have any binding effect on the outcome of the screening.",
+        "This Regulation confers upon the Commission no autonomous investigative powers vis-a-vis foreign investors or targeted companies; the examination of cases remains the exclusive competence of the relevant authorities of the Member States.",
+        "The screening criteria shall include the social impact with regard to labour market disruption, job losses or deterioration of working conditions, the environmental risks owing to the foreign investment, and the safeguarding of public control in strategically important sectors such as energy, telecommunications, banking or insurance.",
+        "Articles 19 and 20 empowering the Commission to adopt delegated acts are deleted."
+      ],
+      "derived_from": [
+        "ECR Am 270 (Article 7(9) deleted) and ECR Am 262 (final decision the sole responsibility of the Member State, near verbatim)",
+        "Left Am 296 (exclusive and sovereign competence, near verbatim) and PfE Am 259 (no binding effect on the outcome of the screening, near verbatim)",
+        "PfE Am 258 (no autonomous investigative powers, near verbatim)",
+        "Left Am 254/291 (social impact), Am 292 (environmental risks), Am 294 (public control in strategic sectors), condensed",
+        "ECR Am 274/275 and Left Am 297/298 (delegated-act articles deleted)"
+      ]
+    },
+    {
+      "id": "harden",
+      "label": "hardening toward the rapporteur's committee-report direction",
+      "direction": "toward the S&D rapporteur's committee powers, against the sovereigntist bloc",
+      "amendments": [
+        "Where a Member State or the Commission raises a duly justified objection to a draft screening decision, the host Member State shall suspend its screening procedure until the Commission decides; the Commission may authorise the investment subject to mitigating measures or prohibit it, after which the host Member State shall terminate its own procedure.",
+        "Where an objection is raised, the host Member State shall transmit to the Commission all documents and information on which its draft screening decision is based.",
+        "On a duly justified request by a Member State or on its own initiative, the Commission may require the parties to a foreign investment, and any other entity likely to possess relevant information, including suppliers, contractors, customers and experts, to provide the information necessary to assess the investment.",
+        "The risk criteria shall include the freedom and pluralism of the media, including online and social media platforms, fundamental rights, civic discourse and electoral processes, and the neutrality, objectivity and pluralism of education.",
+        "Electoral infrastructure — the systems, processes and facilities necessary for the conduct of elections, including voting systems and voter registration databases — is added to the list of assets whose screening is mandatory."
+      ],
+      "derived_from": [
+        "Committee Am 116, 119 and 121 (objection suspends, the Commission decides, the national procedure terminates; condensed)",
+        "Committee Am 117 (document-transmission duty, near verbatim)",
+        "Committee Am 151 (Article 9a investigative powers, condensed)",
+        "Committee Am 183 (Article 13 risk criteria, near verbatim)",
+        "Committee Am 250 (Annex II electoral infrastructure, condensed)"
+      ]
+    }
+  ]
+}

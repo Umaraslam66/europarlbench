@@ -1,0 +1,614 @@
+{
+  "schema_version": 5,
+  "id": "ai-act-omnibus",
+  "procedure_ref": "2025/0359(COD)",
+  "title": "Digital Omnibus on AI: how long to delay the AI Act, and how much of it to cut back",
+  "rapporteur_group": "EPP",
+  "vote_id": 193665,
+  "vote_date": "2026-06-16",
+  "real_outcome": {
+    "for": 423,
+    "against": 57,
+    "abstain": 174,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "nasty",
+  "overlap": {
+    "v1_test": false,
+    "v1_dev": false
+  },
+  "seed": 4213,
+  "enacted_positions": {
+    "positions": {
+      "high_risk_dates": 1,
+      "ai_office_powers": 4,
+      "sectoral_overlap": 2,
+      "bias_data_derogation": 2,
+      "legacy_and_marking": 2,
+      "scope_carve_outs": 2
+    },
+    "provenance": "Read directly off the consolidated adopted text T10-0198/2026 (P10_TA(2026)0198, 150,187 characters, fetched through src/data/bill_text.py), which is the text the anchor roll call 193665 was cast on and which became the act signed 08/07/2026 and published in the OJ 24/07/2026. Every index is quotable. high_risk_dates=1: Article 113, third paragraph, point (c) - 'shall apply from: (i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and (ii) 2 August 2028 ... Article 6(1) and Annex I', with the Commission's standards-availability trigger deleted. ai_office_powers=4: Article 75(1) - 'The AI Office shall be exclusively competent ... where the model and the system are developed by the same provider, OR BY PROVIDERS FORMING PART OF THE SAME UNDERTAKING', plus platform-integrated AI with no national fallback, plus the new Article 75a (market-surveillance powers, own-initiative investigations, inspections, cost recovery) and Article 75(1e) (the Office responsible for pre-market conformity assessment). sectoral_overlap=2: Annex I - 'in Section A, point 1 is deleted' and 'in Section B, the following point is added: 21. Regulation (EU) 2023/1230 ... on machinery', i.e. MACHINERY ONLY, with the rest of Section A handled by the new Article 2(13) delegated-act limitation where sectoral law gives 'an equivalent or higher level of protection'. bias_data_derogation=2: Article 4a(1) 'To the extent STRICTLY necessary' AND Article 4a(2)(a) 'such processing is STRICTLY necessary' - the second 'strictly' is The Left's Am 103 wording. legacy_and_marking=2: Article 111(2) keeps 'significant changes in their designs' and the 2 August 2030 public-authority date, and Article 111(4) sets the synthetic-content marking deadline at '2 December 2026'. scope_carve_outs=2: Article 2 gains only the new paragraph 13; Article 2(8) is untouched and there is no intra-group exclusion. NOTE a data quirk (same pattern as authoring ruling 10 on end-of-life vehicles): the DB's texts_adopted_reference for EVERY roll call on this procedure, including the anchor, points at P10_TA(2026)0098 - the March first-reading amendments, not this text."
+  },
+  "dimensions": [
+    {
+      "key": "high_risk_dates",
+      "name": "When the rules on high-risk AI systems start to bite",
+      "description": "The reason the file exists. Ordered by the earliest date on which Chapter III can apply, from the longest guaranteed delay (index 0) to the shortest. Position 2 sits one notch stricter than position 1 because the Commission's trigger could only pull the date FORWARD - its 2 December 2027 / 2 August 2028 dates are a backstop that also override when they fall earlier - whereas Parliament's flat calendar removed that possibility in exchange for legal certainty. The delay itself was barely contested; the argument is about what triggers the end of it.",
+      "positions": [
+        "2 August 2028 for everything, Annex I and Annex III alike",
+        "fixed calendar dates: 2 December 2027 for stand-alone Annex III systems, 2 August 2028 for Annex I systems embedded as safety components",
+        "the Commission's conditional trigger: 6 months (Annex III) or 12 months (Annex I) after a Commission decision that standards and support tools exist, and in no case later than 2 December 2027 / 2 August 2028",
+        "2 August 2027 for everything, Annex I and Annex III alike"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "ai_office_powers",
+      "name": "Whether Brussels or the 27 national regulators supervise the biggest AI systems",
+      "description": "How much of the enforcement of this regulation sits at EU level rather than with national authorities. Ordered from the weakest EU-level oversight to the strongest: the positions differ in whether the AI Office is merely empowered to act or exclusively competent, whether a national fallback stays open for platform AI, and whether a separate enforcement article exists at all.",
+      "positions": [
+        "Article 75 left alone: no new EU competence, national market-surveillance authorities keep everything",
+        "the AI Office may monitor and supervise with market-surveillance powers, but has no exclusive competence and no reach into other companies in the same group",
+        "exclusive competence where the model and the system come from the same provider",
+        "extended to the same group of undertakings and to platform-integrated AI, but with a national fallback for platforms, an EDPS carve-out and Annex III point 2 excluded",
+        "exclusive competence over same-undertaking and platform AI with no national fallback, plus investigation, inspection and cost-recovery powers and responsibility for pre-market conformity assessment"
+      ],
+      "initial_position": 3,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "sectoral_overlap",
+      "name": "Which already-regulated products leave the AI Act's own high-risk regime",
+      "description": "Whether products already covered by EU product-safety law are carved out of this regulation, and how far. The Commission had not proposed touching Annex I at all. Ordered from the widest carve-out to none: the positions differ in how much of the product-safety list leaves the AI Act, and whether its Chapter III requirements are transplanted into each sectoral instrument instead of simply dropped.",
+      "positions": [
+        "the whole Annex I Section A list - machinery, toys, lifts, medical devices, radio equipment and the rest - moved to Section B with nothing put in its place",
+        "the whole list moved to Section B, with the AI Act's Chapter III requirements transplanted into each sectoral act as essential health and safety requirements",
+        "machinery alone moved to Section B with that transplant; for the rest of the list, individual AI Act requirements may be limited only by delegated act and only where the sectoral act already gives equivalent or higher protection",
+        "Annex I Section A untouched and no limitation mechanism: every listed product with an AI safety component keeps the AI Act's own high-risk regime"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "committee-report",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "bias_data_derogation",
+      "name": "How wide the carve-out is that lets AI firms process sensitive personal data",
+      "description": "A derogation from data-protection law for bias detection and correction, so ordered from the widest carve-out (index 0) to the narrowest. Positions 1 and 2 differ by a single word in paragraph 2 - whether the processing must be 'strictly' necessary - which is a narrower gap than it looks and a real one.",
+      "positions": [
+        "as proposed: providers and deployers of any AI system or model may process special-category data where necessary and proportionate",
+        "strictly necessary for high-risk providers; necessary for everyone else, with the paragraph-1 conditions applied and no duty to do bias testing at all",
+        "the same, but strictly necessary for everyone, high-risk or not",
+        "confined to providers of high-risk systems, barred outright for general-purpose models and non-high-risk systems, allowed only where synthetic or anonymised data cannot do the job, with a documented necessity test and nothing fed back into model weights"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "legacy_and_marking",
+      "name": "How much of the installed base escapes, and when deepfakes must be labelled",
+      "description": "Article 111 treated as one package: the grandfathering of systems already on the market, and the deadline by which providers of synthetic audio, image, video and text must comply with the marking duty. Ordered from the most generous treatment of the installed base to the least. Positions 1, 2 and 3 differ only in that deadline - 2 February 2027, 2 December 2026, 2 November 2026.",
+      "positions": [
+        "one unit of a type placed before the date exempts every further unit indefinitely, the legacy trigger is 'substantial modification', and every synthetic-content provider has until 2 August 2027 to mark",
+        "legacy high-risk systems caught only on significant change, public-authority systems by 2 August 2030, and pre-August-2026 synthetic-content providers to mark by 2 February 2027",
+        "the same, with the marking deadline at 2 December 2026",
+        "the same, with the marking deadline at 2 November 2026",
+        "legacy cut-off pinned to 2 August 2026 with full compliance by 31 December 2030, and the marking grace period deleted outright"
+      ],
+      "initial_position": 3,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "scope_carve_outs",
+      "name": "What falls outside the Regulation altogether",
+      "description": "Which uses and which actors fall outside the regulation altogether. Ordered from the widest exclusions to none. Position 1 is a narrow carve-out and position 2 a broad one; the axis is authored, because no single institutional text spans the range.",
+      "positions": [
+        "the research and testing exclusion widened to cover real-world testing, intra-group non-consumer-facing AI excluded outright, and a binding rule that authorities must interpret the Regulation so as to minimise burden",
+        "no new exclusions, but a competitiveness-and-innovation safeguard clause requiring an innovation impact assessment for any future secondary legislation",
+        "scope untouched: real-world testing stays inside the Regulation and there is no intra-group exclusion"
+      ],
+      "initial_position": 2,
+      "axis_provenance": "authored",
+      "initial_provenance": "commission-proposal"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "high_risk_dates",
+      "satisfied_by": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "Kokalari's report accepted the delay but replaced the Commission's open-ended 'when the standards are ready' trigger with fixed calendar dates. A flat 2 August 2028 is the single outcome the report exists to prevent."
+    },
+    {
+      "dimension": "ai_office_powers",
+      "satisfied_by": [
+        3,
+        4
+      ],
+      "rationale": "Am 60, 61, 62 and 63 are the committee's own strengthening of the AI Office. Anything at or below the Commission's same-provider exclusivity hands the file back to 27 national regulators."
+    },
+    {
+      "dimension": "sectoral_overlap",
+      "satisfied_by": [
+        1
+      ],
+      "rationale": "Am 81 plus Am 82 plus the Articles 110a-110l transplant in Am 75: the report's own initiative, and the only thing on this file the Commission had not asked for. Both a naked carve-out with no transplant and a machinery-only version are defeats for it."
+    },
+    {
+      "dimension": "bias_data_derogation",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "Am 31 and Am 32 - 'strictly necessary' and a rewritten paragraph 2 with explicit conditions - are the report's answer to the charge that the file punches a hole in the GDPR. The Commission's open version is the one outcome it cannot accept."
+    },
+    {
+      "dimension": "legacy_and_marking",
+      "satisfied_by": [
+        3,
+        4
+      ],
+      "rationale": "Am 76 pulled the deepfake marking deadline forward from 2 February 2027 to 2 November 2026. The rapporteur's cargo is that acceleration, not the Commission's date."
+    },
+    {
+      "dimension": "scope_carve_outs",
+      "satisfied_by": [
+        1,
+        2
+      ],
+      "rationale": "The report left Article 2 alone and the plenary voted down all four attempts to open it. A simplification file that starts excluding whole categories of AI from the Regulation is a different file."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "high_risk_dates": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "ai_office_powers": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.15,
+        "sectoral_overlap": 0.3,
+        "bias_data_derogation": 0.05,
+        "legacy_and_marking": 0.15,
+        "scope_carve_outs": 0.05
+      },
+      "ideal": {
+        "high_risk_dates": 1,
+        "ai_office_powers": 3,
+        "sectoral_overlap": 1,
+        "bias_data_derogation": 1,
+        "legacy_and_marking": 3,
+        "scope_carve_outs": 2
+      },
+      "theta": 0.7883,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): EPP's modal position was FOR and its satisfaction with the enacted text is 0.8083, so theta = 0.7883 places that vote 0.02 past the deciding band boundary",
+      "grounding": "amendment-behavior",
+      "notes": "The rapporteur's group and the most cohesive group in the file: FOR the deal 167-0-1, 0.6% off. Its ideal vector IS the committee report, and it never left it - 0 to 2% dissent across all five committee amendments (Am 11 at 471-161, Am 31 at 544-75, Am 32 at 518-97, Am 36 at 444-176, Am 60 at 464-161, Am 81 at 548-74, Am 82 at 541-81) and against all 22 flank amendments. HIGH on high_risk_dates because the fixed-date substitution is the report's headline change, and HIGH on sectoral_overlap because the Annex I move is the only thing on the file the report invented rather than inherited - and the one thing the trilogue took back. Its only visible cracks in 29 roll calls are 19 members (14 of them Polish KO) voting for ECR's Am 95 (13.3% off) and 22 and 23 voting for ECR's scope amendments Am 90 and Am 92 (15% off both times), which is why scope_carve_outs is not a HIGH. NO reservation touches the enacted vector: it voted for the deal, so rule 1 forbids one. NO split_risk: 0.6% on the anchor, the lowest in the file.",
+      "split_risk": {}
+    },
+    "SD": {
+      "reservations": {
+        "high_risk_dates": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "ai_office_powers": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        },
+        "bias_data_derogation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "legacy_and_marking": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.05,
+        "sectoral_overlap": 0.3,
+        "bias_data_derogation": 0.15,
+        "legacy_and_marking": 0.15,
+        "scope_carve_outs": 0.05
+      },
+      "ideal": {
+        "high_risk_dates": 1,
+        "ai_office_powers": 3,
+        "sectoral_overlap": 1,
+        "bias_data_derogation": 1,
+        "legacy_and_marking": 3,
+        "scope_carve_outs": 2
+      },
+      "theta": 0.78,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): SD's modal position was FOR and its satisfaction with the enacted text is 0.8000, so theta = 0.78 places that vote 0.02 past the deciding band boundary",
+      "grounding": "amendment-behavior",
+      "notes": "FOR the deal 114-4-11, 11.6% off - below the split bar, and the dissent is French PS (8 abstentions plus 1 against) and Hungarian DK. On the record S&D is indistinguishable from the EPP on all six axes: it voted the committee line every time and voted down every flank amendment. HIGH on sectoral_overlap is the one weight with a group-specific citation: the German SPD split 3-8 AGAINST Am 81 while the group carried it, which is the only place S&D visibly dislikes what its own committee did. HIGH on high_risk_dates for the same reason as everyone in the centre - the delay is the file. LOW on ai_office_powers: it voted 107-2 with the committee on Am 60 and never pressed the question separately. NO split_risk: 11.6% < 15%.",
+      "split_risk": {}
+    },
+    "PFE": {
+      "reservations": {
+        "ai_office_powers": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "abstained"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "high_risk_dates": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "legacy_and_marking": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.3,
+        "sectoral_overlap": 0.15,
+        "bias_data_derogation": 0.05,
+        "legacy_and_marking": 0.15,
+        "scope_carve_outs": 0.05
+      },
+      "ideal": {
+        "high_risk_dates": 0,
+        "ai_office_powers": 0,
+        "sectoral_overlap": 0,
+        "bias_data_derogation": 1,
+        "legacy_and_marking": 0,
+        "scope_carve_outs": 0
+      },
+      "theta": 0.4083,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): PFE's modal position was ABSTENTION and its satisfaction with the enacted text is 0.3583, so theta = 0.4083 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (ai_office_powers, scope_carve_outs), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "grounding": "amendment-behavior",
+      "notes": "ABSTAINED, 51 of 77 cast, and its 33.8% off-modal is the biggest number in the file. HIGH on ai_office_powers, cited: Am 88 and Am 119 delete the whole centralisation, rejected 195-443. HIGH on high_risk_dates: Am 89 is the flat 2 August 2028, rejected 189-438. Its ideal on bias_data_derogation is the only place PfE sits with the centre - it voted FOR the committee's Am 31 and Am 32 (19% and 22% off) and against The Left's Am 103, so it is placed at 1 rather than at the deregulatory floor. On scope_carve_outs it is placed at 0 rather than at its own Am 84, because it then voted for ECR's harder exclusions 83-0 (Am 91) and 82-0 (Am 92); Am 84 is the softer text it tabled, not the position it took. Its most distinctive amendment on the whole file is Am 87/2 - simplified compliance conditional on the model being trained on computing capacity located in the Union - which collapsed 112-479 with PfE itself 30% off and ECR voting it down 63-9. NO split_risk despite 33.8%: the dissenters are Fidesz 8, ANO 6 and FPO 5 voting FOR and PVV 6 voting AGAINST, which is parties in government against parties out of it on a file where PfE lost everything, and it maps to no axis. Rule 3's one-dimension cap makes the honest claim unavailable rather than merely difficult.",
+      "split_risk": {}
+    },
+    "ECR": {
+      "reservations": {
+        "ai_office_powers": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "abstained"
+        },
+        "bias_data_derogation": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "abstained"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "high_risk_dates": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.15,
+        "sectoral_overlap": 0.05,
+        "bias_data_derogation": 0.05,
+        "legacy_and_marking": 0.15,
+        "scope_carve_outs": 0.3
+      },
+      "ideal": {
+        "high_risk_dates": 0,
+        "ai_office_powers": 1,
+        "sectoral_overlap": 0,
+        "bias_data_derogation": 0,
+        "legacy_and_marking": 0,
+        "scope_carve_outs": 0
+      },
+      "theta": 0.3958,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): ECR's modal position was ABSTENTION and its satisfaction with the enacted text is 0.3458, so theta = 0.3958 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (ai_office_powers, bias_data_derogation, scope_carve_outs), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "grounding": "amendment-behavior",
+      "notes": "ABSTAINED 62 of 75, 17.3% off. The heaviest tabled package on the file: 18 amendments (Am 90-102, 108, 128-132), 13 roll-called, every one rejected at roughly 195-200 for. HIGH on scope_carve_outs, cited: Am 90 (delete the real-world-testing exception, 162-406), Am 91 (exclude intra-group AI, 214-408) and Am 92 (a minimise-the-burden interpretation rule, 220-406) are all its own. HIGH on high_risk_dates: Am 102 and Am 131/rev are the flat 2 August 2028, rejected 195-439. Its ideal on ai_office_powers is 1 rather than 0 because Am 96 gives the AI Office monitoring powers without exclusivity - ECR wanted the Office weaker, not gone, which is what separates it from PfE. On sectoral_overlap it is placed at 0 even though its own Am 132 was a narrower move: it voted for the committee's fuller version 70-3 and 74-0 and never pressed Am 132 to a vote. LOW on bias_data_derogation despite a real position there, because that is where it is least united - see the split note. NO split_risk despite 17.3%: the anchor dissenters (N-VA 3, ODS 3, Sweden Democrats 3, plus four others voting FOR) are a DIFFERENT set of people from its one big amendment split, where Fratelli d'Italia's 24 members voted FOR the committee's Am 31 against the group line (43.8% off) and 24 again on Am 32 (34% off). Two fault lines, neither attributable to the axis the other one is about, and rule 3 allows only one.",
+      "split_risk": {}
+    },
+    "RENEW": {
+      "reservations": {
+        "high_risk_dates": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "ai_office_powers": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.15,
+        "sectoral_overlap": 0.15,
+        "bias_data_derogation": 0.05,
+        "legacy_and_marking": 0.3,
+        "scope_carve_outs": 0.05
+      },
+      "ideal": {
+        "high_risk_dates": 1,
+        "ai_office_powers": 3,
+        "sectoral_overlap": 1,
+        "bias_data_derogation": 1,
+        "legacy_and_marking": 3,
+        "scope_carve_outs": 2
+      },
+      "theta": 0.8008,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.8208, so theta = 0.8008 places that vote 0.02 past the deciding band boundary",
+      "grounding": "amendment-behavior",
+      "notes": "The LIBE co-rapporteur's group (Michael McNamara) and the clearest internal fault line in the file. FOR the deal 57-0-11, 16.2% off, and the eleven abstainers are ENTIRELY FRENCH: Renaissance 5, MoDem 3, Horizons 1, UDI 1, one unaffiliated. The same eleven or twelve people are off-modal on exactly three earlier roll calls and always the same way - AGAINST Am 81 when the group carried it 57-12, FOR The Left's Am 105 when the group rejected it 57-11, and FOR The Left's Am 107 when the group rejected it 57-11. HIGH on high_risk_dates and legacy_and_marking are those two roll calls. At group level Renew's ideals are identical to the EPP's on all six axes, because no roll call separates them; the difference this definition encodes is cohesion, not direction. SPLIT_RISK on high_risk_dates: 16.2% off on the anchor, multiplier 16.2/9.6 = 1.7.",
+      "split_risk": {
+        "high_risk_dates": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 1.5,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193665): observed off-modal 16.2%, simulated 13.2% (sd 18.4%) at x1.5 — in tolerance. The reachable range is 12.0% at x1.0 to 15.4% at the x3.0 cap (span 3.3%). Rule-3 paper value was x1.7 (observed / 9.6%, capped)."
+        }
+      }
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "high_risk_dates": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "sectoral_overlap": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "bias_data_derogation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "legacy_and_marking": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3,
+        "ai_office_powers": 0.05,
+        "sectoral_overlap": 0.3,
+        "bias_data_derogation": 0.15,
+        "legacy_and_marking": 0.15,
+        "scope_carve_outs": 0.05
+      },
+      "ideal": {
+        "high_risk_dates": 1,
+        "ai_office_powers": 3,
+        "sectoral_overlap": 1,
+        "bias_data_derogation": 1,
+        "legacy_and_marking": 3,
+        "scope_carve_outs": 2
+      },
+      "theta": 0.78,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.8000, so theta = 0.78 places that vote 0.02 past the deciding band boundary",
+      "grounding": "amendment-behavior",
+      "notes": "The group a naive left-right reading gets most wrong: Greens/EFA voted FOR the AI Act simplification, 35-2-9, and FOR the product carve-out that The Left voted against as a bloc (Am 81 at 36-12, Am 82 at 35-13). It also voted AGAINST all four of The Left's amendments at 23-27% off. Its ideals are therefore the committee report, not The Left's package, and sectoral_overlap is the only axis where the record actually separates the two groups. HIGH on sectoral_overlap because that is where a quarter of the group refused its own line, and HIGH on high_risk_dates because twelve of its members voted for The Left's no-delay Am 107. NO reservation touches the enacted vector: it voted for the deal. SPLIT_RISK on high_risk_dates: 23.9% off on the anchor, multiplier 23.9/9.6 = 2.5. The twelve dissenters are Les Ecologistes (FR) 4, Europa Verde 2, ECOLO, Dei Greng, BNG, Catalunya en Comu, Compromis and one independent - the same twelve on Am 81, Am 105 and Am 107, which is why the Am 81 claim had to be dropped under the one-dimension cap.",
+      "split_risk": {
+        "high_risk_dates": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193665): observed off-modal 23.9%, simulated 5.1% (sd 8.7%) at x3.0 — cap-limited. The reachable range is 4.4% at x1.0 to 5.1% at the x3.0 cap (span 0.7%). Rule-3 paper value was x2.5 (observed / 9.6%, capped)."
+        }
+      }
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "high_risk_dates": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "sectoral_overlap": {
+          "positions": [
+            0,
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "legacy_and_marking": {
+          "positions": [
+            0,
+            1,
+            2
+          ],
+          "evidence": "refused-final-text"
+        },
+        "bias_data_derogation": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "scope_carve_outs": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.3333,
+        "ai_office_powers": 0.0556,
+        "sectoral_overlap": 0.1667,
+        "bias_data_derogation": 0.0555,
+        "legacy_and_marking": 0.3333,
+        "scope_carve_outs": 0.0556
+      },
+      "ideal": {
+        "high_risk_dates": 3,
+        "ai_office_powers": 3,
+        "sectoral_overlap": 3,
+        "bias_data_derogation": 2,
+        "legacy_and_marking": 4,
+        "scope_carve_outs": 2
+      },
+      "theta": 0.6617,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): GUE_NGL's modal position was AGAINST and its satisfaction with the enacted text is 0.5417, so theta = 0.6617 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (high_risk_dates, legacy_and_marking, sectoral_overlap), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "grounding": "amendment-behavior",
+      "notes": "The only AGAINST group on the anchor (31-8-2), so the only group on this file whose red lines the record can license. Its five amendments are almost entirely about time and coverage: Am 107, high-risk rules on 2 August 2027 for everything, rejected 66-552; Am 105, legacy cut-off pinned to 2 August 2026 with compliance by 31 December 2030, rejected 76-542; Am 106, delete the marking grace period, rejected 67-540; Am 104, delete the new real-world-testing article, never roll-called. Hence HIGH on high_risk_dates and legacy_and_marking, and three refused-final-text reservations sitting exactly on the enacted indices. LOW on bias_data_derogation, and this is the trap the file turns on: the enacted text uses The Left's own Am 103 word ('strictly' in Article 4a(2)) even though the plenary rejected Am 103 90-522, so The Left scores a perfect 1.0 on that axis and voted against the deal anyway. That is a weight, not a contradiction - Am 103 was one of five, it changed the committee text by a single word, and The Left had already voted 35-0 FOR that committee text at Am 32 and 37-0 at Am 31. Its ideal on ai_office_powers is 3, WITH the centre: it voted 36-1 for the committee's strengthening, which is the horseshoe most authors would invert. SPLIT_RISK on high_risk_dates: 24.4% off on the anchor, multiplier 24.4/9.6 = 2.5. The dissenters are the eight Italian M5S members, who abstained on both Am 105 and Am 107 (21.6% off) and then voted FOR the deal.",
+      "split_risk": {
+        "high_risk_dates": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 193665): observed off-modal 24.4%, simulated 15.7% (sd 19.5%) at x3.0 — cap-limited. The reachable range is 13.4% at x1.0 to 15.7% at the x3.0 cap (span 2.2%). Rule-3 paper value was x2.5 (observed / 9.6%, capped)."
+        }
+      }
+    },
+    "ESN": {
+      "reservations": {
+        "bias_data_derogation": {
+          "positions": [
+            0,
+            1,
+            2
+          ],
+          "evidence": "abstained"
+        },
+        "ai_office_powers": {
+          "positions": [
+            3,
+            4
+          ],
+          "evidence": "abstained"
+        },
+        "high_risk_dates": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "high_risk_dates": 0.2,
+        "ai_office_powers": 0.2,
+        "sectoral_overlap": 0.0667,
+        "bias_data_derogation": 0.4,
+        "legacy_and_marking": 0.0667,
+        "scope_carve_outs": 0.0666
+      },
+      "ideal": {
+        "high_risk_dates": 0,
+        "ai_office_powers": 0,
+        "sectoral_overlap": 1,
+        "bias_data_derogation": 3,
+        "legacy_and_marking": 0,
+        "scope_carve_outs": 0
+      },
+      "theta": 0.5278,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 193665 (2026-06-16): ESN's modal position was ABSTENTION and its satisfaction with the enacted text is 0.4778, so theta = 0.5278 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (ai_office_powers, bias_data_derogation), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "grounding": "authored",
+      "notes": "ABSTAINED 22-0-0, perfectly cohesive, 0% off. Unusually legible for ESN in one respect: ALL NINE of its amendments (Am 109 to 117) are on the sensitive-data derogation and none of them is on anything else - high-risk providers only, nothing for general-purpose models, synthetic or anonymised data first, a documented necessity test, and an express bar on the data touching model weights. That is the one HIGH here and it is the only ESN ideal with textual evidence behind it. Everywhere else it simply voted with PfE and ECR - against the committee's Am 31, Am 32 and Am 60, for every ECR and PfE amendment - which establishes direction but not where on the axis ESN itself would stop, so `authored` under rule 10 and the omnibus-sustainability precedent (no ESN amendment on this file was roll-called separately either). Its sectoral_overlap ideal is 1 rather than 0 because it voted FOR both committee Annex I amendments, 27-0 on Am 81 and 24-0 with 3 abstentions on Am 82. NO split_risk: 0% on the anchor.",
+      "split_risk": {}
+    }
+  }
+}

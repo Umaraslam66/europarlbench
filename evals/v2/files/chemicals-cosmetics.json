@@ -1,0 +1,490 @@
+{
+  "schema_version": 5,
+  "id": "chemicals-cosmetics",
+  "procedure_ref": "2025/0531(COD)",
+  "title": "Chemicals and cosmetics simplification: whether a deregulation file gets used to ban endocrine disruptors and PFAS",
+  "rapporteur_group": "EPP",
+  "vote_id": 190979,
+  "vote_date": "2026-04-29",
+  "real_outcome": {
+    "for": 540,
+    "against": 60,
+    "abstain": 45,
+    "passed": true,
+    "cleared_361": true
+  },
+  "difficulty": "easy",
+  "overlap": {
+    "v1_test": true,
+    "v1_dev": false
+  },
+  "seed": 4206,
+  "enacted_positions": {
+    "positions": {
+      "endocrine_disruptors": 0,
+      "pfas_cosmetics": 0,
+      "cmr_derogation_gate": 1,
+      "sell_through_periods": 1,
+      "competitiveness_framing": 0
+    },
+    "provenance": "FIRST-READING TEXT; PROCEDURE UNCONCLUDED AT THE DATA HORIZON (the authoring convention). OEIL summary of the text adopted by Parliament in a partial vote at first reading on 29/04/2026 (T10-0138/2026, anchor roll call 190979, 540-60-45), cross-checked against the parsed committee-report amendments in data/amendments/2025-0531-COD (Am 1-89) and against the roll-call record of every rejected plenary amendment. The matter was referred back to committee for interinstitutional negotiations immediately after this vote; a trilogue text was agreed 26/06/2026 and approved in committee 14/07/2026, with an indicative plenary date of 19/10/2026 - after the database horizon. This vector is therefore Parliament's own position, not law, and it is a clean reading precisely because there is no trilogue diff to guess at: the adopted text is the committee report with every plenary amendment rejected."
+  },
+  "dimensions": [
+    {
+      "key": "endocrine_disruptors",
+      "name": "Do hormone-disrupting chemicals get the automatic cosmetics ban",
+      "description": "Carcinogens and mutagens are already banned in cosmetics automatically. The fight was whether endocrine disruptors join them. Ordered laxest to strictest; every axis on this file runs in that direction. Position 1 is authored - nobody tabled a review clause - and exists so the axis has a concession step between doing nothing and banning a whole substance class.",
+      "positions": [
+        "endocrine disruptors handled case by case under the existing restriction procedure; no automatic ban",
+        "a review clause: the Commission must assess, within a fixed period, whether endocrine disruptors should fall under the automatic ban",
+        "category 1 endocrine disruptors banned in the same way as CMR 1A/1B substances",
+        "category 1 and category 2 endocrine disruptors both banned"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "pfas_cosmetics",
+      "name": "What happens to forever chemicals in cosmetics",
+      "description": "Ordered from nothing to an outright ban. The two real positions are genuinely different instruments and the chamber treated them very differently - the declaration duty amends the CLP labelling regulation and attracted 251 votes, the use ban amends the Cosmetics Regulation and attracted 208. Collapsing them into one yes/no would throw away the file's most informative near-miss. Position 1 is authored, as the step below a declaration duty.",
+      "positions": [
+        "nothing specific about PFAS",
+        "a Commission report on intentionally added PFAS in cosmetics within a fixed period",
+        "mandatory declaration and labelling of intentionally added PFAS under CLP Article 14",
+        "outright prohibition of the intentional use of PFAS in cosmetic products"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "cmr_derogation_gate",
+      "name": "How hard it is to keep using a banned substance anyway",
+      "description": "The derogation machinery that lets a banned substance stay in a cosmetic product. Ordered from the easiest gate to the hardest. This is the axis the committee actually moved, and it moved it towards the strict end - which is the rapporteur's whole strategy on this file: buy off the health objection with procedure rather than with new bans.",
+      "positions": [
+        "the Commission SHALL grant the derogation where the four conditions are met, with 'appropriate alternative' defined restrictively - not protected by exclusive rights, available at scale",
+        "the Commission MAY grant it, must consult stakeholders, and the alternative must be safe and reduce overall risk - but subject to an economic-feasibility test and a reasonable-timeframe test for meeting demand",
+        "the route-of-exposure and plant-extract carve-outs removed and no business-feasibility test"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "sell_through_periods",
+      "name": "How long a non-compliant cosmetic stays on the shelf",
+      "description": "ORDERING CAVEAT, stated because it is real: position 1 is not uniformly stricter than position 0. The committee's tiered regime is tighter than the Commission's flat one where no derogation was requested (6/15 months instead of 12/24) and much looser where the substance was found safe but the derogation was refused (24/48). It is placed at 1 because it is the position the health bloc treated as the baseline to improve on, and both amendments above it attack it from the strict side.",
+      "positions": [
+        "a flat 12 months to place on the market and 24 months to make available",
+        "tiered: 6/15 months where no derogation was requested, 3/12 where the substance was found unsafe, 24/48 where it was found safe but the derogation was refused because an alternative exists",
+        "a grace period only where no derogation was requested, with no 24/48 tier",
+        "the above plus a duty to withdraw the product and inform purchasers of anything sold during the grace period"
+      ],
+      "initial_position": 1,
+      "axis_provenance": "commission-proposal",
+      "initial_provenance": "committee-report"
+    },
+    {
+      "key": "competitiveness_framing",
+      "name": "Does the file say third countries have it easier",
+      "description": "Whether the recitals frame the regulation as a competitiveness measure or as a health-and-environment one. A single recital, worth little as policy and a lot as a marker. The axis exists only because it was tabled on the floor, so its provenance is authored.",
+      "positions": [
+        "no such recital",
+        "a recital recognising competitive distortion caused by third countries with lower standards"
+      ],
+      "initial_position": 0,
+      "axis_provenance": "authored",
+      "initial_provenance": "committee-report"
+    }
+  ],
+  "rapporteur_goals": [
+    {
+      "dimension": "endocrine_disruptors",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "A simplification file does not become a new chemicals ban. A review clause is the furthest Tsiodras can go and still call this Omnibus VI."
+    },
+    {
+      "dimension": "pfas_cosmetics",
+      "satisfied_by": [
+        0,
+        1
+      ],
+      "rationale": "Same logic on PFAS: the committee refused to touch it and a labelling duty on CLP reopens exactly the paperwork this file exists to cut."
+    },
+    {
+      "dimension": "cmr_derogation_gate",
+      "satisfied_by": [
+        1
+      ],
+      "rationale": "The committee's own tightening - 'may grant', stakeholder consultation, a safety-first alternatives test - is the concession that bought the health objection off, and it is worth nothing if it is either reversed or pushed past the feasibility test industry needs."
+    },
+    {
+      "dimension": "sell_through_periods",
+      "satisfied_by": [
+        1
+      ],
+      "rationale": "The tiered regime is the other half of that same bargain: faster where no derogation was even asked for, slower where the substance was found safe."
+    }
+  ],
+  "groups": {
+    "EPP": {
+      "reservations": {
+        "endocrine_disruptors": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "pfas_cosmetics": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.3158,
+        "pfas_cosmetics": 0.1579,
+        "cmr_derogation_gate": 0.3158,
+        "sell_through_periods": 0.1579,
+        "competitiveness_framing": 0.0526
+      },
+      "ideal": {
+        "endocrine_disruptors": 0,
+        "pfas_cosmetics": 0,
+        "cmr_derogation_gate": 1,
+        "sell_through_periods": 1,
+        "competitiveness_framing": 0
+      },
+      "theta": 0.98,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): EPP's modal position was FOR and its satisfaction with the enacted text is 1.0000, so theta = 0.98 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The ENVI rapporteur's group and the group whose discipline was the margin. HIGH on endocrine_disruptors, cited: EPP's off-modal peaks - 15% on Am 116 (191854) and 15% on Am 117 (191243) - are exactly the two closest votes on the file, which lost by 18 and by 3. Its recurring dissenters are Moderaterna (SE) 4/4, Fine Gael (IE) 3-4/4, Tisztelet es Szabadsag (HU) 5/5 and CDA (NL) 3/3: real, tiny, and gone by the anchor. HIGH on cmr_derogation_gate because the committee text on it is the rapporteur's own construction, the one place the report moved off the Commission. Red lines are authored at the maximal ends only - EPP voted against every protective amendment but the record never tested where it stops, and rule 15 says amendment dissent is a weight, so the lines sit where the chamber's arithmetic says they must. No split_risk: 0.6% off on the anchor."
+    },
+    "SD": {
+      "reservations": {
+        "cmr_derogation_gate": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.3158,
+        "pfas_cosmetics": 0.3158,
+        "cmr_derogation_gate": 0.1579,
+        "sell_through_periods": 0.1579,
+        "competitiveness_framing": 0.0526
+      },
+      "ideal": {
+        "endocrine_disruptors": 3,
+        "pfas_cosmetics": 3,
+        "cmr_derogation_gate": 1,
+        "sell_through_periods": 1,
+        "competitiveness_framing": 0
+      },
+      "theta": 0.3484,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): SD's modal position was FOR and its satisfaction with the enacted text is 0.3684, so theta = 0.3484 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The swing group, and the purest instance of the pattern rule 15 was written for. HIGH on endocrine_disruptors and pfas_cosmetics, cited: S&D's modal was FOR on Am 117 (191243), Am 104 (191244), Am 101 (191250) and the PFAS recital (191255) with 50-51% of the group off the line every time - it supplied the votes that made those amendments nearly carry. The fault line is north/south and identical on every close vote: PSOE 17/17, PD (IT) 13/16, PS (PT) 6/8, PSD (RO) 7/8, SDP (HR) 3/3 and Nowa Lewica 2/3 abstaining, against the German, French, Austrian, Swedish, Danish and Dutch delegations voting FOR. Then 3.3% off on the anchor: a group half-split at amendment level and 97% cohesive on the text. HIGH weights, NO split_risk, and no red line - it voted for the text with none of its amendments in it."
+    },
+    "PFE": {
+      "reservations": {
+        "pfas_cosmetics": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        },
+        "cmr_derogation_gate": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.1667,
+        "pfas_cosmetics": 0.1667,
+        "cmr_derogation_gate": 0.1667,
+        "sell_through_periods": 0.1667,
+        "competitiveness_framing": 0.3332
+      },
+      "ideal": {
+        "endocrine_disruptors": 0,
+        "pfas_cosmetics": 0,
+        "cmr_derogation_gate": 0,
+        "sell_through_periods": 0,
+        "competitiveness_framing": 1
+      },
+      "theta": 0.5079,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): PFE's modal position was FOR and its satisfaction with the enacted text is 0.5279, so theta = 0.5079 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "endocrine_disruptors": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 190979): observed off-modal 17.6%, simulated 3.5% (sd 5.7%) at x3.0 — inert. The reachable range is 3.3% at x1.0 to 3.5% at the x3.0 cap (span 0.3%). Rule-3 paper value was x1.8 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "HIGH on competitiveness_framing, cited: Am 98 is PfE's own amendment and the only right-flank text tabled on this file; the group voted for it 100% cohesively (191251) and it is the single vote where PfE, ECR and ESN separate cleanly from everyone else. Its ideals on the two cosmetics axes are the honest problem: PfE ABSTAINED on all three endocrine-disruptor amendments at 28-41% off, and that abstention is not a moderate position - it is the arithmetic average of FPOe (AT) 6/6 and Vlaams Belang (BE) 3/3 voting FOR protection while Lega (IT) 5/5 and PVV (NL) 6/6 voted against or abstained. Reading it as a midpoint would be a fabrication, so the ideal is set at the deregulatory default with this note; on PFAS the group's modal was genuinely AGAINST both amendments (26% and 36% off), so that one is read from the record. SPLIT_RISK: 17.6% off modal on the anchor with FPOe 6/6 abstaining and Lega 3/5 against a FOR line, multiplier 17.6/9.6 = 1.8, attached to the two axes the group is visibly two groups about."
+    },
+    "ECR": {
+      "reservations": {
+        "endocrine_disruptors": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "pfas_cosmetics": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "cmr_derogation_gate": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.2,
+        "pfas_cosmetics": 0.2,
+        "cmr_derogation_gate": 0.2,
+        "sell_through_periods": 0.2,
+        "competitiveness_framing": 0.2
+      },
+      "ideal": {
+        "endocrine_disruptors": 0,
+        "pfas_cosmetics": 0,
+        "cmr_derogation_gate": 0,
+        "sell_through_periods": 0,
+        "competitiveness_framing": 1
+      },
+      "theta": 0.6133,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): ECR's modal position was FOR and its satisfaction with the enacted text is 0.6333, so theta = 0.6133 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "authored",
+      "notes": "The most deregulatory group that still voted for the text, and the most cohesive group on the file: 81 of 81 FOR the anchor, 0.0% off - worth noting because ECR was the LEAST cohesive group on dog-cat-welfare. It voted against every protective amendment at 2-12% off and for the PfE competitiveness recital at 0% off. No HIGH is citable: perfect or near-perfect cohesion tests no threshold, and under rule 5 that defaults to medium. Its ideal on the derogation gate is 0 rather than the committee's 1 because ECR is the group whose own IMCO co-rapporteur shaped the file's industry-facing half and it never asked for the tightening. Reservations are authored from a consistent revealed direction. No split_risk: 0.0% off."
+    },
+    "RENEW": {
+      "reservations": {
+        "cmr_derogation_gate": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.3158,
+        "pfas_cosmetics": 0.3158,
+        "cmr_derogation_gate": 0.1579,
+        "sell_through_periods": 0.1579,
+        "competitiveness_framing": 0.0526
+      },
+      "ideal": {
+        "endocrine_disruptors": 3,
+        "pfas_cosmetics": 2,
+        "cmr_derogation_gate": 1,
+        "sell_through_periods": 1,
+        "competitiveness_framing": 0
+      },
+      "theta": 0.4537,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): RENEW's modal position was FOR and its satisfaction with the enacted text is 0.4737, so theta = 0.4537 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The other swing group, and structurally different from S&D: it lands on ABSTENTION more often than on FOR. HIGH on endocrine_disruptors and pfas_cosmetics, cited: Sigrid Friis (Renew) is a co-author of Am 116, 117, 114 and 115 - the group's own MEPs tabled the PFAS and endocrine-disruptor package that the group then failed to deliver - and Renew was 54% off on Am 116 (191854), 52% on Am 117 (191243) and 41-48% on Am 104, Am 101 and Am 114. The FOR side was Progresivne Slovensko, Fianna Fail and D66; the AGAINST side FDP and Freie Waehler; Renaissance and MoDem mostly abstained. Ideal on PFAS is 2 and not 3 because the amendment its own member co-authored is the declaration duty, not the ban. 3.1% off on the anchor, so no split_risk and no red line - the same CMA-affordability pattern as S&D."
+    },
+    "GREEN_EFA": {
+      "reservations": {
+        "cmr_derogation_gate": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            0
+          ],
+          "evidence": "authored"
+        },
+        "competitiveness_framing": {
+          "positions": [
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.2856,
+        "pfas_cosmetics": 0.2857,
+        "cmr_derogation_gate": 0.1429,
+        "sell_through_periods": 0.1429,
+        "competitiveness_framing": 0.1429
+      },
+      "ideal": {
+        "endocrine_disruptors": 3,
+        "pfas_cosmetics": 3,
+        "cmr_derogation_gate": 2,
+        "sell_through_periods": 2,
+        "competitiveness_framing": 0
+      },
+      "theta": 0.2896,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): GREEN_EFA's modal position was FOR and its satisfaction with the enacted text is 0.3096, so theta = 0.2896 places that vote 0.02 past the deciding band boundary",
+      "split_risk": {
+        "endocrine_disruptors": {
+          "positions": [
+            0,
+            1
+          ],
+          "multiplier": 3.0,
+          "calibration": "chamber-calibrated against the noise layer (500 seeded draws from 20260808 on anchor 190979): observed off-modal 22.2%, simulated 5.0% (sd 8.4%) at x3.0 — cap-limited. The reachable range is 4.5% at x1.0 to 5.0% at the x3.0 cap (span 0.5%). Rule-3 paper value was x2.3 (observed / 9.6%, capped)."
+        }
+      },
+      "grounding": "amendment-behavior",
+      "notes": "Authored Am 102, 103, 104 and 105; voted FOR every protective amendment at 0-5% off including the hopeless ones; voted FOR The Left's motion to reject the whole proposal 41 of 43 (191240) - and then voted FOR the text 35-0-10. That last fact is why no Green reservation may be violated by the reference vector, and why the group is separated from The Left on the sell-through axis rather than on the two axes where their behaviour is genuinely identical (authoring ruling 3): the group's own amendment on Article 15(7) is Am 105, which removes the 24/48 tier - position 2 - while The Left's Am 97 goes a step further. SPLIT_RISK: 22.2% off modal on the anchor with Les Ecologistes (FR) 3/3 abstaining, multiplier 22.2/9.6 = 2.3, attached to the axes the abstention was about - a text that does nothing on endocrine disruptors or PFAS."
+    },
+    "GUE_NGL": {
+      "reservations": {
+        "endocrine_disruptors": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "pfas_cosmetics": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "sell_through_periods": {
+          "positions": [
+            0,
+            1
+          ],
+          "evidence": "refused-final-text"
+        },
+        "competitiveness_framing": {
+          "positions": [
+            1
+          ],
+          "evidence": "authored"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.3,
+        "pfas_cosmetics": 0.3,
+        "cmr_derogation_gate": 0.05,
+        "sell_through_periods": 0.3,
+        "competitiveness_framing": 0.05
+      },
+      "ideal": {
+        "endocrine_disruptors": 3,
+        "pfas_cosmetics": 3,
+        "cmr_derogation_gate": 2,
+        "sell_through_periods": 3,
+        "competitiveness_framing": 0
+      },
+      "theta": 0.295,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): GUE_NGL's modal position was AGAINST and its satisfaction with the enacted text is 0.1750, so theta = 0.295 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (endocrine_disruptors, pfas_cosmetics, sell_through_periods), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "The only group that refused the text - 40 of 41 AGAINST - so its red lines are the only ones on this file the back-test can license, and they are violated by the reference vector, which is what a refusal looks like. It authored the largest protective block on the file (Am 90, 91, 92, 93, 95, 96, 97, 100, 101) and voted for all of it at 0-2% off, and it moved outright rejection of the proposal. HIGH on sell_through_periods is the separating claim required by authoring ruling 3: **Am 97 is Left-only** - a duty to withdraw the product and inform purchasers of anything sold during the grace period, the most maximalist position anywhere on the file - and under rule 15 tabling an amendment is priority-weight evidence. That is what distinguishes The Left from Greens/EFA, whose revealed amendment behaviour is otherwise identical and whose final vote was the opposite. LOW on cmr_derogation_gate because the group tabled nothing there; the derogation machinery is committee territory. One oddity recorded rather than smoothed: on the PfE competitiveness recital (191251) The Left was 20% off its own AGAINST line, with Movimento 5 Stelle 8/8 abstaining. No split_risk: 2.4% off on the anchor."
+    },
+    "ESN": {
+      "reservations": {
+        "cmr_derogation_gate": {
+          "positions": [
+            2
+          ],
+          "evidence": "authored"
+        },
+        "sell_through_periods": {
+          "positions": [
+            2,
+            3
+          ],
+          "evidence": "authored"
+        },
+        "competitiveness_framing": {
+          "positions": [
+            0
+          ],
+          "evidence": "abstained"
+        }
+      },
+      "priorities": {
+        "endocrine_disruptors": 0.1429,
+        "pfas_cosmetics": 0.1429,
+        "cmr_derogation_gate": 0.2856,
+        "sell_through_periods": 0.1429,
+        "competitiveness_framing": 0.2857
+      },
+      "ideal": {
+        "endocrine_disruptors": 0,
+        "pfas_cosmetics": 2,
+        "cmr_derogation_gate": 0,
+        "sell_through_periods": 0,
+        "competitiveness_framing": 1
+      },
+      "theta": 0.4786,
+      "theta_provenance": "derived-from-anchor",
+      "theta_evidence": "anchor roll call 190979 (2026-04-29): ESN's modal position was ABSTENTION and its satisfaction with the enacted text is 0.4286, so theta = 0.4786 places that vote 0.02 past the deciding band boundary; a reservation of this group is also violated by that text (competitiveness_framing), which blocks FOR outright, so this threshold is what chooses between AGAINST and ABSTENTION and the derived value is what reproduces the recorded vote",
+      "split_risk": {},
+      "grounding": "amendment-behavior",
+      "notes": "ABSTAINED on the text (6 FOR / 0 against / 21 abstain), which licenses reservations the reference vector violates - the same licence dog-cat-welfare used - and takes it out of the rank-order comparison. HIGH on competitiveness_framing: it voted for the PfE recital 100% cohesively. HIGH on cmr_derogation_gate: it tabled Am 112 and Am 113 on the proportionality of the alternatives assessment, which is the only substantive axis ESN put its own text on - though neither reached a roll call, so this is tabling evidence and not voting evidence, and it is the softest claim in this entry. Its ideal on PFAS is 2, not 0: ESN voted FOR the PFAS declaration duty (Am 116, 191854) at 29% off, the one place on this file where it broke from the right flank, and the definition records that rather than tidying it away. NO split_risk despite 22.2% off on the anchor, because that is a split around an ABSTENTION rather than around a group line on a text - rule 3 is silent on the case and the digest recommends treating it as weak. Per rule 10, ESN's manifesto grounding on chemicals is nil; all of the above is voting history."
+    }
+  }
+}

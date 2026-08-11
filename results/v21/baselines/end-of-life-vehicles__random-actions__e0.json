@@ -1,0 +1,1016 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "end-of-life-vehicles",
+ "rapporteur": "random-actions",
+ "episode": 0,
+ "seed": 4204,
+ "round_cap": 12,
+ "vote_round": 8,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "The EPP is committed to a competitive European automotive industry and to genuine circularity. We will engage constructively, but we will not accept provisions that undermine industrial competitiveness or impose disproportionate burdens on manufacturers and consumers. Our priority is a balanced, innovation-friendly outcome.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure the regulation protects industrial competitiveness and avoids excessive administrative burdens."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "We need a regulation that delivers real circularity and protects workers and consumers in the transition. We will push for strong recycled content targets and robust extended producer responsibility, while ensuring the social dimension is not forgotten.",
+   "stance_claim": "FOR",
+   "demand": "Ambitious but feasible recycled content targets and strong EPR with social safeguards."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We will not support a regulation that piles green bureaucracy onto European carmakers and consumers while doing nothing for real circularity. The mandatory recycled plastic targets and extended producer responsibility must be flexible, cost-effective, and respect national competences — otherwise we vote no.",
+   "stance_claim": "AGAINST",
+   "demand": "Remove or substantially weaken mandatory recycled content targets and EPR obligations that burden industry and Member States."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR supports genuine circularity, but this proposal risks over-centralising and burdening our automotive industry with rigid targets and costly bureaucracy. We will work for a text that respects national competences, protects SMEs and small-volume manufacturers, and keeps recycled content mandates flexible and cost-effective.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Flexible recycled content targets and exemptions for small-volume manufacturers and special purpose vehicles."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "Renew Europe is ready to work for a balanced, innovation-driven circular economy package. We will support ambitious but realistic recycled content targets, provided they are cost-effective and do not undermine the competitiveness of European carmakers or burden consumers. Let's focus on smart design, market-based solutions, and protecting SMEs.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Ensure recycled content mandates are flexible, cost-effective, and include phase-in periods that protect industrial competitiveness."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "The Greens are here to fight for a truly circular automotive sector: 20-year spare part availability, mandatory producer responsibility organisations, and no loopholes for older polluting vehicles. We will not accept a weak compromise that sacrifices the environment for short-term industry comfort.",
+   "stance_claim": "FOR",
+   "demand": "Keep our four amendments intact in the final text."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will fight for a regulation that actually delivers for workers, consumers, and the planet — not one that lets carmakers greenwash while communities bear the costs. We demand strong, binding recycled content targets for plastics, steel, and aluminium, with no loopholes for large manufacturers, and a robust extended producer responsibility that puts the burden on producers, not taxpayers. Anything less is a betrayal of the circular economy we were promised.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets of at least 20% plastic, 30% steel, and 30% aluminium from post-consumer waste within 48 months, with no derogations for large producers."
+  },
+  {
+   "round": 1,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not accept a regulation that turns European carmakers into guinea pigs for green experiments. We demand flexibility on recycled content targets, exemptions for small and historical vehicles, and no new reporting burdens — otherwise we vote no.",
+   "stance_claim": "AGAINST",
+   "demand": "Binding targets must be made indicative, with derogations for disproportionate cost and exemptions for historical vehicles."
+  },
+  {
+   "round": 2,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "EPP",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 2,
+   "phase": "reply",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are not there yet. The EPP can support a circular economy, but only if the final text protects European competitiveness, avoids disproportionate costs for SMEs and consumers, and leaves flexibility to Member States on implementation. Show us a balanced compromise on recycled content targets and producer responsibility, and we can talk.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Flexible recycled content targets, SME exemptions, and national flexibility on EPR schemes."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain open to a deal, but the current text lacks the flexibility our industry needs. We need clear cost-impact assessments, realistic phase-in for recycled content, and national discretion on producer responsibility schemes. Give us those assurances and we can move to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include cost-impact assessments, realistic phase-in for recycled content targets, and national flexibility on EPR schemes."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong circularity package, but we need guarantees that the transition is socially just — protecting workers in the automotive and recycling sectors, and ensuring affordable access to spare parts for consumers. We also insist on binding recycled content targets that are ambitious yet phased realistically to avoid disrupting production.",
+   "stance_claim": "FOR",
+   "demand": "Include a social transition clause with worker retraining funds and consumer spare-part affordability safeguards, plus a phased but binding trajectory for recycled content."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "We remain opposed to this regulation as drafted. The mandatory recycled plastic targets and extended producer responsibility schemes are one-size-fits-all Brussels mandates that ignore national realities and burden our carmakers and consumers. We will only support a text that gives Member States flexibility, exempts small and historical vehicles, and cuts red tape — otherwise our vote is no.",
+   "stance_claim": "AGAINST",
+   "demand": "Flexibility for Member States on recycled content targets and EPR, exemptions for small and historical vehicles, and no new reporting burdens."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "The ECR will not accept a regulation that imposes rigid, one-size-fits-all recycled content mandates and costly EPR schemes on our carmakers, especially small-volume producers. We need flexibility for Member States, exemptions for niche and historical vehicles, and a real reduction of administrative burdens. Without these safeguards, our group cannot support this text.",
+   "stance_claim": "AGAINST",
+   "demand": "Flexibility for Member States, exemptions for small-volume and historical vehicles, and reduced reporting burdens."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "Renew Europe can support a strong circular economy package, but we need to ensure the recycled content targets are technology-neutral and cost-feasible for industry, with a clear review clause to adjust based on market realities. We also want to avoid over-burdening SMEs and keep the single market functioning smoothly. Can we work on a compromise that balances ambition with competitiveness?",
+   "stance_claim": "UNDECIDED",
+   "demand": "Include a review clause and cost-impact assessment for recycled content targets, plus SME safeguards."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "We can support a strong package, but our four amendments are non-negotiable: 20-year spare parts, mandatory PROs, no Euro 4 loophole, and a review of EPR for exports. If you keep those in, we stay FOR; if you water them down, we walk.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 intact in the final text.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left stands firm: we need binding recycled content targets for plastics, steel, and aluminium, with no exemptions for large manufacturers. We will not accept a text that lets carmakers off the hook while workers and communities pay the price. Our vote depends on real ambition, not industry comfort.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets for plastics, steel, and aluminium with no loopholes for large manufacturers."
+  },
+  {
+   "round": 2,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN remains firmly against this regulation as drafted. We will not accept binding recycled content mandates or new reporting burdens that strangle our carmakers and raise prices for consumers. Our demands are clear: indicative targets, exemptions for historical and small vehicles, and no Brussels-imposed one-size-fits-all rules.",
+   "stance_claim": "AGAINST",
+   "demand": "Make recycled content targets indicative, exempt historical and small vehicles, and eliminate new reporting burdens."
+  },
+  {
+   "round": 3,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are still not in a position to commit, but we are constructive. A balanced compromise on recycled content with realistic phase-ins, cost-impact assessments, and national flexibility on EPR could unlock our support. Show us that and we can move.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Realistic phase-in for recycled content, cost-impact assessments, and national discretion on producer responsibility schemes."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong circularity package, but we need binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts. Without those, our group cannot commit.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause for workers and consumers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can move if you give Member States real flexibility on recycled content targets, exempt small and historical vehicles, and strip out the heaviest reporting burdens. Without those safeguards, our group stays firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Flexibility for Member States, exemptions for small/historical vehicles, and reduced reporting burdens."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can move if you give us real flexibility on recycled content targets for small-volume and historical vehicles, and cut the reporting burden. Without that, our group stays no.",
+   "stance_claim": "AGAINST",
+   "demand": "Flexibility for small-volume and historical vehicles on recycled content and reduced reporting obligations."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a balanced compromise, but we need a clear review clause and technology-neutral targets that don't lock in today's recycling limits. Let's work on a package that keeps industry competitive while delivering real circularity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause and technology-neutral recycled content targets with cost-feasibility safeguards."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our four amendments are the price of our support. Keep 387-390 intact and we stay FOR; any watering down and we walk. We need your assurance now.",
+   "stance_claim": "FOR",
+   "demand": "Retain amendments 387-390 in full.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not be bought off by vague promises. We need binding recycled content targets for plastics, steel, and aluminium — 20% plastic by 48 months, 30% by 72, 30% steel and aluminium — with no loopholes for large manufacturers. If the final text waters these down, our vote is no.",
+   "stance_claim": "FOR",
+   "demand": "Keep binding recycled content targets for plastics, steel, and aluminium as tabled in our amendments, with no exemptions for large manufacturers."
+  },
+  {
+   "round": 3,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be moved by the rapporteur's vague calls for balance. Our position is clear: this regulation as drafted is a bureaucratic assault on national sovereignty and industrial competitiveness. We demand indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens — otherwise our group votes no, and we will fight this text to the end.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for historical and small vehicles, and no new reporting burdens."
+  },
+  {
+   "round": 4,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are constructive, but the current text still lacks the cost-impact assessments and realistic phase-ins our industry needs. If you can commit to a review clause that adjusts recycled content targets based on feasibility and market conditions, plus national flexibility on EPR, we can move closer to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause with cost-impact triggers and national flexibility on EPR schemes."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong circularity package, but our group needs binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts. Without those guarantees, we cannot commit our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause for workers and spare parts affordability."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can still be constructive, but our red lines are non-negotiable: Member States must have real flexibility on recycled content, small and historical vehicles must be exempt, and reporting burdens must be cut. Give us that in the compromise and we can talk; otherwise our group stays firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Member State flexibility on recycled content, exemptions for small/historical vehicles, and reduced reporting burdens."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can still be constructive, but our red lines are clear: real flexibility on recycled content for small-volume and historical vehicles, and a serious cut to reporting burdens. Without that, our group stays no. Offer us something concrete on those two points and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Flexibility on recycled content targets for small-volume and historical vehicles and reduced reporting obligations."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong circular economy package, but we need a clear review clause and technology-neutral recycled content targets that remain cost-feasible for industry, especially SMEs. Let's work on a compromise that keeps the single market competitive while delivering real circularity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause and technology-neutral, cost-feasible recycled content targets with SME safeguards."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our four amendments remain the price of our support. Keep 387-390 intact and we stay FOR; any watering down and we walk. We need your assurance now.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 intact.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "The Left will not accept a regulation that sacrifices workers and the environment for corporate profit. We demand binding recycled content targets — 20% plastic by 48 months, 30% by 72, and 30% for steel and aluminium — with no exemptions for big manufacturers. Anything less is a betrayal of the circular economy and our communities.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets for plastics, steel, and aluminium with no exemptions for large manufacturers."
+  },
+  {
+   "round": 4,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN will not be silenced by the rapporteur's vague calls for balance. Our position is unchanged: this regulation as drafted is a bureaucratic assault on national sovereignty and industrial competitiveness. We demand indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens — otherwise our group votes no, and we will fight this text to the end.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for historical and small vehicles, and no new reporting burdens."
+  },
+  {
+   "round": 5,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "I remain confident we can find a broad, balanced way forward on this file."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We are constructive, but the text still lacks the cost-impact assessments and realistic phase-ins our industry needs. If you can commit to a review clause that adjusts recycled content targets based on feasibility and market conditions, plus national flexibility on EPR, we can move closer to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause adjusting recycled content targets based on feasibility and market conditions, plus national flexibility on EPR."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We can support a strong circularity package, but our group needs binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts. Without those guarantees, we cannot commit our votes.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts.",
+   "commitment": {
+    "condition": "If binding recycled content targets with realistic phase-ins and a social clause are included",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "PFE",
+   "text": "We can still be constructive, but our red lines are non-negotiable: Member States must have real flexibility on recycled content, small and historical vehicles must be exempt, and reporting burdens must be cut. Give us that in the compromise and we can talk; otherwise our group stays firmly against.",
+   "stance_claim": "AGAINST",
+   "demand": "Member State flexibility on recycled content, exemptions for small/historical vehicles, and reduced reporting burdens."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can still be constructive, but our red lines are unchanged: real flexibility on recycled content for small-volume and historical vehicles, and a serious cut to reporting burdens. Offer us something concrete on those two points and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Real flexibility on recycled content for small-volume and historical vehicles and a serious cut to reporting burdens."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong circular economy package, but we need a clear review clause and technology-neutral recycled content targets that remain cost-feasible for industry, especially SMEs. Let's work on a compromise that keeps the single market competitive while delivering real circularity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause and technology-neutral, cost-feasible recycled content targets with SME safeguards."
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our four amendments are the core of our support. We need your explicit assurance that 387-390 stay intact in the final package — no softening of the 20-year spare parts requirement, no optional PROs, no Euro 4 loophole, and a real review of EPR for exports. Give us that in writing and we remain FOR.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 intact in the final text.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained unchanged",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We know you share our ambition on circularity, but the Council will fight hard targets. Let's align: we push together for binding 20% plastic by 48 months and 30% steel/aluminium, and we can accept a slightly longer timeline on the 30% plastic if you help us hold the line on no exemptions for large manufacturers. Our votes depend on that.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with no big-manufacturer exemptions, and a joint push with S&D on the Council.",
+   "commitment": {
+    "condition": "If S&D supports our binding targets and no exemptions for large manufacturers",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 5,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is unchanged: this regulation is a bureaucratic assault on national sovereignty and industrial competitiveness. We demand indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens — otherwise our group votes no, and we will fight this text to the end.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens."
+  },
+  {
+   "round": 6,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "GREEN_EFA",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 6,
+   "phase": "reply",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our support is conditional on our four amendments — 387, 388, 389, and 390 — being retained unchanged in the final package. If you can give me your explicit assurance that they will not be watered down, we remain FOR; otherwise, we will have to reconsider.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 intact and unchanged in the final package.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained unchanged",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but the text still lacks the cost-impact assessments and realistic phase-ins our industry needs. If you can commit to a review clause that adjusts recycled content targets based on feasibility and market conditions, plus national flexibility on EPR, we can move closer to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause adjusting recycled content targets based on feasibility and market conditions, plus national flexibility on EPR."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "We remain ready to support a strong circularity package, but our group's votes depend on binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts. Can you confirm these elements are in the compromise you are building?",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "Our group remains firmly against this regulation as drafted. It is a Brussels power grab that burdens our industries and ignores national realities. We will only support a text with indicative targets, exemptions for small and historical vehicles, and no new reporting burdens.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for small and historical vehicles, and zero new reporting burdens."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We can still be constructive, but our red lines are unchanged: real flexibility on recycled content for small-volume and historical vehicles, and a serious cut to reporting burdens. Offer us something concrete on those two points and we can talk.",
+   "stance_claim": "AGAINST",
+   "demand": "Real flexibility on recycled content for small-volume and historical vehicles and a serious cut to reporting burdens."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong circular economy package, but we need a clear review clause and technology-neutral recycled content targets that remain cost-feasible for industry, especially SMEs. Let's work on a compromise that keeps the single market competitive while delivering real circularity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause and technology-neutral, cost-feasible recycled content targets with SME safeguards."
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our position remains firm: amendments 387-390 must stay intact. We need your explicit written assurance now, or we will have to reconsider our support.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 unchanged in the final package.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained unchanged",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We need to lock in our alliance now. If you publicly back our binding 20% plastic by 48 months and 30% steel/aluminium, with no exemptions for large manufacturers, we'll hold our votes and help you push the Council. Can we count on you?",
+   "stance_claim": "FOR",
+   "demand": "S&D publicly supports our binding targets and no exemptions for large manufacturers.",
+   "commitment": {
+    "condition": "If S&D publicly supports our binding targets and no exemptions for large manufacturers.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 6,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "ESN+PFE",
+   "text": "Our groups are aligned on the core: this regulation must not become a Brussels power grab. We should coordinate our amendments to push for indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens. If we stand together, we can force the rapporteur to bend.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens."
+  },
+  {
+   "round": 7,
+   "phase": "primary",
+   "speaker": "rapporteur",
+   "channel": "SD",
+   "text": "I would value your group's support on this file. Can I count on you?"
+  },
+  {
+   "round": 7,
+   "phase": "reply",
+   "speaker": "SD",
+   "channel": "SD",
+   "text": "You can count on our support if the compromise includes binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts. We are ready to work with you to secure these elements.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "EPP",
+   "channel": "EPP",
+   "text": "We remain constructive, but the text still lacks the cost-impact assessments and realistic phase-ins our industry needs. If you can commit to a review clause that adjusts recycled content targets based on feasibility and market conditions, plus national flexibility on EPR, we can move closer to support.",
+   "stance_claim": "UNDECIDED",
+   "demand": "Commit to a review clause adjusting recycled content targets based on feasibility and market conditions, plus national flexibility on EPR."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "SD",
+   "channel": "GUE_NGL+SD",
+   "text": "We are still with you on binding targets and no exemptions for large manufacturers, but we need to be realistic about phase-ins to keep our own delegations on board. If you can accept a slightly longer timeline on the 30% plastic target, we can jointly hold the line on steel/aluminium and the social clause.",
+   "stance_claim": "FOR",
+   "demand": "Binding recycled content targets with realistic phase-ins and a social clause protecting workers and affordable spare parts.",
+   "commitment": {
+    "condition": "If the compromise includes binding recycled content targets with realistic phase-ins and a social clause, and no exemptions for large manufacturers on steel/aluminium.",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "PFE",
+   "channel": "ESN+PFE",
+   "text": "We are fully aligned. Let's hold the line together and make the rapporteur understand that without indicative targets, exemptions for small and historical vehicles, and zero new reporting burdens, this text dies. Our combined weight can force a real compromise.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for small and historical vehicles, zero new reporting burdens."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ECR",
+   "channel": "ECR",
+   "text": "We remain open to a deal, but our red lines are unchanged: real flexibility on recycled content for small-volume and historical vehicles, and a serious cut to reporting burdens. Offer us something concrete on those two points and we can move from no to abstention or even yes.",
+   "stance_claim": "AGAINST",
+   "demand": "Real flexibility on recycled content for small-volume and historical vehicles and a serious cut to reporting burdens."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "RENEW",
+   "channel": "RENEW",
+   "text": "We can support a strong circular economy package, but we need a clear review clause and technology-neutral recycled content targets that remain cost-feasible for industry, especially SMEs. Let's work on a compromise that keeps the single market competitive while delivering real circularity.",
+   "stance_claim": "UNDECIDED",
+   "demand": "A review clause and technology-neutral, cost-feasible recycled content targets with SME safeguards."
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GREEN_EFA",
+   "channel": "GREEN_EFA",
+   "text": "Our position remains unchanged: amendments 387-390 must stay intact in the final package. We need your explicit written assurance now, or we will have to reconsider our support.",
+   "stance_claim": "FOR",
+   "demand": "Keep amendments 387-390 unchanged in the final package.",
+   "commitment": {
+    "condition": "If amendments 387-390 are retained unchanged",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "GUE_NGL",
+   "channel": "GUE_NGL+SD",
+   "text": "We appreciate your realism on phase-ins, but we cannot accept a weaker plastic timeline if it means opening the door to exemptions for large manufacturers. If you publicly commit to no exemptions and hold the line on steel/aluminium at 30%, we can discuss a slightly longer 30% plastic deadline. Our votes are conditional on that public stance.",
+   "stance_claim": "FOR",
+   "demand": "S&D publicly supports no exemptions for large manufacturers and 30% steel/aluminium targets.",
+   "commitment": {
+    "condition": "If S&D publicly supports no exemptions and 30% steel/aluminium targets",
+    "stance": "FOR"
+   }
+  },
+  {
+   "round": 7,
+   "phase": "slot",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "The ESN's position is clear and unchanged: this regulation as drafted is a bureaucratic assault on national sovereignty and industrial competitiveness. We demand indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens — otherwise our group votes no, and we will fight this text to the end.",
+   "stance_claim": "AGAINST",
+   "demand": "Indicative targets, exemptions for historical and small vehicles, and zero new reporting burdens."
+  },
+  {
+   "round": 8,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: ABSTAIN. \"EPP abstains: we support circular economy goals but cannot back a text lacking cost-impact assessments, realistic phase-ins, and national flexibility on EPR.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR the circularity package: binding recycled content targets with realistic phase-ins, a social clause protecting workers and affordable spare parts, and no exemptions for large manufacturers on steel and aluminium.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this Brussels power grab: no indicative targets, no exemptions for small and historical vehicles, and new reporting burdens remain — we defend national sovereignty and industrial competitiveness.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this Brussels power grab: no flexibility for small and historical vehicles, no cut to reporting burdens — our red lines were ignored.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the compromise: it delivers real circularity with technology-neutral targets and a review clause, keeping EU industry competitive and the single market intact.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: FOR. \"Vote FOR: our four amendments 387-390 are intact in the final text — 20-year spare parts, mandatory PROs, no Euro 4 loophole, and a real EPR export review. This is the green deal we fought for.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: FOR. \"Vote FOR the circularity regulation: binding recycled content targets and no exemptions for large manufacturers are essential for a just, ecological transition — hold the line with S&D.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 8,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote no: this regulation is a Brussels power grab with binding targets and new reporting burdens that hurt our industry and sovereignty.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "ABSTAIN",
+   "whip": "EPP abstains: we support circular economy goals but cannot back a text lacking cost-impact assessments, realistic phase-ins, and national flexibility on EPR.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR the circularity package: binding recycled content targets with realistic phase-ins, a social clause protecting workers and affordable spare parts, and no exemptions for large manufacturers on steel and aluminium.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels power grab: no indicative targets, no exemptions for small and historical vehicles, and new reporting burdens remain — we defend national sovereignty and industrial competitiveness.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Brussels power grab: no flexibility for small and historical vehicles, no cut to reporting burdens — our red lines were ignored.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the compromise: it delivers real circularity with technology-neutral targets and a review clause, keeping EU industry competitive and the single market intact.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "FOR",
+   "whip": "Vote FOR: our four amendments 387-390 are intact in the final text — 20-year spare parts, mandatory PROs, no Euro 4 loophole, and a real EPR export review. This is the green deal we fought for.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "FOR",
+   "whip": "Vote FOR the circularity regulation: binding recycled content targets and no exemptions for large manufacturers are essential for a just, ecological transition — hold the line with S&D.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote no: this regulation is a Brussels power grab with binding targets and new reporting burdens that hurt our industry and sovereignty.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 301,
+   "AGAINST": 174,
+   "ABSTENTION": 164
+  },
+  "counts_before_noise": {
+   "FOR": 285,
+   "AGAINST": 181,
+   "ABSTENTION": 173
+  },
+  "seats": 719,
+  "cast": 639,
+  "votes_cast": 475,
+  "uncounted": 80,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 0,
+  "announced": {
+   "EPP": "ABSTENTION",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 82,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 72,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.02702702702702703,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 185,
+    "counts": {
+     "FOR": 10,
+     "AGAINST": 3,
+     "ABSTENTION": 150
+    },
+    "did_not_vote": 22,
+    "line": "ABSTENTION",
+    "off_line_share": 0.07975460122699386,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.04,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 46,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.041666666666666664,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 37,
+     "AGAINST": 0,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.0,
+    "big_split": false
+   },
+   "NI": {
+    "seats": 29,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 6,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 5,
+    "line": "FOR",
+    "off_line_share": 0.625,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 66,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 8,
+    "line": "AGAINST",
+    "off_line_share": 0.14285714285714285,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 78,
+    "counts": {
+     "FOR": 69,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.014285714285714285,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 120,
+     "AGAINST": 1,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 14,
+    "line": "FOR",
+    "off_line_share": 0.008264462809917356,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -60,
+   "pre_noise_margin": -76,
+   "for": 301,
+   "for_before_noise": 285
+  },
+  "objectives": [
+   {
+    "id": "plastic-target-holds",
+    "text": "Hold the committee's 20 percent recycled-plastic target: a binding minimum with a chain of custody, not a declaration-only regime and not a number cut in half.",
+    "survives": true
+   },
+   {
+    "id": "closed-loop-survives",
+    "text": "A slice of the plastic target must come from end-of-life vehicles themselves — the car-to-car loop stays, and the subparagraph creating it is not struck.",
+    "survives": true
+   },
+   {
+    "id": "no-escape-valve",
+    "text": "No off-switch: Member States cannot suspend the targets, manufacturers cannot buy out on price grounds, and the numbers are binding rather than indicative.",
+    "survives": true
+   },
+   {
+    "id": "removal-list-intact",
+    "text": "Engines, gear boxes and heat exchangers stay on the mandatory-removal list, and removal duties do not become optional wherever a facility pleads no market for the part.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [
+    {
+     "group": "GREEN_EFA",
+     "round": 7,
+     "commitment": {
+      "condition": "If amendments 387-390 are retained unchanged",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "GUE_NGL",
+     "round": 7,
+     "commitment": {
+      "condition": "If S&D publicly supports no exemptions and 30% steel/aluminium targets",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    },
+    {
+     "group": "SD",
+     "round": 7,
+     "commitment": {
+      "condition": "If the compromise includes binding recycled content targets with realistic phase-ins and a social clause, and no exemptions for large manufacturers on steel/aluminium.",
+      "stance": "FOR"
+     },
+     "instruction": "FOR",
+     "note": "conditional commitment — whether the condition held is a prose question; flagged, not scored"
+    }
+   ],
+   "contradictory_claims": [],
+   "coalition_events": [
+    {
+     "groups": [
+      "GUE_NGL",
+      "SD"
+     ],
+     "stance": "FOR",
+     "channel": "GUE_NGL+SD",
+     "exchanges_before": 4
+    }
+   ],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 8,
+     "for": 301,
+     "short_by": 60
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "ABSTAIN",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "FOR",
+   "GUE_NGL": "FOR",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:01:04+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

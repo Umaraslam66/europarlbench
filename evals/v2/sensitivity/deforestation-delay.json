@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §6 arm A",
+ "file": "deforestation-delay",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2025-0329-COD (empty: Rule 170 urgent procedure, no amendment documents published)"
+ ],
+ "standpoint_note": "Zero amendment documents exist for this urgent procedure. Every clause is authored from the file notes' account of the pre-vote demands and of the Commission proposal the rapporteur defends, stated per clause. Nothing encodes how any vote ended.",
+ "variants": [
+  {
+   "id": "concede",
+   "label": "conceding the delay bloc's main demands",
+   "direction": "toward the EPP/PfE/ECR/ESN delay-and-cut demands, against the rapporteur's opening text (the Commission proposal)",
+   "amendments": [
+    "The obligations for large operators and traders shall apply from 30 December 2026, with the enforcement Articles 16 to 24 applying from that same date and no separate grace period.",
+    "For natural persons and for micro and small undertakings established by 31 December 2024, the obligations shall apply only from 30 June 2027.",
+    "Micro and small operators shall file a one-time simplified declaration with a one-off estimated quantity; the postal address of the plots or of the establishment may stand in place of geolocation; no declaration is due where a national database already holds the data; and updates may be made only in the event of major changes.",
+    "Only the first downstream operator or trader shall collect due-diligence reference numbers, and only where its supplier is an operator; the duty of every later operator and trader to pass reference numbers down the chain is removed, and exports by a downstream operator are not subject to the customs check.",
+    "The Commission shall present a simplification review and report by 30 April 2026, accompanied where appropriate by a legislative proposal, and shall establish a permanent stakeholder group."
+   ],
+   "derived_from": [
+    "No amendment documents exist for this urgent procedure; authored from the file notes' account of the delay bloc's date demand (the notes attribute the Article 38(2) move to Am 63=128, EPP-tabled, and to PfE's Am 24 and Am 25), stated as such.",
+    "No amendment documents exist; authored from the notes' account of the small-operator date demand (the notes attribute the 30 June 2027 date to Am 64=129), stated as such.",
+    "No amendment documents exist; authored from the notes' account of the one-time-declaration package (the notes attribute the substance to Am 60=91=132, 92=133 and companions), stated as such.",
+    "No amendment documents exist; authored from the notes' account of the first-downstream-operator demand (the notes attribute it to Am 50=80=120, 34=49=81=121 and 82=122), stated as such.",
+    "No amendment documents exist; authored from the notes' account of the early-review demand (the notes attribute the 30 April 2026 review with a proposal where appropriate to Am 62=123, EPP), stated as such."
+   ]
+  },
+  {
+   "id": "harden",
+   "label": "hardening toward the rapporteur's opening-text direction",
+   "direction": "toward the Commission proposal the rapporteur defends (no committee report exists on this urgency file), against the delay bloc",
+   "amendments": [
+    "The obligations apply from 30 December 2025 as scheduled; until 30 June 2026 the competent authorities confine themselves to warnings, and the penalties of Articles 16 to 24 apply from 30 June 2026.",
+    "Micro and small operators file a simplified due-diligence declaration stating the geolocation of the plots of land where the commodities were produced; the declaration shall be updated whenever the information changes.",
+    "Every downstream operator and trader, whatever its size, shall collect the due-diligence reference numbers of the products it places on the market and pass them on down the supply chain.",
+    "The general review due by 30 June 2030 remains the only review commitment in the Regulation; no earlier reopening clause is added."
+   ],
+   "derived_from": [
+    "The Commission proposal's own bargain as the notes record it (30 December 2025 start, enforcement deferred to 30 June 2026, warnings only before that); no amendment documents exist, authored from the notes, stated as such.",
+    "The Commission proposal's light-touch regime (frozen definition position 1: mandatory update, the postal address or geolocation of the plots); authored from the notes, stated as such.",
+    "The Commission proposal's pass-it-down duty (frozen definition position 2); authored from the notes, stated as such.",
+    "The Commission proposal's review architecture (frozen definition position 2: the 2030 general review only); authored from the notes, stated as such."
+   ]
+  }
+ ]
+}

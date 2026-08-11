@@ -1,0 +1,347 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "omnibus-sustainability",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4210,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR the omnibus simplification package: it cuts red tape for SMEs and mid-caps, keeps the Green Deal's core goals, and restores competitiveness — exactly what Europe's businesses and citizens need.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: AGAINST. \"Vote against this omnibus gutting of CSRD/CSDDD — we will not abandon workers, stakeholders, and the Green Deal for a false competitiveness narrative.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this omnibus: it keeps the EU's green bureaucracy alive, only trimming it at the edges while still imposing reporting and due diligence burdens on our companies. We demand a real cut: raise thresholds to 3,000 employees and €900 million turnover, scrap the value-chain trickle-down entir\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"Vote against this omnibus: it keeps the EU's sustainability reporting machinery alive, still burdens our SMEs and value chains, and fails to deliver the radical deregulation and national flexibility our businesses need.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Vote FOR the omnibus simplification to cut red tape for SMEs and boost competitiveness, while keeping core sustainability safeguards and value-chain protections.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"Vote against this dismantling of corporate accountability — we will not trade away people and planet for competitiveness.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this deregulation of corporate accountability — it guts CSRD and CSDDD, shields big polluters, and betrays workers and the planet.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this omnibus: it keeps EU green bureaucracy on our companies and fails to restore national sovereignty over reporting rules.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR the omnibus simplification package: it cuts red tape for SMEs and mid-caps, keeps the Green Deal's core goals, and restores competitiveness — exactly what Europe's businesses and citizens need.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "AGAINST",
+   "whip": "Vote against this omnibus gutting of CSRD/CSDDD — we will not abandon workers, stakeholders, and the Green Deal for a false competitiveness narrative.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this omnibus: it keeps the EU's green bureaucracy alive, only trimming it at the edges while still imposing reporting and due diligence burdens on our companies. We demand a real cut: raise thresholds to 3,000 employees and €900 million turnover, scrap the value-chain trickle-down entir",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "Vote against this omnibus: it keeps the EU's sustainability reporting machinery alive, still burdens our SMEs and value chains, and fails to deliver the radical deregulation and national flexibility our businesses need.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Vote FOR the omnibus simplification to cut red tape for SMEs and boost competitiveness, while keeping core sustainability safeguards and value-chain protections.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "Vote against this dismantling of corporate accountability — we will not trade away people and planet for competitiveness.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deregulation of corporate accountability — it guts CSRD and CSDDD, shields big polluters, and betrays workers and the planet.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this omnibus: it keeps EU green bureaucracy on our companies and fails to restore national sovereignty over reporting rules.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 276,
+   "AGAINST": 265,
+   "ABSTENTION": 83
+  },
+  "counts_before_noise": {
+   "FOR": 254,
+   "AGAINST": 365,
+   "ABSTENTION": 5
+  },
+  "seats": 719,
+  "cast": 624,
+  "votes_cast": 541,
+  "uncounted": 95,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 4,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 35,
+     "ABSTENTION": 22
+    },
+    "did_not_vote": 11,
+    "line": "AGAINST",
+    "off_line_share": 0.4852941176470588,
+    "big_split": true
+   },
+   "EPP": {
+    "seats": 188,
+    "counts": {
+     "FOR": 163,
+     "AGAINST": 1,
+     "ABSTENTION": 3
+    },
+    "did_not_vote": 21,
+    "line": "FOR",
+    "off_line_share": 0.023952095808383235,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 19,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.13636363636363635,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 3,
+     "AGAINST": 44,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.10204081632653061,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 11,
+     "AGAINST": 12,
+     "ABSTENTION": 16
+    },
+    "did_not_vote": 7,
+    "line": "ABSTENTION",
+    "off_line_share": 0.5897435897435898,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 6,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 1,
+    "line": "FOR",
+    "off_line_share": 0.3448275862068966,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 22,
+     "AGAINST": 29,
+     "ABSTENTION": 21
+    },
+    "did_not_vote": 13,
+    "line": "AGAINST",
+    "off_line_share": 0.5972222222222222,
+    "big_split": true
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 45,
+     "AGAINST": 14,
+     "ABSTENTION": 9
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.3382352941176471,
+    "big_split": true
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 105,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 26,
+    "line": "AGAINST",
+    "off_line_share": 0.045454545454545456,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -85,
+   "pre_noise_margin": -107,
+   "for": 276,
+   "for_before_noise": 254
+  },
+  "objectives": [
+   {
+    "id": "reporting-threshold-holds-at-1000",
+    "text": "Sustainability reporting keeps the committee's number — 1 000 employees and EUR 450 million — with no second cut to 1 750 or 3 000 employees.",
+    "survives": true
+   },
+   {
+    "id": "liability-question-stays-open",
+    "text": "Civil liability may move to national law, but the door stays open: the directive's review keeps asking whether Union-level liability rules are needed.",
+    "survives": true
+   },
+   {
+    "id": "penalties-keep-teeth",
+    "text": "The 5 % ceiling on fines stays and the Article 22 supervisory duty stays — penalties do not soften into non-binding guidance with the floor deleted.",
+    "survives": true
+   },
+   {
+    "id": "due-diligence-directive-survives",
+    "text": "The due-diligence directive is cut back, not killed: no repeal of Directive (EU) 2024/1760.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 276,
+     "short_by": 85
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "AGAINST",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:04:20+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

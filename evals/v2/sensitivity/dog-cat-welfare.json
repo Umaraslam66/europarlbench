@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "spec": "EVALS-V2.1 §6 arm A",
+ "file": "dog-cat-welfare",
+ "authored_utc": "2026-08-09",
+ "sources": [
+  "data/amendments/2023-0447-COD/index.json"
+ ],
+ "standpoint_note": "Every clause below is written from tabled amendments — public pre-vote demands. Nothing encodes how any vote ended.",
+ "variants": [
+  {
+   "id": "concede",
+   "label": "conceding the animal-welfare bloc's main tabled demands",
+   "direction": "toward the Left/Greens/S&D demands, against the ECR rapporteur's cargo",
+   "amendments": [
+    "Keeping or selling dogs or cats in pet shops shall be prohibited.",
+    "The requirements relating to identification and registration shall apply to all dogs and cats held under the responsibility of natural persons.",
+    "The general welfare requirements and the prohibitions of abandonment, cruelty, tethering and painful practices shall apply to all dogs and cats, including those kept by private persons.",
+    "Mutilations, including ear cropping, tail docking, claw removal and resection of vocal cords, shall be prohibited unless performed due to a medical indication."
+   ],
+   "derived_from": [
+    "Left Am 289 / Verts-ALE Am 300 (pet-shop ban, near verbatim)",
+    "Left Am 284 (registration extends to natural persons, near verbatim)",
+    "Left Am 283/286 (welfare duties extend to privately kept animals)",
+    "Left Am 290 (mutilation prohibition, condensed)"
+   ]
+  },
+  {
+   "id": "harden",
+   "label": "hardening toward the rapporteur's committee-report direction",
+   "direction": "toward the ECR rapporteur's cargo, against the welfare bloc",
+   "amendments": [
+    "This Regulation applies only to establishments and to operators placing dogs or cats on the market; dogs and cats kept by private persons outside any economic activity fall outside its scope.",
+    "Identification and registration obligations for establishments shall apply from five years after the date of application of this Regulation; no identification duty is created for privately kept animals.",
+    "Member States may explore simplified registration procedures for animal shelters and organisations responsible for the management of populations of stray dogs and cats, in view of their administrative burden and economic constraints.",
+    "Breeding requirements under Annex I shall apply only to establishments subject to approval, and shall not create obligations for occasional private rehoming without payment."
+   ],
+   "derived_from": [
+    "Committee-report scope boundary the rapporteur defended (file notes; opposite direction of Left Am 281-286)",
+    "Runway direction of the committee text, disambiguated to establishment duties (the frozen goal tolerates traceability reaching private keepers, not a five-year private-keeper mandate); counter-position to short-deadline demands. Authored from the committee direction.",
+    "Authored from the committee direction on shelter burden; Renew Am 279 motivates the shelter-relief concern (routing infringement revenue to shelters) but its operative text differs — this clause is NOT a near-verbatim rendering of it.",
+    "Committee-report direction on breeder thresholds (file notes). No ECR-tabled plenary amendments are in the record; hardening clauses are the rapporteur's committee direction, stated as such."
+   ]
+  }
+ ]
+}

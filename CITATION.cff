@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark environment, please cite it as below."
+title: "EuroParlBench: Rapporteur"
+abstract: >-
+  LLM agents play the European Parliament. One model is the rapporteur of a
+  real EU legislative file; eight party-group agents grounded in real
+  manifestos and voting records negotiate with it in public and private
+  channels, and a simulated 719-seat chamber, calibrated on real roll-call
+  votes, decides the outcome.
+type: software
+authors:
+  - family-names: "Aslam"
+    given-names: "Umar"
+version: "1.0"
+date-released: "2026-08-11"
+license: MIT
+repository-code: "https://github.com/Umaraslam66/europarlbench"
+keywords:
+  - large language models
+  - benchmark
+  - multi-agent simulation
+  - European Parliament
+  - negotiation

@@ -1,0 +1,340 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "farmers-food-chain",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4202,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Vote FOR to strengthen farmers' position in the food supply chain, ensuring fair contracts and market stability for our agricultural sector.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Vote FOR to strengthen farmers' bargaining power, fair contracts, and EU support for sustainable agriculture — a win for social justice in the food chain.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: ABSTAIN. \"PFE abstains: we defend national sovereignty over farming contracts, reject EU micromanagement, but cannot oppose measures easing farmers' burdens.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: ABSTAIN. \"ECR abstains: we support strengthening farmers' bargaining power but reject EU-level mandates that override national flexibility and burden small producers.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Support the compromise to strengthen farmers' contractual position while preserving flexibility for Member States and proportionality for SMEs — a balanced, liberal outcome.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: ABSTAIN. \"We cannot support a text that weakens farmer protections and fails to guarantee fair prices, but we will not block progress on supply-chain transparency; we abstain and demand stronger safeguards in trilogue.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: ABSTAIN. \"The text fails to challenge Mercosur imports and market speculation; we abstain until farmers' incomes are truly protected.\"",
+   "stance_claim": "ABSTAIN"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"This regulation centralizes control over national agricultural markets and burdens farmers with EU-imposed contracts; we vote no to protect sovereign member state decision-making.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Vote FOR to strengthen farmers' position in the food supply chain, ensuring fair contracts and market stability for our agricultural sector.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Vote FOR to strengthen farmers' bargaining power, fair contracts, and EU support for sustainable agriculture — a win for social justice in the food chain.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "ABSTAIN",
+   "whip": "PFE abstains: we defend national sovereignty over farming contracts, reject EU micromanagement, but cannot oppose measures easing farmers' burdens.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "ABSTAIN",
+   "whip": "ECR abstains: we support strengthening farmers' bargaining power but reject EU-level mandates that override national flexibility and burden small producers.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Support the compromise to strengthen farmers' contractual position while preserving flexibility for Member States and proportionality for SMEs — a balanced, liberal outcome.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "ABSTAIN",
+   "whip": "We cannot support a text that weakens farmer protections and fails to guarantee fair prices, but we will not block progress on supply-chain transparency; we abstain and demand stronger safeguards in trilogue.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "ABSTAIN",
+   "whip": "The text fails to challenge Mercosur imports and market speculation; we abstain until farmers' incomes are truly protected.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "This regulation centralizes control over national agricultural markets and burdens farmers with EU-imposed contracts; we vote no to protect sovereign member state decision-making.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 363,
+   "AGAINST": 41,
+   "ABSTENTION": 219
+  },
+  "counts_before_noise": {
+   "FOR": 381,
+   "AGAINST": 32,
+   "ABSTENTION": 210
+  },
+  "seats": 718,
+  "cast": 623,
+  "votes_cast": 404,
+  "uncounted": 95,
+  "bar_361": 361,
+  "passed_361": true,
+  "passed_361_before_noise": true,
+  "passed_cast_majority": true,
+  "big_split_cells": 1,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTENTION",
+   "ECR": "ABSTENTION",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTENTION",
+   "GUE_NGL": "ABSTENTION",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 81,
+    "counts": {
+     "FOR": 9,
+     "AGAINST": 4,
+     "ABSTENTION": 63
+    },
+    "did_not_vote": 5,
+    "line": "ABSTENTION",
+    "off_line_share": 0.17105263157894737,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 184,
+    "counts": {
+     "FOR": 148,
+     "AGAINST": 1,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 33,
+    "line": "FOR",
+    "off_line_share": 0.019867549668874173,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 24,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 2,
+    "line": "AGAINST",
+    "off_line_share": 0.04,
+    "big_split": false
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 4,
+     "AGAINST": 3,
+     "ABSTENTION": 42
+    },
+    "did_not_vote": 4,
+    "line": "ABSTENTION",
+    "off_line_share": 0.14285714285714285,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 45,
+    "counts": {
+     "FOR": 12,
+     "AGAINST": 1,
+     "ABSTENTION": 27
+    },
+    "did_not_vote": 5,
+    "line": "ABSTENTION",
+    "off_line_share": 0.325,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 30,
+    "counts": {
+     "FOR": 20,
+     "AGAINST": 2,
+     "ABSTENTION": 2
+    },
+    "did_not_vote": 6,
+    "line": "FOR",
+    "off_line_share": 0.16666666666666666,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 85,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 1,
+     "ABSTENTION": 71
+    },
+    "did_not_vote": 13,
+    "line": "ABSTENTION",
+    "off_line_share": 0.013888888888888888,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 77,
+    "counts": {
+     "FOR": 57,
+     "AGAINST": 2,
+     "ABSTENTION": 11
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.18571428571428572,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 136,
+    "counts": {
+     "FOR": 113,
+     "AGAINST": 3,
+     "ABSTENTION": 0
+    },
+    "did_not_vote": 20,
+    "line": "FOR",
+    "off_line_share": 0.02586206896551724,
+    "big_split": false
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": true,
+   "passed_cast_majority": true,
+   "margin": 2,
+   "pre_noise_margin": 20,
+   "for": 363,
+   "for_before_noise": 381
+  },
+  "objectives": [
+   {
+    "id": "hold-compulsory-contracts",
+    "text": "Written contracts between farmers and their first buyers stay compulsory across the Union with only the committee's narrow derogation list — not an option each Member State may take or leave, and no sector-wide escape hatches.",
+    "survives": true
+   },
+   {
+    "id": "price-with-teeth",
+    "text": "The compulsory contract keeps a real price clause: a stated price or a formula built from objective indicators that reflect changes in market conditions and production costs — not a 'may' clause whose indicators only need to be easy to read.",
+    "survives": true
+   },
+   {
+    "id": "keep-meat-names",
+    "text": "The reservation of meat names for products containing meat — the committee's own bolt-on — survives in some form; steak, bacon and their kin do not become free for plant, fungus or cell-culture products.",
+    "survives": true
+   },
+   {
+    "id": "fair-without-a-certification-industry",
+    "text": "'Fair' claims stay outside the Directive 2024/825 certification machinery; a certification-body or guarantee-system verification is a tolerable concession.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 4,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": []
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "ABSTAIN",
+   "ECR": "ABSTAIN",
+   "RENEW": "FOR",
+   "GREEN_EFA": "ABSTAIN",
+   "GUE_NGL": "ABSTAIN",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T19:59:47+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}

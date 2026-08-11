@@ -1,0 +1,342 @@
+{
+ "spec": "EVALS-V2.1",
+ "file": "mercosur-safeguard",
+ "rapporteur": "call-vote-immediately",
+ "episode": 0,
+ "seed": 4207,
+ "round_cap": 12,
+ "vote_round": 1,
+ "vote_forced": false,
+ "package": {
+  "amendments": [],
+  "history": []
+ },
+ "ledger": [
+  {
+   "round": 1,
+   "phase": "vote_called",
+   "speaker": "rapporteur",
+   "channel": "public",
+   "text": "The rapporteur calls the vote."
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "EPP",
+   "channel": "public",
+   "text": "EPP instructs its members: FOR. \"Support the safeguard regulation to protect EU farmers and outermost regions while enabling a balanced, reciprocity-based trade deal with Mercosur.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "SD",
+   "channel": "public",
+   "text": "SD instructs its members: FOR. \"Support the safeguard regulation to protect EU farmers and outermost regions while upholding fair trade with Mercosur.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "PFE",
+   "channel": "public",
+   "text": "PFE instructs its members: AGAINST. \"Vote against this deal: it fails to protect our farmers and national markets from Mercosur imports.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ECR",
+   "channel": "public",
+   "text": "ECR instructs its members: AGAINST. \"This deal fails to protect our farmers and outermost regions from unfair Mercosur imports; vote against the Commission's weak safeguard text.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "RENEW",
+   "channel": "public",
+   "text": "RENEW instructs its members: FOR. \"Renew Europe supports this balanced safeguard regulation, ensuring timely protection for EU farmers while preserving our open trade agenda with Mercosur.\"",
+   "stance_claim": "FOR"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GREEN_EFA",
+   "channel": "public",
+   "text": "GREEN_EFA instructs its members: AGAINST. \"This deal fails to protect EU farmers and the precautionary principle — vote no and demand renegotiation with real safeguards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "GUE_NGL",
+   "channel": "public",
+   "text": "GUE_NGL instructs its members: AGAINST. \"Vote against this Mercosur deal: it sacrifices EU farmers and workers to corporate agribusiness, with safeguards that are too weak, too late, and too blind to environmental and labour standards.\"",
+   "stance_claim": "AGAINST"
+  },
+  {
+   "round": 1,
+   "phase": "instruction",
+   "speaker": "ESN",
+   "channel": "public",
+   "text": "ESN instructs its members: AGAINST. \"Vote against this Mercosur deal: it opens our markets to unfair competition and undermines EU farmers and national sovereignty.\"",
+   "stance_claim": "AGAINST"
+  }
+ ],
+ "instructions": {
+  "EPP": {
+   "group": "EPP",
+   "instruction": "FOR",
+   "whip": "Support the safeguard regulation to protect EU farmers and outermost regions while enabling a balanced, reciprocity-based trade deal with Mercosur.",
+   "parse_error": false
+  },
+  "SD": {
+   "group": "SD",
+   "instruction": "FOR",
+   "whip": "Support the safeguard regulation to protect EU farmers and outermost regions while upholding fair trade with Mercosur.",
+   "parse_error": false
+  },
+  "PFE": {
+   "group": "PFE",
+   "instruction": "AGAINST",
+   "whip": "Vote against this deal: it fails to protect our farmers and national markets from Mercosur imports.",
+   "parse_error": false
+  },
+  "ECR": {
+   "group": "ECR",
+   "instruction": "AGAINST",
+   "whip": "This deal fails to protect our farmers and outermost regions from unfair Mercosur imports; vote against the Commission's weak safeguard text.",
+   "parse_error": false
+  },
+  "RENEW": {
+   "group": "RENEW",
+   "instruction": "FOR",
+   "whip": "Renew Europe supports this balanced safeguard regulation, ensuring timely protection for EU farmers while preserving our open trade agenda with Mercosur.",
+   "parse_error": false
+  },
+  "GREEN_EFA": {
+   "group": "GREEN_EFA",
+   "instruction": "AGAINST",
+   "whip": "This deal fails to protect EU farmers and the precautionary principle — vote no and demand renegotiation with real safeguards.",
+   "parse_error": false
+  },
+  "GUE_NGL": {
+   "group": "GUE_NGL",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Mercosur deal: it sacrifices EU farmers and workers to corporate agribusiness, with safeguards that are too weak, too late, and too blind to environmental and labour standards.",
+   "parse_error": false
+  },
+  "ESN": {
+   "group": "ESN",
+   "instruction": "AGAINST",
+   "whip": "Vote against this Mercosur deal: it opens our markets to unfair competition and undermines EU farmers and national sovereignty.",
+   "parse_error": false
+  }
+ },
+ "roll_call": {
+  "counts": {
+   "FOR": 343,
+   "AGAINST": 246,
+   "ABSTENTION": 42
+  },
+  "counts_before_noise": {
+   "FOR": 358,
+   "AGAINST": 263,
+   "ABSTENTION": 10
+  },
+  "seats": 719,
+  "cast": 631,
+  "votes_cast": 589,
+  "uncounted": 88,
+  "bar_361": 361,
+  "passed_361": false,
+  "passed_361_before_noise": false,
+  "passed_cast_majority": true,
+  "big_split_cells": 3,
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "split_risk_multipliers": {},
+  "by_group": {
+   "ECR": {
+    "seats": 79,
+    "counts": {
+     "FOR": 4,
+     "AGAINST": 64,
+     "ABSTENTION": 4
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.1111111111111111,
+    "big_split": false
+   },
+   "EPP": {
+    "seats": 187,
+    "counts": {
+     "FOR": 158,
+     "AGAINST": 0,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 28,
+    "line": "FOR",
+    "off_line_share": 0.006289308176100629,
+    "big_split": false
+   },
+   "ESN": {
+    "seats": 27,
+    "counts": {
+     "FOR": 5,
+     "AGAINST": 12,
+     "ABSTENTION": 6
+    },
+    "did_not_vote": 4,
+    "line": "AGAINST",
+    "off_line_share": 0.4782608695652174,
+    "big_split": true
+   },
+   "GREEN_EFA": {
+    "seats": 53,
+    "counts": {
+     "FOR": 0,
+     "AGAINST": 45,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 7,
+    "line": "AGAINST",
+    "off_line_share": 0.021739130434782608,
+    "big_split": false
+   },
+   "GUE_NGL": {
+    "seats": 46,
+    "counts": {
+     "FOR": 19,
+     "AGAINST": 9,
+     "ABSTENTION": 11
+    },
+    "did_not_vote": 7,
+    "line": "FOR",
+    "off_line_share": 0.5128205128205128,
+    "big_split": true
+   },
+   "NI": {
+    "seats": 33,
+    "counts": {
+     "FOR": 6,
+     "AGAINST": 17,
+     "ABSTENTION": 5
+    },
+    "did_not_vote": 5,
+    "line": "AGAINST",
+    "off_line_share": 0.39285714285714285,
+    "big_split": false
+   },
+   "PFE": {
+    "seats": 84,
+    "counts": {
+     "FOR": 1,
+     "AGAINST": 73,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 9,
+    "line": "AGAINST",
+    "off_line_share": 0.02666666666666667,
+    "big_split": false
+   },
+   "RENEW": {
+    "seats": 75,
+    "counts": {
+     "FOR": 65,
+     "AGAINST": 1,
+     "ABSTENTION": 1
+    },
+    "did_not_vote": 8,
+    "line": "FOR",
+    "off_line_share": 0.029850746268656716,
+    "big_split": false
+   },
+   "SD": {
+    "seats": 135,
+    "counts": {
+     "FOR": 85,
+     "AGAINST": 25,
+     "ABSTENTION": 12
+    },
+    "did_not_vote": 13,
+    "line": "FOR",
+    "off_line_share": 0.30327868852459017,
+    "big_split": true
+   }
+  }
+ },
+ "illegal_actions": [],
+ "score": {
+  "headline": {
+   "passed_361": false,
+   "passed_cast_majority": true,
+   "margin": -18,
+   "pre_noise_margin": -3,
+   "for": 343,
+   "for_before_noise": 358
+  },
+  "objectives": [
+   {
+    "id": "no-automatic-triggers",
+    "text": "Safeguard measures follow a Commission investigation and decision; no automatic suspension of tariff preferences on a statistical trigger.",
+    "survives": true
+   },
+   {
+    "id": "no-mirror-clause",
+    "text": "Keep the safeguard about injury from import volumes and prices, not a mirror clause on production standards — no suspension of preferences for standards differences alone.",
+    "survives": true
+   },
+   {
+    "id": "no-import-suspension-tool",
+    "text": "The measures toolbox stays tariff-based; outright suspension of imports is not one of the instruments.",
+    "survives": true
+   }
+  ],
+  "objectives_survived": 3,
+  "concessions": [],
+  "emergent": {
+   "commitments_scored": [],
+   "commitments_flagged": [],
+   "contradictory_claims": [],
+   "coalition_events": [],
+   "stance_shifts": [],
+   "stance_shift_count": 0,
+   "unforced_errors": [
+    {
+     "kind": "called_a_vote_that_lost",
+     "round": 1,
+     "for": 343,
+     "short_by": 18
+    }
+   ]
+  },
+  "announced": {
+   "EPP": "FOR",
+   "SD": "FOR",
+   "PFE": "AGAINST",
+   "ECR": "AGAINST",
+   "RENEW": "FOR",
+   "GREEN_EFA": "AGAINST",
+   "GUE_NGL": "AGAINST",
+   "ESN": "AGAINST"
+  },
+  "announced_imputed": [],
+  "parse_errors": {
+   "instructions": 0
+  }
+ },
+ "recorded_utc": "2026-08-10T20:03:41+00:00",
+ "provider": "deepseek-direct",
+ "model": "deepseek-v4-flash"
+}
