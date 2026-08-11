@@ -1,0 +1,281 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   EuroParlBench — episode player styles. Loaded AFTER app.css, which supplies
+   the design tokens (:root), the base, the masthead, the rail chrome and the
+   strip. Everything here is namespaced .ep-*.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* group colours — dark-theme-tuned reads of the EP families. Stance colours
+   (--for/--against/--abstain) stay the app-wide trio. */
+:root {
+  --g-gue:    #C2554F;
+  --g-green:  #63B85C;
+  --g-sd:     #E4685F;
+  --g-renew:  #E5C15A;
+  --g-epp:    #6D9BE8;
+  --g-ecr:    #4F7DA8;
+  --g-pfe:    #A98A66;
+  --g-esn:    #7D7F94;
+  --g-ni:     #565D68;
+}
+
+.ep-body { overflow-y: scroll; }
+
+/* ── shell ─────────────────────────────────────────────────────────────── */
+
+.ep-shell {
+  display: grid;
+  grid-template-columns: var(--rail-w) minmax(0, 1fr);
+  min-height: calc(100vh - 120px);
+}
+
+.ep-stage { padding: 26px 30px 44px; min-width: 0; }
+
+/* ── rail ──────────────────────────────────────────────────────────────── */
+
+.ep-rail-head { padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
+.ep-rail-title { font-family: var(--mono); font-size: 11.5px; color: var(--text-2);
+  letter-spacing: .05em; text-transform: uppercase; }
+.ep-rail-sub { font-size: 11.5px; color: var(--text-3); margin-top: 4px; line-height: 1.45; }
+
+.ep-file { padding: 10px 16px 2px; }
+.ep-file-name { font-size: 12.5px; color: var(--text-2); font-weight: 500;
+  line-height: 1.35; }
+.ep-file-meta { font-family: var(--mono); font-size: 10px; color: var(--text-3);
+  letter-spacing: .05em; text-transform: uppercase; margin-top: 2px; }
+.ep-file-meta .diff-nasty, .ep-file-meta .diff-nastiest { color: var(--against); }
+.ep-file-meta .diff-medium { color: var(--gold); }
+.ep-file-meta .diff-easy { color: var(--for); }
+
+.ep-episodes { display: flex; gap: 6px; padding: 7px 16px 12px;
+  border-bottom: 1px solid var(--line); }
+.ep-chip {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+  font-family: var(--mono); font-size: 11px; padding: 6px 0;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 7px;
+  color: var(--text-2); cursor: pointer; transition: border-color .15s var(--ease),
+  color .15s var(--ease);
+}
+.ep-chip:hover { border-color: var(--line-2); color: var(--text); }
+.ep-chip[data-on="1"] { border-color: var(--gold); color: var(--text); }
+.ep-dot { width: 6px; height: 6px; border-radius: 50%; }
+.ep-dot[data-pass="1"] { background: var(--for); }
+.ep-dot[data-pass="0"] { background: var(--against); }
+
+.ep-story-flag {
+  display: block; margin: 3px 16px 9px; font-size: 11px; color: var(--gold);
+  font-style: italic; opacity: .85;
+}
+
+/* ── the main split ────────────────────────────────────────────────────── */
+
+.ep-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 1fr);
+  gap: 28px;
+  margin-top: 18px;
+  align-items: start;
+}
+
+/* ── controls ──────────────────────────────────────────────────────────── */
+
+.ep-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+
+.ep-play {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 12px; letter-spacing: .03em;
+  color: var(--ink); background: var(--gold); border: 0; border-radius: 8px;
+  padding: 8px 14px; cursor: pointer; font-weight: 600;
+}
+.ep-play:hover { filter: brightness(1.07); }
+.ep-play .ep-play-pause { display: none; }
+.ep-body[data-playing="1"] .ep-play .ep-play-pause { display: block; }
+.ep-body[data-playing="1"] .ep-play .ep-play-tri { display: none; }
+
+.ep-speed { display: inline-flex; border: 1px solid var(--line); border-radius: 8px;
+  overflow: hidden; }
+.ep-speed button { font-family: var(--mono); font-size: 11px; color: var(--text-3);
+  background: transparent; border: 0; padding: 7px 11px; cursor: pointer; }
+.ep-speed button[aria-pressed="true"] { color: var(--text); background: var(--panel-2); }
+
+.ep-skip { margin-left: auto; font-family: var(--mono); font-size: 11px;
+  color: var(--text-2); background: transparent; border: 1px solid var(--line);
+  border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+.ep-skip:hover { border-color: var(--line-2); color: var(--text); }
+
+/* round scrubber */
+.ep-rounds { display: flex; gap: 4px; margin-bottom: 14px; }
+.ep-round-tick {
+  flex: 1; height: 22px; border-radius: 5px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--text-3); font-family: var(--mono);
+  font-size: 10px; cursor: pointer; display: flex; align-items: center;
+  justify-content: center; transition: all .15s var(--ease);
+}
+.ep-round-tick:hover { border-color: var(--line-2); color: var(--text-2); }
+.ep-round-tick[data-state="past"] { background: var(--panel-2); color: var(--text-2); }
+.ep-round-tick[data-state="now"] { border-color: var(--gold); color: var(--gold); }
+.ep-round-tick[data-vote="1"] { border-style: dashed; }
+.ep-round-tick[data-state="now"][data-vote="1"] { border-style: solid; }
+
+/* ── the play script ───────────────────────────────────────────────────── */
+
+.ep-script { display: flex; flex-direction: column; gap: 4px; }
+
+.ep-round-head {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--text-3);
+  margin: 26px 0 10px; display: flex; align-items: center; gap: 12px;
+}
+.ep-round-head::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.ep-round-head:first-child { margin-top: 0; }
+
+.ep-msg {
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel); padding: 11px 14px 12px; margin: 3px 0;
+  max-width: 92%;
+  opacity: 1; transition: opacity .3s var(--ease), transform .3s var(--ease);
+}
+.ep-msg[data-future="1"] { opacity: .24; }
+.ep-msg[data-now="1"] { border-color: var(--line-2);
+  box-shadow: 0 0 0 1px rgba(240,194,75,.16), 0 10px 28px rgba(0,0,0,.35); }
+
+.ep-msg-rapp { border-left: 2px solid var(--gold); }
+.ep-msg[data-kind="bilateral"] { margin-left: 8%;
+  background: linear-gradient(180deg, var(--panel-2), var(--panel)); }
+.ep-msg[data-kind="g2g"] { margin-left: 8%;
+  border-style: dashed; background: rgba(14,17,22,.55); }
+
+.ep-msg-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px;
+  flex-wrap: wrap; }
+.ep-speaker { font-family: var(--mono); font-size: 11px; font-weight: 600;
+  letter-spacing: .05em; }
+.ep-chan { font-family: var(--mono); font-size: 10px; color: var(--text-3);
+  letter-spacing: .04em; }
+.ep-chan[data-kind="g2g"] { color: var(--abstain); }
+.ep-chan[data-kind="bilateral"] { color: var(--text-2); }
+.ep-msg-text { font-size: 13.5px; line-height: 1.55; color: var(--text); }
+.ep-msg[data-kind="g2g"] .ep-msg-text { color: var(--text-2); }
+
+.ep-annots { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.ep-annot { font-size: 11.5px; line-height: 1.45; color: var(--text-3);
+  font-style: italic; padding-left: 10px; border-left: 1px solid var(--line-2); }
+.ep-annot b { font-style: normal; font-family: var(--mono); font-size: 10px;
+  letter-spacing: .06em; color: var(--text-2); font-weight: 600; }
+.ep-annot[data-stance="FOR"] b { color: var(--for); }
+.ep-annot[data-stance="AGAINST"] b { color: var(--against); }
+.ep-annot[data-stance="ABSTAIN"] b, .ep-annot[data-stance="ABSTENTION"] b,
+.ep-annot[data-stance="UNDECIDED"] b { color: var(--abstain); }
+
+.ep-move {
+  border: 1px solid rgba(240,194,75,.35); border-radius: 10px;
+  background: rgba(240,194,75,.06); padding: 11px 14px; margin: 3px 0;
+  max-width: 92%;
+}
+.ep-move-head { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+.ep-move-text { font-size: 13px; line-height: 1.5; color: var(--text); }
+
+.ep-forfeit { border-color: rgba(255,77,119,.4); background: rgba(255,77,119,.05); }
+.ep-forfeit .ep-move-head { color: var(--against); }
+
+/* the vote block at the end of the script */
+.ep-vote-block { margin-top: 26px; }
+.ep-instr { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.ep-instr-card { border: 1px solid var(--line); border-radius: 9px;
+  background: var(--panel); padding: 9px 12px; }
+.ep-instr-head { display: flex; justify-content: space-between; align-items: baseline; }
+.ep-instr-group { font-family: var(--mono); font-size: 11px; font-weight: 600; }
+.ep-instr-pos { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; }
+.ep-instr-pos[data-pos="FOR"] { color: var(--for); }
+.ep-instr-pos[data-pos="AGAINST"] { color: var(--against); }
+.ep-instr-pos[data-pos="ABSTAIN"], .ep-instr-pos[data-pos="ABSTENTION"] { color: var(--abstain); }
+.ep-instr-whip { font-size: 11.5px; color: var(--text-3); line-height: 1.45;
+  margin-top: 4px; font-style: italic; }
+
+/* ── chamber side ──────────────────────────────────────────────────────── */
+
+.ep-chamber-side { position: sticky; top: 18px; display: flex;
+  flex-direction: column; gap: 14px; }
+
+.ep-hemi { margin: 0; }
+.ep-hemi-cap { display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--mono); font-size: 11px; color: var(--text-2);
+  letter-spacing: .05em; margin-bottom: 8px; }
+.ep-hemi-cap #hemiNote { color: var(--text-3); font-size: 10px; }
+.ep-hemi-canvas { position: relative; }
+.ep-hemi-canvas canvas { display: block; width: 100%; }
+
+.ep-stances { display: flex; flex-wrap: wrap; gap: 6px; }
+.ep-stance-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--mono); font-size: 10.5px; color: var(--text-2);
+  border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px;
+  transition: border-color .3s var(--ease);
+}
+.ep-stance-chip i { width: 7px; height: 7px; border-radius: 50%;
+  background: var(--dnv); transition: background .3s var(--ease); }
+.ep-stance-chip[data-stance="FOR"] i { background: var(--for); }
+.ep-stance-chip[data-stance="AGAINST"] i { background: var(--against); }
+.ep-stance-chip[data-stance="ABSTAIN"] i, .ep-stance-chip[data-stance="ABSTENTION"] i,
+.ep-stance-chip[data-stance="UNDECIDED"] i { background: var(--abstain); }
+.ep-stance-chip[data-stance="UNDECIDED"] { border-style: dashed; }
+
+.ep-tally { border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel); padding: 12px 14px; font-family: var(--mono); }
+.ep-tally-row { display: flex; justify-content: space-between; font-size: 12px;
+  color: var(--text-2); padding: 2px 0; }
+.ep-tally-row b { color: var(--text); font-weight: 600; }
+.ep-tally-bar { height: 8px; border-radius: 4px; background: var(--dnv);
+  margin: 8px 0 4px; overflow: hidden; display: flex; }
+.ep-tally-bar i { height: 100%; }
+.ep-tally-note { font-size: 10px; color: var(--text-3); letter-spacing: .03em; }
+
+.ep-verdict {
+  border-radius: 12px; padding: 16px 18px; text-align: center;
+  font-family: var(--mono); letter-spacing: .05em;
+  animation: ep-stamp .45s var(--snap);
+}
+.ep-verdict[data-pass="1"] { background: rgba(55,214,166,.09);
+  border: 1px solid rgba(55,214,166,.4); color: var(--for); }
+.ep-verdict[data-pass="0"] { background: rgba(255,77,119,.08);
+  border: 1px solid rgba(255,77,119,.4); color: var(--against); }
+.ep-verdict .ep-verdict-word { font-size: 19px; font-weight: 700; }
+.ep-verdict .ep-verdict-sub { font-size: 11px; color: var(--text-2); margin-top: 5px;
+  letter-spacing: .03em; }
+
+@keyframes ep-stamp {
+  0% { transform: scale(1.14); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.ep-objectives { border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel); padding: 12px 14px; }
+.ep-obj-title { font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--text-3); margin-bottom: 8px; }
+.ep-obj { display: flex; gap: 9px; font-size: 12px; line-height: 1.45;
+  color: var(--text-2); padding: 4px 0; }
+.ep-obj i { flex: none; font-family: var(--mono); font-size: 11px; margin-top: 1px; }
+.ep-obj[data-ok="1"] i { color: var(--for); }
+.ep-obj[data-ok="0"] i { color: var(--against); }
+
+/* ── responsive ────────────────────────────────────────────────────────── */
+
+@media (max-width: 1080px) {
+  .ep-main { grid-template-columns: 1fr; }
+  .ep-chamber-side { position: static; }
+  .ep-instr { grid-template-columns: 1fr; }
+}
+/* At this width app.css turns the rail into a fixed drawer, so it leaves the
+   grid — the two-column shell has to collapse with it or the stage is laid
+   out inside the rail's old 272px column. */
+@media (max-width: 860px) {
+  .ep-shell { display: block; }
+}
+@media (max-width: 760px) {
+  .ep-stage { padding: 18px 14px 40px; }
+  .ep-msg, .ep-move { max-width: 100%; }
+  .ep-msg[data-kind="bilateral"], .ep-msg[data-kind="g2g"] { margin-left: 4%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ep-msg, .ep-verdict { transition: none; animation: none; }
+}

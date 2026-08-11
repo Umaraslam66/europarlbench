@@ -1,0 +1,355 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   EuroParlBench — shared shell: design tokens, masthead, rail chrome, the
+   headline strip and the colophon. css/episode.css is loaded after this and
+   owns everything the player draws (.ep-*).
+
+   Palette note: FOR is jade, AGAINST is coral, ABSTENTION is periwinkle.
+   Blue is the one hue no common colour-vision deficiency confuses with the
+   other two, and moving the third class off amber leaves gold meaning one
+   thing only. Jade and coral also differ in lightness, which is what
+   survives a compressed phone screenshot. The same three values live in
+   js/episode.js and in app/card_common.py as PALETTE — change all together.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* surfaces */
+  --ink:        #07080A;
+  --ink-2:      #0B0D11;
+  --panel:      #0E1116;
+  --panel-2:    #12161C;
+  --line:       rgba(255, 255, 255, .075);
+  --line-2:     rgba(255, 255, 255, .14);
+
+  /* type */
+  --text:       #E9EAEE;
+  --text-2:     #9AA1AC;
+  --text-3:     #626974;
+
+  /* positions */
+  --for:        #37D6A6;
+  --against:    #FF4D77;
+  --abstain:    #8E8BFF;
+  --dnv:        #262B33;
+
+  /* semantics */
+  --gold:       #F0C24B;   /* EU star gold: the accent, and "broke ranks" */
+  --miss:       #FFFFFF;
+
+  --serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --sans:  'Archivo', 'Helvetica Neue', Helvetica, sans-serif;
+  --mono:  'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --rail-w: 306px;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --snap: cubic-bezier(.16, 1, .3, 1);
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+html { overflow-x: hidden; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* atmosphere: a cold vault with one warm light above the arc */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(120% 78% at 50% 96%, rgba(240, 194, 75, .055) 0%, transparent 58%),
+    radial-gradient(90% 60% at 50% 0%, rgba(90, 130, 255, .05) 0%, transparent 62%);
+}
+
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: .3;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.36'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+::selection { background: rgba(240, 194, 75, .28); }
+
+/* one focus treatment for the whole site — never the browser's */
+:focus { outline: none; }
+:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* one scrollbar treatment for the whole site */
+* { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.13) transparent; }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, .13);
+  border-radius: 9px;
+  border: 3px solid var(--ink);
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, .22); }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* ─────────────────────────────── masthead ─────────────────────────────── */
+
+.masthead {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: baseline;
+  gap: 22px;
+  padding: 20px 26px 16px;
+  border-bottom: 1px solid var(--line);
+  animation: rise .7s var(--ease) both;
+}
+
+.brand { display: flex; align-items: center; gap: 9px; flex: none; }
+.brand-mark { color: var(--gold); display: flex; margin-bottom: -3px; }
+.brand-name {
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--text-3);
+  font-size: 12.5px;
+  line-height: 1.45;
+  border-left: 1px solid var(--line);
+  padding-left: 22px;
+}
+
+.rail-toggle {
+  display: none;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  background: var(--panel-2);
+  border: 1px solid var(--line-2);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 7px 13px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* ───────────────────────────── episode rail ──────────────────────────── */
+
+.rail {
+  position: sticky;
+  top: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  max-height: 100vh;
+  border-right: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--ink-2), var(--ink));
+  animation: rise .7s .06s var(--ease) both;
+}
+
+.rail-head { padding: 16px 16px 12px; border-bottom: 1px solid var(--line); }
+.rail-list { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 6px 0 10px; }
+.rail-list::-webkit-scrollbar-thumb { border-color: var(--ink-2); }
+
+.rail-foot {
+  padding: 9px 16px;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+/* ───────────────────── the headline strip ─────────────────────────────
+   The one block that has to make sense with no other explanation.        */
+
+.strip {
+  position: relative;
+  max-width: 78ch;
+  padding-left: 18px;
+  border-left: 2px solid var(--gold);
+}
+
+.strip-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: 11px;
+}
+.strip-kicker .k-when { color: var(--text-2); }
+.strip-kicker .k-sep { width: 1px; height: 9px; background: var(--line-2); }
+.strip-kicker .k-note {
+  color: var(--gold);
+  border: 1px solid rgba(240, 194, 75, .32);
+  background: rgba(240, 194, 75, .07);
+  border-radius: 2px;
+  padding: 2px 6px;
+  letter-spacing: .12em;
+}
+.strip-kicker .k-set { color: var(--text-3); opacity: .8; }
+
+.strip-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(30px, 3.5vw, 50px);
+  line-height: 1.02;
+  letter-spacing: -.018em;
+  margin: 0;
+  text-wrap: balance;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.strip-line {
+  margin: 13px 0 0;
+  font-size: 16.5px;
+  line-height: 1.45;
+  color: var(--text-3);
+  max-width: 60ch;
+  min-height: 1.45em;
+}
+.strip-line .verdict-word {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--for);
+  vertical-align: 1px;
+  display: inline-block;
+}
+.strip-line .verdict-word[data-r="rejected"] { color: var(--against); }
+.strip-line .margin { color: var(--text); font-variant-numeric: tabular-nums; }
+.strip-line .margin b { font-weight: 500; }
+.strip-line .margin i { font-style: normal; color: var(--text-3); margin: 0 1px; }
+.strip-line .num { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
+.strip-line .num.gold { color: var(--gold); font-weight: 600; }
+.strip-line .pending { color: var(--text-3); opacity: .55; font-style: italic; }
+
+.verdict-word.thump { animation: thump .5s var(--snap) both; }
+@keyframes thump {
+  0%   { transform: scale(1.6); opacity: 0; letter-spacing: .5em; }
+  60%  { transform: scale(1);   opacity: 1; letter-spacing: .16em; }
+  75%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.strip-tools { margin-top: 14px; }
+.btn-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: 1px solid var(--line-2);
+  color: var(--text-3);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 6px 11px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: color .18s, border-color .18s, background .18s;
+}
+.btn-copy:hover { color: var(--text); border-color: var(--line-2); background: rgba(255,255,255,.04); }
+.btn-copy[data-ok="1"] { color: var(--gold); border-color: rgba(240,194,75,.5); background: rgba(240,194,75,.09); }
+
+/* ────────────────────────────── colophon ─────────────────────────────── */
+
+.colophon {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  justify-content: center;
+  padding: 20px 26px 26px;
+  border-top: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .1em;
+  color: var(--text-3);
+}
+.colophon .dot { opacity: .5; }
+
+/* ────────────────────────────── animation ────────────────────────────── */
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* ─────────────────────────────── responsive ──────────────────────────── */
+
+@media (max-width: 1400px) { :root { --rail-w: 272px; } }
+
+@media (max-width: 860px) {
+  .masthead { flex-wrap: wrap; padding: 15px 18px 13px; gap: 12px; }
+  .tagline { display: none; }
+  .rail-toggle { display: inline-flex; }
+
+  .rail {
+    /* the entry animation sets `transform: none` at 100%, which would beat the
+       drawer's translate — so it is switched off at this width */
+    animation: none;
+    position: fixed;
+    inset: 52px 0 auto;
+    z-index: 40;
+    max-height: 72vh;
+    border-right: 0;
+    border-bottom: 1px solid var(--line-2);
+    background: rgba(9, 11, 14, .985);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 24px 60px rgba(0,0,0,.7);
+    /* clear the 52px masthead as well as the drawer's own height, or the
+       footer row peeks above the top edge */
+    transform: translateY(calc(-100% - 56px));
+    /* visibility as well as the transform: a closed drawer must not paint at
+       all, or a sliver of it composites over the masthead */
+    visibility: hidden;
+    transition: transform .38s var(--ease), visibility 0s linear .38s;
+  }
+  .rail[data-open="1"] {
+    transform: none;
+    visibility: visible;
+    transition: transform .38s var(--ease), visibility 0s;
+  }
+
+  .strip { padding-left: 13px; }
+  .strip-title { font-size: 30px; }
+  .strip-line { font-size: 14.5px; }
+  .colophon { text-align: center; overflow-wrap: anywhere; }
+}

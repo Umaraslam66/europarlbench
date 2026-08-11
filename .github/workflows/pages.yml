@@ -1,0 +1,44 @@
+name: Deploy site to GitHub Pages
+
+# The site is built locally by app/deploy_pages.py and pushed to the orphan
+# branch `site-dist`. This workflow only publishes what is already on that
+# branch. It never runs on main.
+
+on:
+  push:
+    branches: [site-dist]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time. A newer deploy cancels an older one still in flight.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the built site
+        uses: actions/checkout@v4
+        with:
+          ref: site-dist
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the site as an artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
