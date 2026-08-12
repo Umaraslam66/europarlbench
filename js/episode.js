@@ -198,11 +198,61 @@ async function boot() {
   S.index = (await r.json()).episodes;
   renderRail();
   wireControls();
-  const want = location.hash.slice(1);
-  const id = S.index.some(e => e.id === want) ? want
+  const want = parseHash();
+  const asked = S.index.some(e => e.id === want.id);
+  const id = asked ? want.id
     : S.index.some(e => e.id === 'fdi-screening--e0') ? 'fdi-screening--e0'
     : S.index[0].id;
-  await selectEpisode(id);
+  // Only a visitor who asked for an episode gets one in their URL. Stamping the
+  // default would turn every arrival at the landing into a deep link.
+  await selectEpisode(id, want.li, { stampHash: asked });
+}
+
+/* ── deep links ─────────────────────────────────────────────────────────────
+   `#<episode-id>` opens an episode at the top. `#<episode-id>/m<n>` opens it
+   parked on one message, where n is that message's index in the source
+   record's ledger — the same number data/moments.json cites as provenance.
+   A moment link therefore points at one thing said, not at a scroll offset,
+   and stays correct as long as the record does.                             */
+
+function parseHash() {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  const m = raw.match(/^(.*?)\/m(\d+)$/);
+  return m ? { id: m[1], li: +m[2] } : { id: raw, li: null };
+}
+
+/* The step showing ledger entry `li`, or -1. */
+function stepForLedgerIndex(li) {
+  return S.steps.findIndex(st => (st.kind === 'msg' || st.kind === 'vote_called')
+                                 && st.entry && st.entry.li === li);
+}
+
+/* Park playback on one message and mark it, so a visitor arriving from a
+   quote card sees the sentence they were shown, in its place in the room. */
+function focusLedgerIndex(li) {
+  const i = stepForLedgerIndex(li);
+  if (i < 0) return false;
+  stop();
+  applyTo(i, 'scroll');
+  const node = $(`#epScript [data-step="${i}"]`);
+  if (node) {
+    for (const n of $$('#epScript [data-moment]')) delete n.dataset.moment;
+    node.dataset.moment = '1';
+    // Two frames, then measure: the transcript is thousands of pixels tall and
+    // the chamber canvas resizes itself on the first frames, so a scroll issued
+    // before layout settles lands somewhere else entirely — usually back at the
+    // top, which is exactly where a visitor arriving from a quote card must not
+    // end up. Re-check after the fonts land and correct if we drifted.
+    const land = () => node.scrollIntoView({ block: 'center', behavior: 'auto' });
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      land();
+      setTimeout(() => {
+        const top = node.getBoundingClientRect().top;
+        if (top < 0 || top > innerHeight) land();
+      }, 260);
+    }));
+  }
+  return true;
 }
 
 /* ── rail ───────────────────────────────────────────────────────────────── */
@@ -257,14 +307,16 @@ function markRail() {
 
 /* ── episode selection ──────────────────────────────────────────────────── */
 
-async function selectEpisode(id) {
+async function selectEpisode(id, focusLi = null, { stampHash = true } = {}) {
   stop();
   const my = ++selectEpisode.seq;           // two quick clicks: last click wins
   const r = await fetch(`./data/episodes/${id}.json`);
   const ep = await r.json();
   if (my !== selectEpisode.seq) return;
   S.ep = ep;
-  history.replaceState(null, '', `#${id}`);
+  if (stampHash) {
+    history.replaceState(null, '', focusLi === null ? `#${id}` : `#${id}/m${focusLi}`);
+  }
   buildSeatGroups();
   buildSteps();
   renderStrip();
@@ -276,7 +328,14 @@ async function selectEpisode(id) {
   $('#epObjectives').hidden = true;
   markRail();
   applyTo(0, true);
-  document.title = `${S.ep.title} — episode ${S.ep.episode} · EuroParlBench`;
+  if (focusLi !== null) focusLedgerIndex(focusLi);
+  // Only retitle when the visitor actually asked for this episode. The player
+  // boots on a default so the page below the landing is never empty, and
+  // titling the front page after it would mean every homepage bookmark, tab and
+  // title-based share announced itself as one bill.
+  if (stampHash) {
+    document.title = `${S.ep.title} — episode ${S.ep.episode} · EuroParlBench`;
+  }
 }
 selectEpisode.seq = 0;
 
@@ -710,12 +769,16 @@ function wireControls() {
     if (e.code === 'ArrowLeft') { stop(); applyTo(S.pos - 1, 'scroll'); }
   });
   addEventListener('hashchange', () => {
-    const id = location.hash.slice(1);
-    if (S.index.some(e => e.id === id) && (!S.ep || S.ep.id !== id)) selectEpisode(id);
+    const { id, li } = parseHash();
+    if (!S.index.some(e => e.id === id)) return;
+    // Same episode, different message: seek in place rather than refetch.
+    if (S.ep && S.ep.id === id) { if (li !== null) focusLedgerIndex(li); return; }
+    selectEpisode(id, li);
   });
 }
 
 /* capture + smoke hook: app/ci drives playback states through this. */
-window.EPB = { applyTo, play, stop, jumpToRound, steps: () => S.steps.length, state: S };
+window.EPB = { applyTo, play, stop, jumpToRound, focusLedgerIndex, stepForLedgerIndex,
+               steps: () => S.steps.length, state: S };
 
 boot();

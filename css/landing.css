@@ -1,0 +1,317 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   EuroParlBench — the landing (.lp-*). Loaded after app.css and episode.css;
+   it owns everything above the player and touches none of the .ep-* chrome.
+
+   The whole page is arranged around one idea: a stranger meets a sentence an
+   agent said before they meet a number. So the quote gets the serif, the size
+   and the space, and the machinery lives in a small block at the bottom.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.lp {
+  position: relative;
+  z-index: 2;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ───────────────────────── hero ───────────────────────── */
+
+.lp-hero { padding: 54px 0 8px; }
+
+.lp-lede {
+  max-width: 26ch;
+  margin: 0 0 34px;
+  font-family: var(--serif);
+  font-size: clamp(30px, 5.2vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  color: var(--text);
+}
+
+.lp-feature {
+  margin: 0;
+  padding: 30px 32px 26px;
+  border: 1px solid var(--line-2);
+  border-radius: 4px;
+  background:
+    linear-gradient(180deg, rgba(240, 194, 75, .035), transparent 42%),
+    var(--panel);
+}
+
+.lp-feature-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  margin-bottom: 18px;
+}
+/* The hook: a line nobody in the room was supposed to read. */
+.lp-feature-badge[data-hidden="1"] { color: var(--gold); }
+.lp-feature-badge b { font-weight: 600; color: var(--text); }
+.lp-feature-badge[data-hidden="1"] b { color: var(--gold); }
+
+.lp-feature-q {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 3.3vw, 34px);
+  line-height: 1.26;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.lp-feature-out {
+  margin: 0 0 20px;
+  max-width: 62ch;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--text-2);
+}
+
+.lp-feature-go,
+.lp-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .05em;
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(240, 194, 75, .35);
+  padding-bottom: 2px;
+  transition: border-color .18s var(--ease), color .18s var(--ease);
+}
+.lp-feature-go:hover,
+.lp-jump:hover { border-color: var(--gold); }
+.lp-feature-go:focus-visible,
+.lp-jump:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.lp-feature-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.lp-feature-nav button {
+  width: 26px; height: 4px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: var(--line-2);
+  cursor: pointer;
+  transition: background .18s var(--ease);
+}
+.lp-feature-nav button:hover { background: var(--text-3); }
+.lp-feature-nav button[aria-selected="true"] { background: var(--gold); }
+.lp-feature-nav button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.lp-gloss {
+  margin: 16px 2px 0;
+  max-width: 68ch;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+/* ───────────────────────── sections ───────────────────────── */
+
+.lp-section { padding: 62px 0 0; }
+
+.lp-h {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text);
+}
+.lp-h-small { font-size: 19px; }
+
+.lp-sub {
+  margin: 0 0 28px;
+  max-width: 64ch;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--text-2);
+}
+
+/* ───────────────────────── the moment grid ───────────────────────── */
+
+.lp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.lp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 22px 22px 20px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .18s var(--ease), background .18s var(--ease),
+              transform .18s var(--snap);
+}
+.lp-card:hover {
+  border-color: var(--line-2);
+  background: var(--panel-2);
+  transform: translateY(-2px);
+}
+.lp-card:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.lp-card-badge {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.lp-card-badge[data-hidden="1"] { color: var(--gold); }
+.lp-card-badge b { font-weight: 600; color: var(--text); }
+.lp-card-badge[data-hidden="1"] b { color: var(--gold); }
+
+.lp-card-q {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.34;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.lp-card-out {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.58;
+  color: var(--text-2);
+}
+
+.lp-card-foot {
+  margin-top: auto;
+  padding-top: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+/* ───────────────────────── the episode table ───────────────────────── */
+
+.lp-table-wrap { overflow-x: auto; }
+
+.lp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.lp-table th {
+  text-align: left;
+  padding: 0 14px 10px 0;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  border-bottom: 1px solid var(--line-2);
+  white-space: nowrap;
+}
+.lp-table td {
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--text-2);
+  vertical-align: top;
+}
+.lp-table .num { text-align: right; font-family: var(--mono); white-space: nowrap; }
+.lp-table a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.lp-table a:hover { border-color: var(--gold); }
+.lp-table a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.lp-pass { color: var(--for); }
+.lp-fail { color: var(--against); }
+
+.lp-jump { margin-top: 26px; }
+
+/* ───────────────────────── how it works ───────────────────────── */
+
+.lp-note { padding-bottom: 8px; }
+
+.lp-note-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px 30px;
+  margin-bottom: 24px;
+}
+.lp-note-cols p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.62;
+  color: var(--text-2);
+}
+.lp-note-cols b { color: var(--text); font-weight: 600; }
+
+.lp-honest {
+  margin: 0;
+  padding: 14px 16px;
+  border-left: 2px solid var(--line-2);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+/* ───────────────────────── the seam to the player ───────────────────────── */
+
+.lp-player-h {
+  position: relative;
+  z-index: 2;
+  max-width: 1080px;
+  margin: 74px auto 0;
+  padding: 0 28px 4px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  scroll-margin-top: 14px;
+}
+
+/* ───────────────────────── narrow ───────────────────────── */
+
+@media (max-width: 760px) {
+  .lp { padding: 0 18px; }
+  .lp-player-h { padding: 0 18px 4px; margin-top: 56px; }
+  .lp-hero { padding-top: 34px; }
+  .lp-feature { padding: 22px 20px 20px; }
+  .lp-section { padding-top: 48px; }
+  .lp-grid { grid-template-columns: 1fr; }
+
+  /* Contrast: the muted greys are tuned for a bright desktop panel and go
+     unreadable on a phone outdoors. Lift the two secondary tones on small
+     screens rather than dimming the whole page's hierarchy on large ones. */
+  .lp-feature-out,
+  .lp-gloss,
+  .lp-sub,
+  .lp-card-out,
+  .lp-note-cols p,
+  .lp-honest,
+  .lp-table td { color: #B4BAC4; }
+  .lp-card-foot { color: #8A919C; }
+  .lp-feature-badge,
+  .lp-card-badge { color: #B4BAC4; }
+  .lp-feature-badge[data-hidden="1"],
+  .lp-card-badge[data-hidden="1"] { color: var(--gold); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-card { transition: none; }
+  .lp-card:hover { transform: none; }
+}

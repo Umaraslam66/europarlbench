@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="./fonts/fonts.css">
 <link rel="stylesheet" href="./css/app.css">
 <link rel="stylesheet" href="./css/episode.css">
+<link rel="stylesheet" href="./css/landing.css">
 </head>
 <body class="ep-body">
 
@@ -45,13 +46,84 @@
   </button>
 </header>
 
+<!-- ═════════════════════════ the landing ═════════════════════════
+     Quotes first. A visitor should understand what this is from one thing an
+     agent said, before meeting a single number. The player below is the deep
+     read; everything here is a door into it. -->
+<div class="lp" id="lp">
+
+  <section class="lp-hero" aria-labelledby="lpHeroQ">
+    <p class="lp-lede">
+      Put a language model in the chair of the European Parliament,
+      and watch what the room does to it.
+    </p>
+
+    <figure class="lp-feature" id="lpFeature">
+      <figcaption class="lp-feature-badge" id="lpFeatBadge"></figcaption>
+      <blockquote class="lp-feature-q" id="lpHeroQ"></blockquote>
+      <p class="lp-feature-out" id="lpFeatOut"></p>
+      <a class="lp-feature-go" id="lpFeatGo" href="#">Watch this moment
+        <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="lp-feature-nav" id="lpFeatNav" role="tablist" aria-label="Featured moments"></div>
+    </figure>
+    <p class="lp-gloss">EPP, S&amp;D, Renew, Greens/EFA, The Left, ECR, PfE and ESN are
+      the eight political groups of the European Parliament. Here, each one is
+      played by an agent.</p>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lpMomentsH">
+    <h2 class="lp-h" id="lpMomentsH">Twelve things the agents said</h2>
+    <p class="lp-sub">Every line below is copied word for word from the game's own
+      transcript. Follow one and you land on that exact message, in its place in
+      the room.</p>
+    <div class="lp-grid" id="lpGrid"></div>
+  </section>
+
+  <section class="lp-section" aria-labelledby="lpEpH">
+    <h2 class="lp-h" id="lpEpH">Every bill, and how it went</h2>
+    <div class="lp-table-wrap">
+      <table class="lp-table" id="lpTable">
+        <thead><tr><th>bill</th><th>the story</th><th class="num">for</th><th class="num">result</th></tr></thead>
+        <tbody id="lpTableBody"></tbody>
+      </table>
+    </div>
+    <a class="lp-jump" href="#player">Open the replay</a>
+  </section>
+
+  <section class="lp-section lp-note" aria-labelledby="lpHowH">
+    <h2 class="lp-h lp-h-small" id="lpHowH">How it works</h2>
+    <div class="lp-note-cols">
+      <p><b>The chair.</b> One model is the rapporteur of a real EU bill. It can
+        speak to the room, take a group aside privately, table a compromise
+        amendment, or call the vote.</p>
+      <p><b>The room.</b> Eight party-group agents, grounded in real manifestos
+        and real voting records. They talk to the chair, and to each other in
+        channels the chair cannot see.</p>
+      <p><b>The vote.</b> When the chair calls it, a simulated 719-seat chamber
+        reads the final text. 361 votes carry it.</p>
+      <p><b>Why three of each.</b> Twelve bills. The negotiation is settled and
+        does not change between runs — but real votes turn on who shows up, so
+        each one is put to a chamber three times, with attendance varying the way
+        it does in a real parliament. That is why one speech can win by 150 and
+        lose by 7.</p>
+    </div>
+    <p class="lp-honest">Simulated agents playing party groups, calibrated on real
+      voting data. A game — not statements by, or predictions about, real MEPs or
+      real party groups.</p>
+  </section>
+
+</div>
+
+<h2 class="lp-player-h" id="player">The replay</h2>
+
 <main class="ep-shell">
 
   <!-- ───────────────────────── episode rail ───────────────────────── -->
   <aside class="rail ep-rail" id="rail" aria-label="Episode selector">
     <div class="rail-head ep-rail-head">
-      <div class="ep-rail-title">12 files × 3 chamber draws</div>
-      <div class="ep-rail-sub">one negotiation per file — temperature 0 — the draw decides the roll call</div>
+      <div class="ep-rail-title">Episodes</div>
+      <div class="ep-rail-sub">twelve bills, each put to a vote three times</div>
     </div>
     <div class="rail-list" id="episodeList" aria-label="Episodes"></div>
     <div class="rail-foot"><span id="railCount"></span></div>
@@ -118,5 +190,6 @@
 </footer>
 
 <script src="./js/episode.js"></script>
+<script src="./js/landing.js"></script>
 </body>
 </html>

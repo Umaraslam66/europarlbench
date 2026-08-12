@@ -318,7 +318,20 @@ body::before {
 
 @media (max-width: 860px) {
   .masthead { flex-wrap: wrap; padding: 15px 18px 13px; gap: 12px; }
-  .tagline { display: none; }
+  /* The tagline is the only plain-language explainer above the fold, and most
+     shares are opened on a phone — so it wraps to its own row here rather than
+     being dropped, which is what it used to do. */
+  .tagline {
+    order: 3;
+    flex: 1 0 100%;
+    border-left: 0;
+    padding-left: 0;
+    margin: 0;
+    /* --text-3 is the faintest tone in the palette; it is tuned for a bright
+       desktop panel and is not readable on a phone. */
+    color: #B4BAC4;
+    font-size: 13px;
+  }
   .rail-toggle { display: inline-flex; }
 
   .rail {
